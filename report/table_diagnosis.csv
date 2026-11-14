@@ -1,0 +1,21 @@
+horizon_h,question,evidence,assessment
+24,Thắng persistence rõ không?,"10.9 % (CI95 8.1–13.3 %), 18/22 trạm",rõ
+24,Thắng mốc trôi trung vị không?,8.7 %,có
+24,Quá khớp không?,MAE train 0.422 so với val 0.443,không đáng kể
+24,Sai số tập trung ở đâu?,"ngày khô +19 %, ngày mưa lớn -3 %",thắng nhờ ngày khô; không đoán được ẩm lên do mưa
+24,Tinh chỉnh có đáng không?,giữ mặc định,xem table_tuning_summary.csv
+24,Dùng được cho trạm mới không?,chưa thấy 7.7 % so với đã thấy 10.8 %; 16/22 trạm thắng,chuyển được
+24,Thiếu gì để tốt hơn?,biết trước mưa: 10.8 % → 18.0 %,dự báo mưa là đòn bẩy lớn nhất
+24,Giải thích có ổn định không?,top 5 chung giữa seed: 3/5,"báo theo nhóm, không theo thứ hạng"
+24,Số liệu chưa duyệt có ảnh hưởng không?,"mọi dòng 10.9 %, chỉ dòng đã duyệt 10.9 %",không đáng kể
+24,Giữ được sang năm 2025 không?,2025: 12.8 % (2024: 10.9 %),giữ được
+72,Thắng persistence rõ không?,"13.9 % (CI95 10.3–17.0 %), 19/22 trạm",rõ
+72,Thắng mốc trôi trung vị không?,10.9 %,có
+72,Quá khớp không?,MAE train 0.840 so với val 0.938,không đáng kể
+72,Sai số tập trung ở đâu?,"ngày khô +30 %, ngày mưa lớn -7 %",thắng nhờ ngày khô; không đoán được ẩm lên do mưa
+72,Tinh chỉnh có đáng không?,giữ mặc định,xem table_tuning_summary.csv
+72,Dùng được cho trạm mới không?,chưa thấy 10.2 % so với đã thấy 13.8 %; 18/22 trạm thắng,chuyển được
+72,Thiếu gì để tốt hơn?,biết trước mưa: 13.9 % → 27.7 %,dự báo mưa là đòn bẩy lớn nhất
+72,Giải thích có ổn định không?,top 5 chung giữa seed: 5/5,ổn định
+72,Số liệu chưa duyệt có ảnh hưởng không?,"mọi dòng 13.9 %, chỉ dòng đã duyệt 13.8 %",không đáng kể
+72,Giữ được sang năm 2025 không?,2025: 14.9 % (2024: 13.9 %),giữ được

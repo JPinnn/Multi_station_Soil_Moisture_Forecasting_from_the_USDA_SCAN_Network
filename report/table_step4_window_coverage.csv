@@ -1,0 +1,5 @@
+split,n_rows,n_win_ok,share_win_ok,worst_station,worst_station_share
+train,27786,26978,0.9709,Johnson Farm,0.9243
+val,6537,6402,0.9793,Iowa Tribe,0.0
+test,7185,6978,0.9712,Alcalde,0.6269
+extra,7468,7309,0.9787,Knox City,0.8194

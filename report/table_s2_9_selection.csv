@@ -1,0 +1,29 @@
+horizon_h,step,added,MAE_val,rel_gain_%,kept
+24,0,(16 base features),0.44314,0.0,True
+24,1,GFS rain (nearest cell),0.44002,0.70357,True
+24,1,GFS rain (3x3 area),0.44122,0.43214,False
+24,1,wetting front,0.44039,0.62024,False
+24,1,rain intensity,0.44332,-0.04172,False
+24,1,API,0.44176,0.31029,False
+24,1,season,0.44352,-0.08612,False
+24,2,GFS rain (3x3 area),0.44214,-0.48201,False
+24,2,wetting front,0.43728,0.62229,True
+24,2,rain intensity,0.44082,-0.18091,False
+24,2,API,0.43995,0.01701,False
+24,2,season,0.44043,-0.0927,False
+24,3,GFS rain (3x3 area),0.43739,-0.02575,False
+24,3,rain intensity,0.4376,-0.07374,False
+24,3,API,0.4366,0.15602,False
+24,3,season,0.4371,0.0423,False
+72,0,(16 base features),0.93611,0.0,True
+72,1,GFS rain (nearest cell),0.92457,1.23174,False
+72,1,GFS rain (3x3 area),0.9226,1.44253,True
+72,1,wetting front,0.93681,-0.07541,False
+72,1,rain intensity,0.93605,0.00614,False
+72,1,API,0.93585,0.027,False
+72,1,season,0.93961,-0.37444,False
+72,2,GFS rain (nearest cell),0.92468,-0.22549,False
+72,2,wetting front,0.91882,0.41012,False
+72,2,rain intensity,0.92444,-0.19976,False
+72,2,API,0.92082,0.19348,False
+72,2,season,0.92426,-0.17983,False

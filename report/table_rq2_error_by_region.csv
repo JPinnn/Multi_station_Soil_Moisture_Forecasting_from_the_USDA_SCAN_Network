@@ -1,0 +1,5 @@
+region,n,MAE_Persistence,MAE_Median drift,MAE_Ridge,MAE_Random Forest,MAE_LTSF-Linear,MAE_LightGBM,skill_Median drift_%,skill_Ridge_%,skill_Random Forest_%,skill_LTSF-Linear_%,skill_LightGBM_%,horizon_h
+core,5247,0.5188,0.5065,0.5022,0.4733,0.4901,0.4632,2.3839,3.2094,8.7774,5.5375,10.7216,24
+extended,1731,0.353,0.3444,0.3383,0.3207,0.3368,0.3125,2.4382,4.1717,9.1471,4.6025,11.473,24
+core,5247,1.1583,1.1216,1.1069,1.036,1.1009,1.007,3.1658,4.4329,10.5517,4.949,13.0594,72
+extended,1731,0.7319,0.6999,0.6784,0.623,0.7062,0.6019,4.373,7.301,14.875,3.5138,17.7538,72

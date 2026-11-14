@@ -1,0 +1,45 @@
+horizon_h,station,groups
+24,2001,wetting front + GFS rain (nearest cell)
+24,2006,wetting front + GFS rain (nearest cell)
+24,2015,wetting front
+24,2016,wetting front + GFS rain (3x3 area)
+24,2017,wetting front + GFS rain (nearest cell)
+24,2022,GFS rain (3x3 area) + wetting front
+24,2092,(none)
+24,2093,wetting front + GFS rain (3x3 area)
+24,2094,GFS rain (nearest cell)
+24,2104,wetting front + GFS rain (3x3 area)
+24,2105,GFS rain (3x3 area) + wetting front
+24,2106,wetting front + GFS rain (3x3 area)
+24,2108,wetting front + GFS rain (nearest cell)
+24,2111,GFS rain (nearest cell)
+24,2171,wetting front + GFS rain (3x3 area)
+24,2172,GFS rain (nearest cell) + wetting front
+24,2197,wetting front + GFS rain (3x3 area)
+24,2200,GFS rain (nearest cell)
+24,2201,wetting front
+24,2204,GFS rain (nearest cell) + wetting front
+24,3057,wetting front + GFS rain (3x3 area)
+24,3060,GFS rain (3x3 area) + wetting front
+72,2001,GFS rain (3x3 area) + wetting front
+72,2006,GFS rain (3x3 area) + wetting front
+72,2015,GFS rain (3x3 area) + wetting front
+72,2016,GFS rain (3x3 area)
+72,2017,GFS rain (nearest cell) + wetting front
+72,2022,GFS rain (3x3 area) + API
+72,2092,GFS rain (3x3 area) + wetting front
+72,2093,GFS rain (3x3 area) + API + wetting front
+72,2094,GFS rain (nearest cell)
+72,2104,GFS rain (nearest cell) + wetting front
+72,2105,GFS rain (3x3 area) + wetting front
+72,2106,GFS rain (3x3 area) + API
+72,2108,GFS rain (3x3 area) + wetting front
+72,2111,GFS rain (3x3 area) + wetting front
+72,2171,GFS rain (3x3 area) + wetting front
+72,2172,GFS rain (nearest cell) + wetting front
+72,2197,GFS rain (nearest cell)
+72,2200,GFS rain (3x3 area) + GFS rain (nearest cell)
+72,2201,GFS rain (3x3 area)
+72,2204,GFS rain (3x3 area)
+72,3057,GFS rain (3x3 area) + wetting front
+72,3060,GFS rain (3x3 area)

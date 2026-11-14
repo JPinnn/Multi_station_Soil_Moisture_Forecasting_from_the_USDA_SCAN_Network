@@ -1,0 +1,7 @@
+horizon_h,region,n_stations,skill_seen_%,n_stations_seen_beats_persistence,skill_unseen_%,n_stations_unseen_beats_persistence,skill_unseen_imputed_%,n_stations_unseen_imputed_beats_persistence,p_unseen_vs_seen,p_unseen_vs_persistence
+24,all,22,10.778,18,7.7322,16,7.6571,15,0.0,0.0019
+24,core,16,10.6252,13,7.5716,12,7.4484,11,0.0,0.0092
+24,extended,6,11.4586,5,8.4479,4,8.5869,4,0.1562,0.1562
+72,all,22,13.8323,19,10.216,18,10.2939,18,0.0001,0.0013
+72,core,16,13.0243,14,10.3799,14,9.9754,14,0.0027,0.0021
+72,extended,6,17.7087,5,9.4297,4,11.8218,4,0.0625,0.3125

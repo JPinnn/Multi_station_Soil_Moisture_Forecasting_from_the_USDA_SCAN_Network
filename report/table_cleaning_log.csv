@@ -1,0 +1,56 @@
+step,rule,variable,values_before,removed,pct_removed,values_after,reason
+2.3,qc_flag_K_S,sm2,1550920,65,0.004,1550855,"USDA flag K = estimate (not a measurement), S = suspect"
+2.3,qc_flag_K_S,sm4,1716555,67,0.004,1716488,"USDA flag K = estimate (not a measurement), S = suspect"
+2.3,qc_flag_K_S,sm8,1704063,66,0.004,1703997,"USDA flag K = estimate (not a measurement), S = suspect"
+2.3,qc_flag_K_S,sm20,1616801,66,0.004,1616735,"USDA flag K = estimate (not a measurement), S = suspect"
+2.3,qc_flag_K_S,sm40,1510018,66,0.004,1509952,"USDA flag K = estimate (not a measurement), S = suspect"
+2.4,range,st2,1675490,0,0.0,1675490,soil temperature outside -30..70 °C (incl. stuck -25 °F sentinel)
+2.4,range,st8,1851805,6110,0.33,1845695,soil temperature outside -30..70 °C (incl. stuck -25 °F sentinel)
+2.4,range,tair,1959589,30,0.002,1959559,air temperature outside -40..50
+2.4,range,rh,1938322,56,0.003,1938266,relative humidity outside 0..105
+2.4,range,srad,1938651,0,0.0,1938651,solar radiation outside -5..1400
+2.4,range,wind_ms,1965827,4,0.0,1965823,wind speed outside 0..60
+2.4,range,prcp_mm,1957683,83,0.004,1957600,hourly precipitation outside 0..100
+2.4,zero,sm2,1550855,17088,1.102,1533767,0 % is not physical in a field soil (dead or disconnected probe)
+2.4,above_60,sm2,1533767,2953,0.193,1530814,above 60 % (ISMN upper bound; beyond porosity of mineral soils)
+2.4,zero,sm4,1716488,11102,0.647,1705386,0 % is not physical in a field soil (dead or disconnected probe)
+2.4,above_60,sm4,1705386,4007,0.235,1701379,above 60 % (ISMN upper bound; beyond porosity of mineral soils)
+2.4,zero,sm8,1703997,1493,0.088,1702504,0 % is not physical in a field soil (dead or disconnected probe)
+2.4,above_60,sm8,1702504,5522,0.324,1696982,above 60 % (ISMN upper bound; beyond porosity of mineral soils)
+2.4,zero,sm20,1616735,1942,0.12,1614793,0 % is not physical in a field soil (dead or disconnected probe)
+2.4,above_60,sm20,1614793,2031,0.126,1612762,above 60 % (ISMN upper bound; beyond porosity of mineral soils)
+2.4,zero,sm40,1509952,2561,0.17,1507391,0 % is not physical in a field soil (dead or disconnected probe)
+2.4,above_60,sm40,1507391,15616,1.036,1491775,above 60 % (ISMN upper bound; beyond porosity of mineral soils)
+2.5,soil_temp_no_cold_air,st2,1675490,2354,0.14,1673136,soil temperature <= 0 °C although air has not been <= 0 °C in the previous 14 days (faulty soil-temperature sensor)
+2.5,soil_temp_warm_air,st2,1673136,2469,0.148,1670667,soil temperature <= 0 °C although the 3-day mean air temperature is above 5 °C (soil cannot stay frozen)
+2.5,soil_temp_no_cold_air,st8,1845695,332,0.018,1845363,soil temperature <= 0 °C although air has not been <= 0 °C in the previous 14 days (faulty soil-temperature sensor)
+2.5,soil_temp_warm_air,st8,1845363,1963,0.106,1843400,soil temperature <= 0 °C although the 3-day mean air temperature is above 5 °C (soil cannot stay frozen)
+2.5,warm_month_unconfirmed,st2,1670667,4,0.0,1670663,temperature <= 0 °C in May-October without any air temperature below 0 °C in the previous 14 days
+2.5,warm_month_unconfirmed,st8,1843400,1102,0.06,1842298,temperature <= 0 °C in May-October without any air temperature below 0 °C in the previous 14 days
+2.5,warm_month_unconfirmed,tair,1959559,48,0.002,1959511,temperature <= 0 °C in May-October without any air temperature below 0 °C in the previous 14 days
+2.5,frozen,sm2,1530814,62609,4.09,1468205,"soil at or below 0 °C: ice has a permittivity close to dry soil, sensor under-reads"
+2.5,frozen,sm4,1701379,71560,4.206,1629819,"soil at or below 0 °C: ice has a permittivity close to dry soil, sensor under-reads"
+2.5,frozen,sm8,1696982,34879,2.055,1662103,"soil at or below 0 °C: ice has a permittivity close to dry soil, sensor under-reads"
+2.5,frozen,sm20,1612762,34695,2.151,1578067,"soil at or below 0 °C: ice has a permittivity close to dry soil, sensor under-reads"
+2.5,frozen,sm40,1491775,32700,2.192,1459075,"soil at or below 0 °C: ice has a permittivity close to dry soil, sensor under-reads"
+2.6,flatline,sm2,1468205,311,0.021,1467894,identical value for >= 10 days (stuck sensor)
+2.6,flatline,sm4,1629819,730,0.045,1629089,identical value for >= 10 days (stuck sensor)
+2.6,flatline,sm8,1662103,517,0.031,1661586,identical value for >= 10 days (stuck sensor)
+2.6,flatline,sm20,1578067,3959,0.251,1574108,identical value for >= 30 days (stuck sensor)
+2.6,flatline,sm40,1459075,1616,0.111,1457459,identical value for >= 30 days (stuck sensor)
+2.6,spike,sm2,1467894,596,0.041,1467298,change > 8.0 points in 1 h with < 1.0 mm rain in the previous 6 h
+2.6,spike,sm4,1629089,642,0.039,1628447,change > 8.0 points in 1 h with < 1.0 mm rain in the previous 6 h
+2.6,spike,sm8,1661586,278,0.017,1661308,change > 8.0 points in 1 h with < 1.0 mm rain in the previous 6 h
+2.6,spike,sm20,1574108,171,0.011,1573937,change > 8.0 points in 1 h with < 1.0 mm rain in the previous 6 h
+2.6,spike,sm40,1457459,278,0.019,1457181,change > 8.0 points in 1 h with < 1.0 mm rain in the previous 6 h
+2.6b,rain_no_soil_response,prcp_mm,1957600,110,0.006,1957490,"rain >= 25 mm/h but surface soil rose < 1 point within 24 h (soil not frozen, not already wet): faulty rain gauge"
+2.6b,rain_year_implausible,prcp_mm,1957490,56823,2.903,1900667,annual rain > 1.8 x median of the station's other years and >= 5 hours >= 25 mm: rain record of that station-year cannot be trusted
+2.7,fill_short_gap,sm2,1467298,-12469,,1479767,linear interpolation of gaps <= 6 h inside the series (negative = values added)
+2.7,fill_short_gap,sm4,1628447,-10987,,1639434,linear interpolation of gaps <= 6 h inside the series (negative = values added)
+2.7,fill_short_gap,sm8,1661308,-5407,,1666715,linear interpolation of gaps <= 6 h inside the series (negative = values added)
+2.7,fill_short_gap,sm20,1573937,-5967,,1579904,linear interpolation of gaps <= 6 h inside the series (negative = values added)
+2.7,fill_short_gap,sm40,1457181,-6825,,1464006,linear interpolation of gaps <= 6 h inside the series (negative = values added)
+2.7,fill_short_gap,st2,1670663,-943,,1671606,linear interpolation of gaps <= 6 h inside the series (negative = values added)
+2.7,fill_short_gap,st8,1842298,-844,,1843142,linear interpolation of gaps <= 6 h inside the series (negative = values added)
+2.7,fill_short_gap,tair,1959511,-842,,1960353,linear interpolation of gaps <= 6 h inside the series (negative = values added)
+2.7,fill_short_gap,rh,1938266,-1473,,1939739,linear interpolation of gaps <= 6 h inside the series (negative = values added)

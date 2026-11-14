@@ -1,0 +1,10 @@
+step,what,why,result,time
+5.0,Nạp dữ liệu cho bộ hình RQ1,"cùng 22 trạm, cùng năm 2019–2024 với RQ1 ở Bước 3","1,157,376 giờ × 22 trạm (2019–2024); 48,976 dòng đặc trưng; 673 trận mưa sạch có số liệu độ ẩm đủ (trong 703 trận sạch Bước 3 tìm được); matplotlib 3.11.2",2026-10-14 11:58:38
+5.1,Hình phân phối mục tiêu,mức ẩm khác xa giữa trạm; thay đổi mỗi ngày lệch phải,"trung vị trạm 3.9–40.1 %; Δ24 trung vị -0.10, trung bình -0.00, max +39.6",2026-10-14 11:58:40
+5.2,Hình chuỗi thời gian 3 trạm,"thấy trực tiếp tầng nông phản ứng nhanh, tầng sâu chậm","Rogers Farm #1: biên độ 5 cm 34.1, 100 cm 18.7; Knox City: biên độ 5 cm 25.7, 100 cm 14.6; Sevilleta: biên độ 5 cm 14.6, 100 cm 2.3",2026-10-14 11:58:41
+5.3,Heatmap trạm × tháng,"kiểm tra nhịp mùa có đúng ở từng trạm, không chỉ ở đường trung bình",22 trạm; ẩm nhất tháng 2–6: 18; khô nhất tháng 7–10: 15; biên độ 2.6–16.9,2026-10-14 11:58:42
+5.4,"Boxplot theo tầng, mỗi trạm một đường",minh hoạ kiểm định ghép cặp Friedman của Bước 3,thay đổi mỗi ngày 0.96 → 0.13 (W 0.90); biên độ 10.2 → 5.3 (W 0.39),2026-10-14 11:58:42
+5.5,Scatter mưa – mức tăng ẩm,"quan hệ với biến ngoại sinh mạnh nhất, kèm độ tản","ρ trung vị theo trạm: 5 cm 0.52, 20 cm 0.53; 655 trận ở 20 cm",2026-10-14 11:58:43
+5.6,Heatmap tương quan Spearman (train),quan hệ đặc trưng – mục tiêu; tìm cặp trùng lặp,"mạnh nhất với Δ72: tair_mean72h -0.20; 5 cặp |ρ| > 0.95 (giữ cả, lý do ở trên)",2026-10-14 11:58:44
+5.7,"So sánh hai vùng, 4 khung",đại lượng khác đơn vị thì tách khung; ghi rõ cái nào chưa đủ bằng chứng,2/4 khác biệt có ý nghĩa sau Holm,2026-10-14 11:58:45
+5.8,Kiểm tra bộ hình RQ1,"đủ 7 hình, 300 dpi, có caption",7/7 hình đạt; caption ở report/table_step5_captions.csv,2026-10-14 11:58:45

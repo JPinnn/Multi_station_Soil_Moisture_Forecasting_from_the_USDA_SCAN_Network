@@ -1,0 +1,5 @@
+horizon_h,setting,skill_pooled_%,stations_better,n_stations,p_vs_base
+24,A. current (16 features),7.7322,16,22,
+24,F. final stage-2 model,10.4953,16,22,0.0042
+72,A. current (16 features),10.216,18,22,
+72,F. final stage-2 model,13.3115,17,22,0.0425

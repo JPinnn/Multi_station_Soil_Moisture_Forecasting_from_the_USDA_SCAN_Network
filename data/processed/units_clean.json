@@ -1,0 +1,14 @@
+{
+  "sm2": "%",
+  "sm4": "%",
+  "sm8": "%",
+  "sm20": "%",
+  "sm40": "%",
+  "st2": "degC",
+  "st8": "degC",
+  "tair": "degC",
+  "prcp_mm": "mm/h",
+  "rh": "%",
+  "srad": "W/m2",
+  "wind_ms": "m/s"
+}

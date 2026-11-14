@@ -1,0 +1,13 @@
+horizon_h,method,MAE_pts,MAE_mm,MAE_mm_Apr_Sep,MAE_depletion_%,p90_error_mm
+24,persistence,0.478,0.955,1.096,3.003,1.6
+24,climatology drift,0.462,0.925,1.05,2.914,1.6
+24,A. current (16 features),0.425,0.85,0.944,2.673,1.256
+24,B. + GFS (nearest cell),0.42,0.839,0.932,2.648,1.264
+24,F. final stage-2 model,0.414,0.828,0.92,2.611,1.238
+24,C. + future rain (oracle),0.39,0.78,0.884,2.462,1.267
+72,persistence,1.052,2.105,2.474,6.545,4.6
+72,climatology drift,1.011,2.022,2.344,6.273,4.0
+72,A. current (16 features),0.905,1.81,2.061,5.57,3.197
+72,B. + GFS (nearest cell),0.872,1.745,2.022,5.408,3.168
+72,F. final stage-2 model,0.873,1.745,2.029,5.411,3.243
+72,C. + future rain (oracle),0.759,1.517,1.749,4.743,3.044

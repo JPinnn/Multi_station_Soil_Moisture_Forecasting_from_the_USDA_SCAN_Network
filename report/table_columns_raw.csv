@@ -1,0 +1,582 @@
+col,station_id,station_name,variable,short
+CPER (2197) Soil Moisture Percent -2in (pct),2197,CPER,Soil Moisture Percent -2in (pct),sm2
+CPER (2197) Soil Moisture Percent -4in (pct),2197,CPER,Soil Moisture Percent -4in (pct),sm4
+CPER (2197) Soil Moisture Percent -8in (pct),2197,CPER,Soil Moisture Percent -8in (pct),sm8
+CPER (2197) Soil Moisture Percent -20in (pct),2197,CPER,Soil Moisture Percent -20in (pct),sm20
+CPER (2197) Soil Moisture Percent -40in (pct),2197,CPER,Soil Moisture Percent -40in (pct),sm40
+CPER (2197) Soil Moisture Percent -2in QC Flag,2197,CPER,Soil Moisture Percent -2in QC Flag,qc2
+CPER (2197) Soil Moisture Percent -4in QC Flag,2197,CPER,Soil Moisture Percent -4in QC Flag,qc4
+CPER (2197) Soil Moisture Percent -8in QC Flag,2197,CPER,Soil Moisture Percent -8in QC Flag,qc8
+CPER (2197) Soil Moisture Percent -20in QC Flag,2197,CPER,Soil Moisture Percent -20in QC Flag,qc20
+CPER (2197) Soil Moisture Percent -40in QC Flag,2197,CPER,Soil Moisture Percent -40in QC Flag,qc40
+CPER (2197) Soil Temperature Observed -2in (degF),2197,CPER,Soil Temperature Observed -2in (degF),st2
+CPER (2197) Soil Temperature Observed -8in (degF),2197,CPER,Soil Temperature Observed -8in (degF),st8
+CPER (2197) Precipitation Increment (in),2197,CPER,Precipitation Increment (in),prcp
+CPER (2197) Air Temperature Observed (degF),2197,CPER,Air Temperature Observed (degF),tair
+CPER (2197) Relative Humidity (pct),2197,CPER,Relative Humidity (pct),rh
+CPER (2197) Solar Radiation Average (watt/m2),2197,CPER,Solar Radiation Average (watt/m2),srad
+CPER (2197) Wind Speed Average (mph),2197,CPER,Wind Speed Average (mph),wind
+Nunn #1 (2017) Soil Moisture Percent -2in (pct),2017,Nunn #1,Soil Moisture Percent -2in (pct),sm2
+Nunn #1 (2017) Soil Moisture Percent -4in (pct),2017,Nunn #1,Soil Moisture Percent -4in (pct),sm4
+Nunn #1 (2017) Soil Moisture Percent -8in (pct),2017,Nunn #1,Soil Moisture Percent -8in (pct),sm8
+Nunn #1 (2017) Soil Moisture Percent -20in (pct),2017,Nunn #1,Soil Moisture Percent -20in (pct),sm20
+Nunn #1 (2017) Soil Moisture Percent -40in (pct),2017,Nunn #1,Soil Moisture Percent -40in (pct),sm40
+Nunn #1 (2017) Soil Moisture Percent -2in QC Flag,2017,Nunn #1,Soil Moisture Percent -2in QC Flag,qc2
+Nunn #1 (2017) Soil Moisture Percent -4in QC Flag,2017,Nunn #1,Soil Moisture Percent -4in QC Flag,qc4
+Nunn #1 (2017) Soil Moisture Percent -8in QC Flag,2017,Nunn #1,Soil Moisture Percent -8in QC Flag,qc8
+Nunn #1 (2017) Soil Moisture Percent -20in QC Flag,2017,Nunn #1,Soil Moisture Percent -20in QC Flag,qc20
+Nunn #1 (2017) Soil Moisture Percent -40in QC Flag,2017,Nunn #1,Soil Moisture Percent -40in QC Flag,qc40
+Nunn #1 (2017) Soil Temperature Observed -2in (degF),2017,Nunn #1,Soil Temperature Observed -2in (degF),st2
+Nunn #1 (2017) Soil Temperature Observed -8in (degF),2017,Nunn #1,Soil Temperature Observed -8in (degF),st8
+Nunn #1 (2017) Precipitation Increment (in),2017,Nunn #1,Precipitation Increment (in),prcp
+Nunn #1 (2017) Air Temperature Observed (degF),2017,Nunn #1,Air Temperature Observed (degF),tair
+Nunn #1 (2017) Relative Humidity (pct),2017,Nunn #1,Relative Humidity (pct),rh
+Nunn #1 (2017) Solar Radiation Average (watt/m2),2017,Nunn #1,Solar Radiation Average (watt/m2),srad
+Nunn #1 (2017) Wind Speed Average (mph),2017,Nunn #1,Wind Speed Average (mph),wind
+Abrams (2092) Soil Moisture Percent -2in (pct),2092,Abrams,Soil Moisture Percent -2in (pct),sm2
+Abrams (2092) Soil Moisture Percent -4in (pct),2092,Abrams,Soil Moisture Percent -4in (pct),sm4
+Abrams (2092) Soil Moisture Percent -8in (pct),2092,Abrams,Soil Moisture Percent -8in (pct),sm8
+Abrams (2092) Soil Moisture Percent -20in (pct),2092,Abrams,Soil Moisture Percent -20in (pct),sm20
+Abrams (2092) Soil Moisture Percent -40in (pct),2092,Abrams,Soil Moisture Percent -40in (pct),sm40
+Abrams (2092) Soil Moisture Percent -2in QC Flag,2092,Abrams,Soil Moisture Percent -2in QC Flag,qc2
+Abrams (2092) Soil Moisture Percent -4in QC Flag,2092,Abrams,Soil Moisture Percent -4in QC Flag,qc4
+Abrams (2092) Soil Moisture Percent -8in QC Flag,2092,Abrams,Soil Moisture Percent -8in QC Flag,qc8
+Abrams (2092) Soil Moisture Percent -20in QC Flag,2092,Abrams,Soil Moisture Percent -20in QC Flag,qc20
+Abrams (2092) Soil Moisture Percent -40in QC Flag,2092,Abrams,Soil Moisture Percent -40in QC Flag,qc40
+Abrams (2092) Soil Temperature Observed -2in (degF),2092,Abrams,Soil Temperature Observed -2in (degF),st2
+Abrams (2092) Soil Temperature Observed -8in (degF),2092,Abrams,Soil Temperature Observed -8in (degF),st8
+Abrams (2092) Precipitation Increment (in),2092,Abrams,Precipitation Increment (in),prcp
+Abrams (2092) Air Temperature Observed (degF),2092,Abrams,Air Temperature Observed (degF),tair
+Abrams (2092) Relative Humidity (pct),2092,Abrams,Relative Humidity (pct),rh
+Abrams (2092) Solar Radiation Average (watt/m2),2092,Abrams,Solar Radiation Average (watt/m2),srad
+Abrams (2092) Wind Speed Average (mph),2092,Abrams,Wind Speed Average (mph),wind
+Centralia Lake (2094) Soil Moisture Percent -2in (pct),2094,Centralia Lake,Soil Moisture Percent -2in (pct),sm2
+Centralia Lake (2094) Soil Moisture Percent -4in (pct),2094,Centralia Lake,Soil Moisture Percent -4in (pct),sm4
+Centralia Lake (2094) Soil Moisture Percent -8in (pct),2094,Centralia Lake,Soil Moisture Percent -8in (pct),sm8
+Centralia Lake (2094) Soil Moisture Percent -20in (pct),2094,Centralia Lake,Soil Moisture Percent -20in (pct),sm20
+Centralia Lake (2094) Soil Moisture Percent -40in (pct),2094,Centralia Lake,Soil Moisture Percent -40in (pct),sm40
+Centralia Lake (2094) Soil Moisture Percent -2in QC Flag,2094,Centralia Lake,Soil Moisture Percent -2in QC Flag,qc2
+Centralia Lake (2094) Soil Moisture Percent -4in QC Flag,2094,Centralia Lake,Soil Moisture Percent -4in QC Flag,qc4
+Centralia Lake (2094) Soil Moisture Percent -8in QC Flag,2094,Centralia Lake,Soil Moisture Percent -8in QC Flag,qc8
+Centralia Lake (2094) Soil Moisture Percent -20in QC Flag,2094,Centralia Lake,Soil Moisture Percent -20in QC Flag,qc20
+Centralia Lake (2094) Soil Moisture Percent -40in QC Flag,2094,Centralia Lake,Soil Moisture Percent -40in QC Flag,qc40
+Centralia Lake (2094) Soil Temperature Observed -2in (degF),2094,Centralia Lake,Soil Temperature Observed -2in (degF),st2
+Centralia Lake (2094) Soil Temperature Observed -8in (degF),2094,Centralia Lake,Soil Temperature Observed -8in (degF),st8
+Centralia Lake (2094) Precipitation Increment (in),2094,Centralia Lake,Precipitation Increment (in),prcp
+Centralia Lake (2094) Air Temperature Observed (degF),2094,Centralia Lake,Air Temperature Observed (degF),tair
+Centralia Lake (2094) Relative Humidity (pct),2094,Centralia Lake,Relative Humidity (pct),rh
+Centralia Lake (2094) Solar Radiation Average (watt/m2),2094,Centralia Lake,Solar Radiation Average (watt/m2),srad
+Centralia Lake (2094) Wind Speed Average (mph),2094,Centralia Lake,Wind Speed Average (mph),wind
+Iowa Tribe (3057) Soil Moisture Percent -4in (pct),3057,Iowa Tribe,Soil Moisture Percent -4in (pct),sm4
+Iowa Tribe (3057) Soil Moisture Percent -8in (pct),3057,Iowa Tribe,Soil Moisture Percent -8in (pct),sm8
+Iowa Tribe (3057) Soil Moisture Percent -20in (pct),3057,Iowa Tribe,Soil Moisture Percent -20in (pct),sm20
+Iowa Tribe (3057) Soil Moisture Percent -40in (pct),3057,Iowa Tribe,Soil Moisture Percent -40in (pct),sm40
+Iowa Tribe (3057) Soil Moisture Percent -4in QC Flag,3057,Iowa Tribe,Soil Moisture Percent -4in QC Flag,qc4
+Iowa Tribe (3057) Soil Moisture Percent -8in QC Flag,3057,Iowa Tribe,Soil Moisture Percent -8in QC Flag,qc8
+Iowa Tribe (3057) Soil Moisture Percent -20in QC Flag,3057,Iowa Tribe,Soil Moisture Percent -20in QC Flag,qc20
+Iowa Tribe (3057) Soil Moisture Percent -40in QC Flag,3057,Iowa Tribe,Soil Moisture Percent -40in QC Flag,qc40
+Iowa Tribe (3057) Soil Temperature Observed -8in (degF),3057,Iowa Tribe,Soil Temperature Observed -8in (degF),st8
+Iowa Tribe (3057) Precipitation Increment (in),3057,Iowa Tribe,Precipitation Increment (in),prcp
+Iowa Tribe (3057) Air Temperature Observed (degF),3057,Iowa Tribe,Air Temperature Observed (degF),tair
+Iowa Tribe (3057) Relative Humidity (pct),3057,Iowa Tribe,Relative Humidity (pct),rh
+Iowa Tribe (3057) Solar Radiation Average (watt/m2),3057,Iowa Tribe,Solar Radiation Average (watt/m2),srad
+Iowa Tribe (3057) Wind Speed Average (mph),3057,Iowa Tribe,Wind Speed Average (mph),wind
+Ku-Nesa (2147) Soil Moisture Percent -2in (pct),2147,Ku-Nesa,Soil Moisture Percent -2in (pct),sm2
+Ku-Nesa (2147) Soil Moisture Percent -4in (pct),2147,Ku-Nesa,Soil Moisture Percent -4in (pct),sm4
+Ku-Nesa (2147) Soil Moisture Percent -8in (pct),2147,Ku-Nesa,Soil Moisture Percent -8in (pct),sm8
+Ku-Nesa (2147) Soil Moisture Percent -20in (pct),2147,Ku-Nesa,Soil Moisture Percent -20in (pct),sm20
+Ku-Nesa (2147) Soil Moisture Percent -40in (pct),2147,Ku-Nesa,Soil Moisture Percent -40in (pct),sm40
+Ku-Nesa (2147) Soil Moisture Percent -2in QC Flag,2147,Ku-Nesa,Soil Moisture Percent -2in QC Flag,qc2
+Ku-Nesa (2147) Soil Moisture Percent -4in QC Flag,2147,Ku-Nesa,Soil Moisture Percent -4in QC Flag,qc4
+Ku-Nesa (2147) Soil Moisture Percent -8in QC Flag,2147,Ku-Nesa,Soil Moisture Percent -8in QC Flag,qc8
+Ku-Nesa (2147) Soil Moisture Percent -20in QC Flag,2147,Ku-Nesa,Soil Moisture Percent -20in QC Flag,qc20
+Ku-Nesa (2147) Soil Moisture Percent -40in QC Flag,2147,Ku-Nesa,Soil Moisture Percent -40in QC Flag,qc40
+Ku-Nesa (2147) Soil Temperature Observed -2in (degF),2147,Ku-Nesa,Soil Temperature Observed -2in (degF),st2
+Ku-Nesa (2147) Soil Temperature Observed -8in (degF),2147,Ku-Nesa,Soil Temperature Observed -8in (degF),st8
+Ku-Nesa (2147) Precipitation Increment (in),2147,Ku-Nesa,Precipitation Increment (in),prcp
+Ku-Nesa (2147) Air Temperature Observed (degF),2147,Ku-Nesa,Air Temperature Observed (degF),tair
+Ku-Nesa (2147) Relative Humidity (pct),2147,Ku-Nesa,Relative Humidity (pct),rh
+Ku-Nesa (2147) Solar Radiation Average (watt/m2),2147,Ku-Nesa,Solar Radiation Average (watt/m2),srad
+Ku-Nesa (2147) Wind Speed Average (mph),2147,Ku-Nesa,Wind Speed Average (mph),wind
+Phillipsburg (2093) Soil Moisture Percent -2in (pct),2093,Phillipsburg,Soil Moisture Percent -2in (pct),sm2
+Phillipsburg (2093) Soil Moisture Percent -4in (pct),2093,Phillipsburg,Soil Moisture Percent -4in (pct),sm4
+Phillipsburg (2093) Soil Moisture Percent -8in (pct),2093,Phillipsburg,Soil Moisture Percent -8in (pct),sm8
+Phillipsburg (2093) Soil Moisture Percent -20in (pct),2093,Phillipsburg,Soil Moisture Percent -20in (pct),sm20
+Phillipsburg (2093) Soil Moisture Percent -40in (pct),2093,Phillipsburg,Soil Moisture Percent -40in (pct),sm40
+Phillipsburg (2093) Soil Moisture Percent -2in QC Flag,2093,Phillipsburg,Soil Moisture Percent -2in QC Flag,qc2
+Phillipsburg (2093) Soil Moisture Percent -4in QC Flag,2093,Phillipsburg,Soil Moisture Percent -4in QC Flag,qc4
+Phillipsburg (2093) Soil Moisture Percent -8in QC Flag,2093,Phillipsburg,Soil Moisture Percent -8in QC Flag,qc8
+Phillipsburg (2093) Soil Moisture Percent -20in QC Flag,2093,Phillipsburg,Soil Moisture Percent -20in QC Flag,qc20
+Phillipsburg (2093) Soil Moisture Percent -40in QC Flag,2093,Phillipsburg,Soil Moisture Percent -40in QC Flag,qc40
+Phillipsburg (2093) Soil Temperature Observed -2in (degF),2093,Phillipsburg,Soil Temperature Observed -2in (degF),st2
+Phillipsburg (2093) Soil Temperature Observed -8in (degF),2093,Phillipsburg,Soil Temperature Observed -8in (degF),st8
+Phillipsburg (2093) Precipitation Increment (in),2093,Phillipsburg,Precipitation Increment (in),prcp
+Phillipsburg (2093) Air Temperature Observed (degF),2093,Phillipsburg,Air Temperature Observed (degF),tair
+Phillipsburg (2093) Relative Humidity (pct),2093,Phillipsburg,Relative Humidity (pct),rh
+Phillipsburg (2093) Solar Radiation Average (watt/m2),2093,Phillipsburg,Solar Radiation Average (watt/m2),srad
+Phillipsburg (2093) Wind Speed Average (mph),2093,Phillipsburg,Wind Speed Average (mph),wind
+Johnson Farm (2111) Soil Moisture Percent -2in (pct),2111,Johnson Farm,Soil Moisture Percent -2in (pct),sm2
+Johnson Farm (2111) Soil Moisture Percent -4in (pct),2111,Johnson Farm,Soil Moisture Percent -4in (pct),sm4
+Johnson Farm (2111) Soil Moisture Percent -8in (pct),2111,Johnson Farm,Soil Moisture Percent -8in (pct),sm8
+Johnson Farm (2111) Soil Moisture Percent -20in (pct),2111,Johnson Farm,Soil Moisture Percent -20in (pct),sm20
+Johnson Farm (2111) Soil Moisture Percent -40in (pct),2111,Johnson Farm,Soil Moisture Percent -40in (pct),sm40
+Johnson Farm (2111) Soil Moisture Percent -2in QC Flag,2111,Johnson Farm,Soil Moisture Percent -2in QC Flag,qc2
+Johnson Farm (2111) Soil Moisture Percent -4in QC Flag,2111,Johnson Farm,Soil Moisture Percent -4in QC Flag,qc4
+Johnson Farm (2111) Soil Moisture Percent -8in QC Flag,2111,Johnson Farm,Soil Moisture Percent -8in QC Flag,qc8
+Johnson Farm (2111) Soil Moisture Percent -20in QC Flag,2111,Johnson Farm,Soil Moisture Percent -20in QC Flag,qc20
+Johnson Farm (2111) Soil Moisture Percent -40in QC Flag,2111,Johnson Farm,Soil Moisture Percent -40in QC Flag,qc40
+Johnson Farm (2111) Soil Temperature Observed -2in (degF),2111,Johnson Farm,Soil Temperature Observed -2in (degF),st2
+Johnson Farm (2111) Soil Temperature Observed -8in (degF),2111,Johnson Farm,Soil Temperature Observed -8in (degF),st8
+Johnson Farm (2111) Precipitation Increment (in),2111,Johnson Farm,Precipitation Increment (in),prcp
+Johnson Farm (2111) Air Temperature Observed (degF),2111,Johnson Farm,Air Temperature Observed (degF),tair
+Johnson Farm (2111) Relative Humidity (pct),2111,Johnson Farm,Relative Humidity (pct),rh
+Johnson Farm (2111) Solar Radiation Average (watt/m2),2111,Johnson Farm,Solar Radiation Average (watt/m2),srad
+Johnson Farm (2111) Wind Speed Average (mph),2111,Johnson Farm,Wind Speed Average (mph),wind
+Rogers Farm #1 (2001) Soil Moisture Percent -2in (pct),2001,Rogers Farm #1,Soil Moisture Percent -2in (pct),sm2
+Rogers Farm #1 (2001) Soil Moisture Percent -4in (pct),2001,Rogers Farm #1,Soil Moisture Percent -4in (pct),sm4
+Rogers Farm #1 (2001) Soil Moisture Percent -8in (pct),2001,Rogers Farm #1,Soil Moisture Percent -8in (pct),sm8
+Rogers Farm #1 (2001) Soil Moisture Percent -20in (pct),2001,Rogers Farm #1,Soil Moisture Percent -20in (pct),sm20
+Rogers Farm #1 (2001) Soil Moisture Percent -40in (pct),2001,Rogers Farm #1,Soil Moisture Percent -40in (pct),sm40
+Rogers Farm #1 (2001) Soil Moisture Percent -2in QC Flag,2001,Rogers Farm #1,Soil Moisture Percent -2in QC Flag,qc2
+Rogers Farm #1 (2001) Soil Moisture Percent -4in QC Flag,2001,Rogers Farm #1,Soil Moisture Percent -4in QC Flag,qc4
+Rogers Farm #1 (2001) Soil Moisture Percent -8in QC Flag,2001,Rogers Farm #1,Soil Moisture Percent -8in QC Flag,qc8
+Rogers Farm #1 (2001) Soil Moisture Percent -20in QC Flag,2001,Rogers Farm #1,Soil Moisture Percent -20in QC Flag,qc20
+Rogers Farm #1 (2001) Soil Moisture Percent -40in QC Flag,2001,Rogers Farm #1,Soil Moisture Percent -40in QC Flag,qc40
+Rogers Farm #1 (2001) Soil Temperature Observed -2in (degF),2001,Rogers Farm #1,Soil Temperature Observed -2in (degF),st2
+Rogers Farm #1 (2001) Soil Temperature Observed -8in (degF),2001,Rogers Farm #1,Soil Temperature Observed -8in (degF),st8
+Rogers Farm #1 (2001) Precipitation Increment (in),2001,Rogers Farm #1,Precipitation Increment (in),prcp
+Rogers Farm #1 (2001) Air Temperature Observed (degF),2001,Rogers Farm #1,Air Temperature Observed (degF),tair
+Rogers Farm #1 (2001) Relative Humidity (pct),2001,Rogers Farm #1,Relative Humidity (pct),rh
+Rogers Farm #1 (2001) Solar Radiation Average (watt/m2),2001,Rogers Farm #1,Solar Radiation Average (watt/m2),srad
+Rogers Farm #1 (2001) Wind Speed Average (mph),2001,Rogers Farm #1,Wind Speed Average (mph),wind
+Adams Ranch #1 (2015) Soil Moisture Percent -2in (pct),2015,Adams Ranch #1,Soil Moisture Percent -2in (pct),sm2
+Adams Ranch #1 (2015) Soil Moisture Percent -4in (pct),2015,Adams Ranch #1,Soil Moisture Percent -4in (pct),sm4
+Adams Ranch #1 (2015) Soil Moisture Percent -8in (pct),2015,Adams Ranch #1,Soil Moisture Percent -8in (pct),sm8
+Adams Ranch #1 (2015) Soil Moisture Percent -20in (pct),2015,Adams Ranch #1,Soil Moisture Percent -20in (pct),sm20
+Adams Ranch #1 (2015) Soil Moisture Percent -40in (pct),2015,Adams Ranch #1,Soil Moisture Percent -40in (pct),sm40
+Adams Ranch #1 (2015) Soil Moisture Percent -2in QC Flag,2015,Adams Ranch #1,Soil Moisture Percent -2in QC Flag,qc2
+Adams Ranch #1 (2015) Soil Moisture Percent -4in QC Flag,2015,Adams Ranch #1,Soil Moisture Percent -4in QC Flag,qc4
+Adams Ranch #1 (2015) Soil Moisture Percent -8in QC Flag,2015,Adams Ranch #1,Soil Moisture Percent -8in QC Flag,qc8
+Adams Ranch #1 (2015) Soil Moisture Percent -20in QC Flag,2015,Adams Ranch #1,Soil Moisture Percent -20in QC Flag,qc20
+Adams Ranch #1 (2015) Soil Moisture Percent -40in QC Flag,2015,Adams Ranch #1,Soil Moisture Percent -40in QC Flag,qc40
+Adams Ranch #1 (2015) Soil Temperature Observed -2in (degF),2015,Adams Ranch #1,Soil Temperature Observed -2in (degF),st2
+Adams Ranch #1 (2015) Soil Temperature Observed -8in (degF),2015,Adams Ranch #1,Soil Temperature Observed -8in (degF),st8
+Adams Ranch #1 (2015) Precipitation Increment (in),2015,Adams Ranch #1,Precipitation Increment (in),prcp
+Adams Ranch #1 (2015) Air Temperature Observed (degF),2015,Adams Ranch #1,Air Temperature Observed (degF),tair
+Adams Ranch #1 (2015) Relative Humidity (pct),2015,Adams Ranch #1,Relative Humidity (pct),rh
+Adams Ranch #1 (2015) Solar Radiation Average (watt/m2),2015,Adams Ranch #1,Solar Radiation Average (watt/m2),srad
+Adams Ranch #1 (2015) Wind Speed Average (mph),2015,Adams Ranch #1,Wind Speed Average (mph),wind
+Alcalde (2172) Soil Moisture Percent -2in (pct),2172,Alcalde,Soil Moisture Percent -2in (pct),sm2
+Alcalde (2172) Soil Moisture Percent -4in (pct),2172,Alcalde,Soil Moisture Percent -4in (pct),sm4
+Alcalde (2172) Soil Moisture Percent -8in (pct),2172,Alcalde,Soil Moisture Percent -8in (pct),sm8
+Alcalde (2172) Soil Moisture Percent -20in (pct),2172,Alcalde,Soil Moisture Percent -20in (pct),sm20
+Alcalde (2172) Soil Moisture Percent -40in (pct),2172,Alcalde,Soil Moisture Percent -40in (pct),sm40
+Alcalde (2172) Soil Moisture Percent -2in QC Flag,2172,Alcalde,Soil Moisture Percent -2in QC Flag,qc2
+Alcalde (2172) Soil Moisture Percent -4in QC Flag,2172,Alcalde,Soil Moisture Percent -4in QC Flag,qc4
+Alcalde (2172) Soil Moisture Percent -8in QC Flag,2172,Alcalde,Soil Moisture Percent -8in QC Flag,qc8
+Alcalde (2172) Soil Moisture Percent -20in QC Flag,2172,Alcalde,Soil Moisture Percent -20in QC Flag,qc20
+Alcalde (2172) Soil Moisture Percent -40in QC Flag,2172,Alcalde,Soil Moisture Percent -40in QC Flag,qc40
+Alcalde (2172) Soil Temperature Observed -2in (degF),2172,Alcalde,Soil Temperature Observed -2in (degF),st2
+Alcalde (2172) Soil Temperature Observed -8in (degF),2172,Alcalde,Soil Temperature Observed -8in (degF),st8
+Alcalde (2172) Precipitation Increment (in),2172,Alcalde,Precipitation Increment (in),prcp
+Alcalde (2172) Air Temperature Observed (degF),2172,Alcalde,Air Temperature Observed (degF),tair
+Alcalde (2172) Relative Humidity (pct),2172,Alcalde,Relative Humidity (pct),rh
+Alcalde (2172) Solar Radiation Average (watt/m2),2172,Alcalde,Solar Radiation Average (watt/m2),srad
+Alcalde (2172) Wind Speed Average (mph),2172,Alcalde,Wind Speed Average (mph),wind
+Crossroads (2107) Soil Moisture Percent -2in (pct),2107,Crossroads,Soil Moisture Percent -2in (pct),sm2
+Crossroads (2107) Soil Moisture Percent -4in (pct),2107,Crossroads,Soil Moisture Percent -4in (pct),sm4
+Crossroads (2107) Soil Moisture Percent -8in (pct),2107,Crossroads,Soil Moisture Percent -8in (pct),sm8
+Crossroads (2107) Soil Moisture Percent -20in (pct),2107,Crossroads,Soil Moisture Percent -20in (pct),sm20
+Crossroads (2107) Soil Moisture Percent -40in (pct),2107,Crossroads,Soil Moisture Percent -40in (pct),sm40
+Crossroads (2107) Soil Moisture Percent -2in QC Flag,2107,Crossroads,Soil Moisture Percent -2in QC Flag,qc2
+Crossroads (2107) Soil Moisture Percent -4in QC Flag,2107,Crossroads,Soil Moisture Percent -4in QC Flag,qc4
+Crossroads (2107) Soil Moisture Percent -8in QC Flag,2107,Crossroads,Soil Moisture Percent -8in QC Flag,qc8
+Crossroads (2107) Soil Moisture Percent -20in QC Flag,2107,Crossroads,Soil Moisture Percent -20in QC Flag,qc20
+Crossroads (2107) Soil Moisture Percent -40in QC Flag,2107,Crossroads,Soil Moisture Percent -40in QC Flag,qc40
+Crossroads (2107) Soil Temperature Observed -2in (degF),2107,Crossroads,Soil Temperature Observed -2in (degF),st2
+Crossroads (2107) Soil Temperature Observed -8in (degF),2107,Crossroads,Soil Temperature Observed -8in (degF),st8
+Crossroads (2107) Precipitation Increment (in),2107,Crossroads,Precipitation Increment (in),prcp
+Crossroads (2107) Air Temperature Observed (degF),2107,Crossroads,Air Temperature Observed (degF),tair
+Crossroads (2107) Relative Humidity (pct),2107,Crossroads,Relative Humidity (pct),rh
+Crossroads (2107) Solar Radiation Average (watt/m2),2107,Crossroads,Solar Radiation Average (watt/m2),srad
+Crossroads (2107) Wind Speed Average (mph),2107,Crossroads,Wind Speed Average (mph),wind
+Jornada Exp Range (2168) Soil Moisture Percent -2in (pct),2168,Jornada Exp Range,Soil Moisture Percent -2in (pct),sm2
+Jornada Exp Range (2168) Soil Moisture Percent -4in (pct),2168,Jornada Exp Range,Soil Moisture Percent -4in (pct),sm4
+Jornada Exp Range (2168) Soil Moisture Percent -8in (pct),2168,Jornada Exp Range,Soil Moisture Percent -8in (pct),sm8
+Jornada Exp Range (2168) Soil Moisture Percent -20in (pct),2168,Jornada Exp Range,Soil Moisture Percent -20in (pct),sm20
+Jornada Exp Range (2168) Soil Moisture Percent -40in (pct),2168,Jornada Exp Range,Soil Moisture Percent -40in (pct),sm40
+Jornada Exp Range (2168) Soil Moisture Percent -2in QC Flag,2168,Jornada Exp Range,Soil Moisture Percent -2in QC Flag,qc2
+Jornada Exp Range (2168) Soil Moisture Percent -4in QC Flag,2168,Jornada Exp Range,Soil Moisture Percent -4in QC Flag,qc4
+Jornada Exp Range (2168) Soil Moisture Percent -8in QC Flag,2168,Jornada Exp Range,Soil Moisture Percent -8in QC Flag,qc8
+Jornada Exp Range (2168) Soil Moisture Percent -20in QC Flag,2168,Jornada Exp Range,Soil Moisture Percent -20in QC Flag,qc20
+Jornada Exp Range (2168) Soil Moisture Percent -40in QC Flag,2168,Jornada Exp Range,Soil Moisture Percent -40in QC Flag,qc40
+Jornada Exp Range (2168) Soil Temperature Observed -2in (degF),2168,Jornada Exp Range,Soil Temperature Observed -2in (degF),st2
+Jornada Exp Range (2168) Soil Temperature Observed -8in (degF),2168,Jornada Exp Range,Soil Temperature Observed -8in (degF),st8
+Jornada Exp Range (2168) Precipitation Increment (in),2168,Jornada Exp Range,Precipitation Increment (in),prcp
+Jornada Exp Range (2168) Air Temperature Observed (degF),2168,Jornada Exp Range,Air Temperature Observed (degF),tair
+Jornada Exp Range (2168) Relative Humidity (pct),2168,Jornada Exp Range,Relative Humidity (pct),rh
+Jornada Exp Range (2168) Solar Radiation Average (watt/m2),2168,Jornada Exp Range,Solar Radiation Average (watt/m2),srad
+Jornada Exp Range (2168) Wind Speed Average (mph),2168,Jornada Exp Range,Wind Speed Average (mph),wind
+Los Lunas PMC (2169) Soil Moisture Percent -2in (pct),2169,Los Lunas PMC,Soil Moisture Percent -2in (pct),sm2
+Los Lunas PMC (2169) Soil Moisture Percent -4in (pct),2169,Los Lunas PMC,Soil Moisture Percent -4in (pct),sm4
+Los Lunas PMC (2169) Soil Moisture Percent -8in (pct),2169,Los Lunas PMC,Soil Moisture Percent -8in (pct),sm8
+Los Lunas PMC (2169) Soil Moisture Percent -20in (pct),2169,Los Lunas PMC,Soil Moisture Percent -20in (pct),sm20
+Los Lunas PMC (2169) Soil Moisture Percent -40in (pct),2169,Los Lunas PMC,Soil Moisture Percent -40in (pct),sm40
+Los Lunas PMC (2169) Soil Moisture Percent -2in QC Flag,2169,Los Lunas PMC,Soil Moisture Percent -2in QC Flag,qc2
+Los Lunas PMC (2169) Soil Moisture Percent -4in QC Flag,2169,Los Lunas PMC,Soil Moisture Percent -4in QC Flag,qc4
+Los Lunas PMC (2169) Soil Moisture Percent -8in QC Flag,2169,Los Lunas PMC,Soil Moisture Percent -8in QC Flag,qc8
+Los Lunas PMC (2169) Soil Moisture Percent -20in QC Flag,2169,Los Lunas PMC,Soil Moisture Percent -20in QC Flag,qc20
+Los Lunas PMC (2169) Soil Moisture Percent -40in QC Flag,2169,Los Lunas PMC,Soil Moisture Percent -40in QC Flag,qc40
+Los Lunas PMC (2169) Soil Temperature Observed -2in (degF),2169,Los Lunas PMC,Soil Temperature Observed -2in (degF),st2
+Los Lunas PMC (2169) Soil Temperature Observed -8in (degF),2169,Los Lunas PMC,Soil Temperature Observed -8in (degF),st8
+Los Lunas PMC (2169) Precipitation Increment (in),2169,Los Lunas PMC,Precipitation Increment (in),prcp
+Los Lunas PMC (2169) Air Temperature Observed (degF),2169,Los Lunas PMC,Air Temperature Observed (degF),tair
+Los Lunas PMC (2169) Relative Humidity (pct),2169,Los Lunas PMC,Relative Humidity (pct),rh
+Los Lunas PMC (2169) Solar Radiation Average (watt/m2),2169,Los Lunas PMC,Solar Radiation Average (watt/m2),srad
+Los Lunas PMC (2169) Wind Speed Average (mph),2169,Los Lunas PMC,Wind Speed Average (mph),wind
+Sevilleta (2171) Soil Moisture Percent -2in (pct),2171,Sevilleta,Soil Moisture Percent -2in (pct),sm2
+Sevilleta (2171) Soil Moisture Percent -4in (pct),2171,Sevilleta,Soil Moisture Percent -4in (pct),sm4
+Sevilleta (2171) Soil Moisture Percent -8in (pct),2171,Sevilleta,Soil Moisture Percent -8in (pct),sm8
+Sevilleta (2171) Soil Moisture Percent -20in (pct),2171,Sevilleta,Soil Moisture Percent -20in (pct),sm20
+Sevilleta (2171) Soil Moisture Percent -40in (pct),2171,Sevilleta,Soil Moisture Percent -40in (pct),sm40
+Sevilleta (2171) Soil Moisture Percent -2in QC Flag,2171,Sevilleta,Soil Moisture Percent -2in QC Flag,qc2
+Sevilleta (2171) Soil Moisture Percent -4in QC Flag,2171,Sevilleta,Soil Moisture Percent -4in QC Flag,qc4
+Sevilleta (2171) Soil Moisture Percent -8in QC Flag,2171,Sevilleta,Soil Moisture Percent -8in QC Flag,qc8
+Sevilleta (2171) Soil Moisture Percent -20in QC Flag,2171,Sevilleta,Soil Moisture Percent -20in QC Flag,qc20
+Sevilleta (2171) Soil Moisture Percent -40in QC Flag,2171,Sevilleta,Soil Moisture Percent -40in QC Flag,qc40
+Sevilleta (2171) Soil Temperature Observed -2in (degF),2171,Sevilleta,Soil Temperature Observed -2in (degF),st2
+Sevilleta (2171) Soil Temperature Observed -8in (degF),2171,Sevilleta,Soil Temperature Observed -8in (degF),st8
+Sevilleta (2171) Precipitation Increment (in),2171,Sevilleta,Precipitation Increment (in),prcp
+Sevilleta (2171) Air Temperature Observed (degF),2171,Sevilleta,Air Temperature Observed (degF),tair
+Sevilleta (2171) Relative Humidity (pct),2171,Sevilleta,Relative Humidity (pct),rh
+Sevilleta (2171) Solar Radiation Average (watt/m2),2171,Sevilleta,Solar Radiation Average (watt/m2),srad
+Sevilleta (2171) Wind Speed Average (mph),2171,Sevilleta,Wind Speed Average (mph),wind
+Willow Wells (2108) Soil Moisture Percent -2in (pct),2108,Willow Wells,Soil Moisture Percent -2in (pct),sm2
+Willow Wells (2108) Soil Moisture Percent -4in (pct),2108,Willow Wells,Soil Moisture Percent -4in (pct),sm4
+Willow Wells (2108) Soil Moisture Percent -8in (pct),2108,Willow Wells,Soil Moisture Percent -8in (pct),sm8
+Willow Wells (2108) Soil Moisture Percent -20in (pct),2108,Willow Wells,Soil Moisture Percent -20in (pct),sm20
+Willow Wells (2108) Soil Moisture Percent -40in (pct),2108,Willow Wells,Soil Moisture Percent -40in (pct),sm40
+Willow Wells (2108) Soil Moisture Percent -2in QC Flag,2108,Willow Wells,Soil Moisture Percent -2in QC Flag,qc2
+Willow Wells (2108) Soil Moisture Percent -4in QC Flag,2108,Willow Wells,Soil Moisture Percent -4in QC Flag,qc4
+Willow Wells (2108) Soil Moisture Percent -8in QC Flag,2108,Willow Wells,Soil Moisture Percent -8in QC Flag,qc8
+Willow Wells (2108) Soil Moisture Percent -20in QC Flag,2108,Willow Wells,Soil Moisture Percent -20in QC Flag,qc20
+Willow Wells (2108) Soil Moisture Percent -40in QC Flag,2108,Willow Wells,Soil Moisture Percent -40in QC Flag,qc40
+Willow Wells (2108) Soil Temperature Observed -2in (degF),2108,Willow Wells,Soil Temperature Observed -2in (degF),st2
+Willow Wells (2108) Soil Temperature Observed -8in (degF),2108,Willow Wells,Soil Temperature Observed -8in (degF),st8
+Willow Wells (2108) Precipitation Increment (in),2108,Willow Wells,Precipitation Increment (in),prcp
+Willow Wells (2108) Air Temperature Observed (degF),2108,Willow Wells,Air Temperature Observed (degF),tair
+Willow Wells (2108) Relative Humidity (pct),2108,Willow Wells,Relative Humidity (pct),rh
+Willow Wells (2108) Solar Radiation Average (watt/m2),2108,Willow Wells,Solar Radiation Average (watt/m2),srad
+Willow Wells (2108) Wind Speed Average (mph),2108,Willow Wells,Wind Speed Average (mph),wind
+Bull Hollow (3061) Soil Moisture Percent -4in (pct),3061,Bull Hollow,Soil Moisture Percent -4in (pct),sm4
+Bull Hollow (3061) Soil Moisture Percent -8in (pct),3061,Bull Hollow,Soil Moisture Percent -8in (pct),sm8
+Bull Hollow (3061) Soil Moisture Percent -40in (pct),3061,Bull Hollow,Soil Moisture Percent -40in (pct),sm40
+Bull Hollow (3061) Soil Moisture Percent -4in QC Flag,3061,Bull Hollow,Soil Moisture Percent -4in QC Flag,qc4
+Bull Hollow (3061) Soil Moisture Percent -8in QC Flag,3061,Bull Hollow,Soil Moisture Percent -8in QC Flag,qc8
+Bull Hollow (3061) Soil Moisture Percent -40in QC Flag,3061,Bull Hollow,Soil Moisture Percent -40in QC Flag,qc40
+Bull Hollow (3061) Soil Temperature Observed -8in (degF),3061,Bull Hollow,Soil Temperature Observed -8in (degF),st8
+Bull Hollow (3061) Precipitation Increment (in),3061,Bull Hollow,Precipitation Increment (in),prcp
+Bull Hollow (3061) Air Temperature Observed (degF),3061,Bull Hollow,Air Temperature Observed (degF),tair
+Bull Hollow (3061) Relative Humidity (pct),3061,Bull Hollow,Relative Humidity (pct),rh
+Bull Hollow (3061) Solar Radiation Average (watt/m2),3061,Bull Hollow,Solar Radiation Average (watt/m2),srad
+Bull Hollow (3061) Wind Speed Average (mph),3061,Bull Hollow,Wind Speed Average (mph),wind
+Cheyenne-Arapaho (3060) Soil Moisture Percent -4in (pct),3060,Cheyenne-Arapaho,Soil Moisture Percent -4in (pct),sm4
+Cheyenne-Arapaho (3060) Soil Moisture Percent -8in (pct),3060,Cheyenne-Arapaho,Soil Moisture Percent -8in (pct),sm8
+Cheyenne-Arapaho (3060) Soil Moisture Percent -20in (pct),3060,Cheyenne-Arapaho,Soil Moisture Percent -20in (pct),sm20
+Cheyenne-Arapaho (3060) Soil Moisture Percent -40in (pct),3060,Cheyenne-Arapaho,Soil Moisture Percent -40in (pct),sm40
+Cheyenne-Arapaho (3060) Soil Moisture Percent -4in QC Flag,3060,Cheyenne-Arapaho,Soil Moisture Percent -4in QC Flag,qc4
+Cheyenne-Arapaho (3060) Soil Moisture Percent -8in QC Flag,3060,Cheyenne-Arapaho,Soil Moisture Percent -8in QC Flag,qc8
+Cheyenne-Arapaho (3060) Soil Moisture Percent -20in QC Flag,3060,Cheyenne-Arapaho,Soil Moisture Percent -20in QC Flag,qc20
+Cheyenne-Arapaho (3060) Soil Moisture Percent -40in QC Flag,3060,Cheyenne-Arapaho,Soil Moisture Percent -40in QC Flag,qc40
+Cheyenne-Arapaho (3060) Soil Temperature Observed -8in (degF),3060,Cheyenne-Arapaho,Soil Temperature Observed -8in (degF),st8
+Cheyenne-Arapaho (3060) Precipitation Increment (in),3060,Cheyenne-Arapaho,Precipitation Increment (in),prcp
+Cheyenne-Arapaho (3060) Air Temperature Observed (degF),3060,Cheyenne-Arapaho,Air Temperature Observed (degF),tair
+Cheyenne-Arapaho (3060) Relative Humidity (pct),3060,Cheyenne-Arapaho,Relative Humidity (pct),rh
+Cheyenne-Arapaho (3060) Solar Radiation Average (watt/m2),3060,Cheyenne-Arapaho,Solar Radiation Average (watt/m2),srad
+Cheyenne-Arapaho (3060) Wind Speed Average (mph),3060,Cheyenne-Arapaho,Wind Speed Average (mph),wind
+Choctaw Nation (3062) Soil Moisture Percent -4in (pct),3062,Choctaw Nation,Soil Moisture Percent -4in (pct),sm4
+Choctaw Nation (3062) Soil Moisture Percent -8in (pct),3062,Choctaw Nation,Soil Moisture Percent -8in (pct),sm8
+Choctaw Nation (3062) Soil Moisture Percent -20in (pct),3062,Choctaw Nation,Soil Moisture Percent -20in (pct),sm20
+Choctaw Nation (3062) Soil Moisture Percent -40in (pct),3062,Choctaw Nation,Soil Moisture Percent -40in (pct),sm40
+Choctaw Nation (3062) Soil Moisture Percent -4in QC Flag,3062,Choctaw Nation,Soil Moisture Percent -4in QC Flag,qc4
+Choctaw Nation (3062) Soil Moisture Percent -8in QC Flag,3062,Choctaw Nation,Soil Moisture Percent -8in QC Flag,qc8
+Choctaw Nation (3062) Soil Moisture Percent -20in QC Flag,3062,Choctaw Nation,Soil Moisture Percent -20in QC Flag,qc20
+Choctaw Nation (3062) Soil Moisture Percent -40in QC Flag,3062,Choctaw Nation,Soil Moisture Percent -40in QC Flag,qc40
+Choctaw Nation (3062) Soil Temperature Observed -8in (degF),3062,Choctaw Nation,Soil Temperature Observed -8in (degF),st8
+Choctaw Nation (3062) Precipitation Increment (in),3062,Choctaw Nation,Precipitation Increment (in),prcp
+Choctaw Nation (3062) Air Temperature Observed (degF),3062,Choctaw Nation,Air Temperature Observed (degF),tair
+Choctaw Nation (3062) Relative Humidity (pct),3062,Choctaw Nation,Relative Humidity (pct),rh
+Choctaw Nation (3062) Solar Radiation Average (watt/m2),3062,Choctaw Nation,Solar Radiation Average (watt/m2),srad
+Choctaw Nation (3062) Wind Speed Average (mph),3062,Choctaw Nation,Wind Speed Average (mph),wind
+Fort Reno #1 (2022) Soil Moisture Percent -2in (pct),2022,Fort Reno #1,Soil Moisture Percent -2in (pct),sm2
+Fort Reno #1 (2022) Soil Moisture Percent -4in (pct),2022,Fort Reno #1,Soil Moisture Percent -4in (pct),sm4
+Fort Reno #1 (2022) Soil Moisture Percent -8in (pct),2022,Fort Reno #1,Soil Moisture Percent -8in (pct),sm8
+Fort Reno #1 (2022) Soil Moisture Percent -20in (pct),2022,Fort Reno #1,Soil Moisture Percent -20in (pct),sm20
+Fort Reno #1 (2022) Soil Moisture Percent -40in (pct),2022,Fort Reno #1,Soil Moisture Percent -40in (pct),sm40
+Fort Reno #1 (2022) Soil Moisture Percent -2in QC Flag,2022,Fort Reno #1,Soil Moisture Percent -2in QC Flag,qc2
+Fort Reno #1 (2022) Soil Moisture Percent -4in QC Flag,2022,Fort Reno #1,Soil Moisture Percent -4in QC Flag,qc4
+Fort Reno #1 (2022) Soil Moisture Percent -8in QC Flag,2022,Fort Reno #1,Soil Moisture Percent -8in QC Flag,qc8
+Fort Reno #1 (2022) Soil Moisture Percent -20in QC Flag,2022,Fort Reno #1,Soil Moisture Percent -20in QC Flag,qc20
+Fort Reno #1 (2022) Soil Moisture Percent -40in QC Flag,2022,Fort Reno #1,Soil Moisture Percent -40in QC Flag,qc40
+Fort Reno #1 (2022) Soil Temperature Observed -2in (degF),2022,Fort Reno #1,Soil Temperature Observed -2in (degF),st2
+Fort Reno #1 (2022) Soil Temperature Observed -8in (degF),2022,Fort Reno #1,Soil Temperature Observed -8in (degF),st8
+Fort Reno #1 (2022) Precipitation Increment (in),2022,Fort Reno #1,Precipitation Increment (in),prcp
+Fort Reno #1 (2022) Air Temperature Observed (degF),2022,Fort Reno #1,Air Temperature Observed (degF),tair
+Fort Reno #1 (2022) Relative Humidity (pct),2022,Fort Reno #1,Relative Humidity (pct),rh
+Fort Reno #1 (2022) Solar Radiation Average (watt/m2),2022,Fort Reno #1,Solar Radiation Average (watt/m2),srad
+Fort Reno #1 (2022) Wind Speed Average (mph),2022,Fort Reno #1,Wind Speed Average (mph),wind
+Beaumont (2207) Soil Moisture Percent -2in (pct),2207,Beaumont,Soil Moisture Percent -2in (pct),sm2
+Beaumont (2207) Soil Moisture Percent -4in (pct),2207,Beaumont,Soil Moisture Percent -4in (pct),sm4
+Beaumont (2207) Soil Moisture Percent -8in (pct),2207,Beaumont,Soil Moisture Percent -8in (pct),sm8
+Beaumont (2207) Soil Moisture Percent -20in (pct),2207,Beaumont,Soil Moisture Percent -20in (pct),sm20
+Beaumont (2207) Soil Moisture Percent -40in (pct),2207,Beaumont,Soil Moisture Percent -40in (pct),sm40
+Beaumont (2207) Soil Moisture Percent -2in QC Flag,2207,Beaumont,Soil Moisture Percent -2in QC Flag,qc2
+Beaumont (2207) Soil Moisture Percent -4in QC Flag,2207,Beaumont,Soil Moisture Percent -4in QC Flag,qc4
+Beaumont (2207) Soil Moisture Percent -8in QC Flag,2207,Beaumont,Soil Moisture Percent -8in QC Flag,qc8
+Beaumont (2207) Soil Moisture Percent -20in QC Flag,2207,Beaumont,Soil Moisture Percent -20in QC Flag,qc20
+Beaumont (2207) Soil Moisture Percent -40in QC Flag,2207,Beaumont,Soil Moisture Percent -40in QC Flag,qc40
+Beaumont (2207) Soil Temperature Observed -2in (degF),2207,Beaumont,Soil Temperature Observed -2in (degF),st2
+Beaumont (2207) Soil Temperature Observed -8in (degF),2207,Beaumont,Soil Temperature Observed -8in (degF),st8
+Beaumont (2207) Precipitation Increment (in),2207,Beaumont,Precipitation Increment (in),prcp
+Beaumont (2207) Air Temperature Observed (degF),2207,Beaumont,Air Temperature Observed (degF),tair
+Beaumont (2207) Relative Humidity (pct),2207,Beaumont,Relative Humidity (pct),rh
+Beaumont (2207) Solar Radiation Average (watt/m2),2207,Beaumont,Solar Radiation Average (watt/m2),srad
+Beaumont (2207) Wind Speed Average (mph),2207,Beaumont,Wind Speed Average (mph),wind
+Bushland #1 (2006) Soil Moisture Percent -2in (pct),2006,Bushland #1,Soil Moisture Percent -2in (pct),sm2
+Bushland #1 (2006) Soil Moisture Percent -4in (pct),2006,Bushland #1,Soil Moisture Percent -4in (pct),sm4
+Bushland #1 (2006) Soil Moisture Percent -8in (pct),2006,Bushland #1,Soil Moisture Percent -8in (pct),sm8
+Bushland #1 (2006) Soil Moisture Percent -20in (pct),2006,Bushland #1,Soil Moisture Percent -20in (pct),sm20
+Bushland #1 (2006) Soil Moisture Percent -40in (pct),2006,Bushland #1,Soil Moisture Percent -40in (pct),sm40
+Bushland #1 (2006) Soil Moisture Percent -2in QC Flag,2006,Bushland #1,Soil Moisture Percent -2in QC Flag,qc2
+Bushland #1 (2006) Soil Moisture Percent -4in QC Flag,2006,Bushland #1,Soil Moisture Percent -4in QC Flag,qc4
+Bushland #1 (2006) Soil Moisture Percent -8in QC Flag,2006,Bushland #1,Soil Moisture Percent -8in QC Flag,qc8
+Bushland #1 (2006) Soil Moisture Percent -20in QC Flag,2006,Bushland #1,Soil Moisture Percent -20in QC Flag,qc20
+Bushland #1 (2006) Soil Moisture Percent -40in QC Flag,2006,Bushland #1,Soil Moisture Percent -40in QC Flag,qc40
+Bushland #1 (2006) Soil Temperature Observed -2in (degF),2006,Bushland #1,Soil Temperature Observed -2in (degF),st2
+Bushland #1 (2006) Soil Temperature Observed -8in (degF),2006,Bushland #1,Soil Temperature Observed -8in (degF),st8
+Bushland #1 (2006) Precipitation Increment (in),2006,Bushland #1,Precipitation Increment (in),prcp
+Bushland #1 (2006) Air Temperature Observed (degF),2006,Bushland #1,Air Temperature Observed (degF),tair
+Bushland #1 (2006) Relative Humidity (pct),2006,Bushland #1,Relative Humidity (pct),rh
+Bushland #1 (2006) Solar Radiation Average (watt/m2),2006,Bushland #1,Solar Radiation Average (watt/m2),srad
+Bushland #1 (2006) Wind Speed Average (mph),2006,Bushland #1,Wind Speed Average (mph),wind
+Kingsville (2206) Soil Moisture Percent -2in (pct),2206,Kingsville,Soil Moisture Percent -2in (pct),sm2
+Kingsville (2206) Soil Moisture Percent -4in (pct),2206,Kingsville,Soil Moisture Percent -4in (pct),sm4
+Kingsville (2206) Soil Moisture Percent -8in (pct),2206,Kingsville,Soil Moisture Percent -8in (pct),sm8
+Kingsville (2206) Soil Moisture Percent -20in (pct),2206,Kingsville,Soil Moisture Percent -20in (pct),sm20
+Kingsville (2206) Soil Moisture Percent -40in (pct),2206,Kingsville,Soil Moisture Percent -40in (pct),sm40
+Kingsville (2206) Soil Moisture Percent -2in QC Flag,2206,Kingsville,Soil Moisture Percent -2in QC Flag,qc2
+Kingsville (2206) Soil Moisture Percent -4in QC Flag,2206,Kingsville,Soil Moisture Percent -4in QC Flag,qc4
+Kingsville (2206) Soil Moisture Percent -8in QC Flag,2206,Kingsville,Soil Moisture Percent -8in QC Flag,qc8
+Kingsville (2206) Soil Moisture Percent -20in QC Flag,2206,Kingsville,Soil Moisture Percent -20in QC Flag,qc20
+Kingsville (2206) Soil Moisture Percent -40in QC Flag,2206,Kingsville,Soil Moisture Percent -40in QC Flag,qc40
+Kingsville (2206) Soil Temperature Observed -2in (degF),2206,Kingsville,Soil Temperature Observed -2in (degF),st2
+Kingsville (2206) Soil Temperature Observed -8in (degF),2206,Kingsville,Soil Temperature Observed -8in (degF),st8
+Kingsville (2206) Precipitation Increment (in),2206,Kingsville,Precipitation Increment (in),prcp
+Kingsville (2206) Air Temperature Observed (degF),2206,Kingsville,Air Temperature Observed (degF),tair
+Kingsville (2206) Relative Humidity (pct),2206,Kingsville,Relative Humidity (pct),rh
+Kingsville (2206) Solar Radiation Average (watt/m2),2206,Kingsville,Solar Radiation Average (watt/m2),srad
+Kingsville (2206) Wind Speed Average (mph),2206,Kingsville,Wind Speed Average (mph),wind
+Knox City (2201) Soil Moisture Percent -2in (pct),2201,Knox City,Soil Moisture Percent -2in (pct),sm2
+Knox City (2201) Soil Moisture Percent -4in (pct),2201,Knox City,Soil Moisture Percent -4in (pct),sm4
+Knox City (2201) Soil Moisture Percent -8in (pct),2201,Knox City,Soil Moisture Percent -8in (pct),sm8
+Knox City (2201) Soil Moisture Percent -20in (pct),2201,Knox City,Soil Moisture Percent -20in (pct),sm20
+Knox City (2201) Soil Moisture Percent -40in (pct),2201,Knox City,Soil Moisture Percent -40in (pct),sm40
+Knox City (2201) Soil Moisture Percent -2in QC Flag,2201,Knox City,Soil Moisture Percent -2in QC Flag,qc2
+Knox City (2201) Soil Moisture Percent -4in QC Flag,2201,Knox City,Soil Moisture Percent -4in QC Flag,qc4
+Knox City (2201) Soil Moisture Percent -8in QC Flag,2201,Knox City,Soil Moisture Percent -8in QC Flag,qc8
+Knox City (2201) Soil Moisture Percent -20in QC Flag,2201,Knox City,Soil Moisture Percent -20in QC Flag,qc20
+Knox City (2201) Soil Moisture Percent -40in QC Flag,2201,Knox City,Soil Moisture Percent -40in QC Flag,qc40
+Knox City (2201) Soil Temperature Observed -2in (degF),2201,Knox City,Soil Temperature Observed -2in (degF),st2
+Knox City (2201) Soil Temperature Observed -8in (degF),2201,Knox City,Soil Temperature Observed -8in (degF),st8
+Knox City (2201) Precipitation Increment (in),2201,Knox City,Precipitation Increment (in),prcp
+Knox City (2201) Air Temperature Observed (degF),2201,Knox City,Air Temperature Observed (degF),tair
+Knox City (2201) Relative Humidity (pct),2201,Knox City,Relative Humidity (pct),rh
+Knox City (2201) Solar Radiation Average (watt/m2),2201,Knox City,Solar Radiation Average (watt/m2),srad
+Knox City (2201) Wind Speed Average (mph),2201,Knox City,Wind Speed Average (mph),wind
+Lehman (2106) Soil Moisture Percent -2in (pct),2106,Lehman,Soil Moisture Percent -2in (pct),sm2
+Lehman (2106) Soil Moisture Percent -4in (pct),2106,Lehman,Soil Moisture Percent -4in (pct),sm4
+Lehman (2106) Soil Moisture Percent -8in (pct),2106,Lehman,Soil Moisture Percent -8in (pct),sm8
+Lehman (2106) Soil Moisture Percent -20in (pct),2106,Lehman,Soil Moisture Percent -20in (pct),sm20
+Lehman (2106) Soil Moisture Percent -40in (pct),2106,Lehman,Soil Moisture Percent -40in (pct),sm40
+Lehman (2106) Soil Moisture Percent -2in QC Flag,2106,Lehman,Soil Moisture Percent -2in QC Flag,qc2
+Lehman (2106) Soil Moisture Percent -4in QC Flag,2106,Lehman,Soil Moisture Percent -4in QC Flag,qc4
+Lehman (2106) Soil Moisture Percent -8in QC Flag,2106,Lehman,Soil Moisture Percent -8in QC Flag,qc8
+Lehman (2106) Soil Moisture Percent -20in QC Flag,2106,Lehman,Soil Moisture Percent -20in QC Flag,qc20
+Lehman (2106) Soil Moisture Percent -40in QC Flag,2106,Lehman,Soil Moisture Percent -40in QC Flag,qc40
+Lehman (2106) Soil Temperature Observed -2in (degF),2106,Lehman,Soil Temperature Observed -2in (degF),st2
+Lehman (2106) Soil Temperature Observed -8in (degF),2106,Lehman,Soil Temperature Observed -8in (degF),st8
+Lehman (2106) Precipitation Increment (in),2106,Lehman,Precipitation Increment (in),prcp
+Lehman (2106) Air Temperature Observed (degF),2106,Lehman,Air Temperature Observed (degF),tair
+Lehman (2106) Relative Humidity (pct),2106,Lehman,Relative Humidity (pct),rh
+Lehman (2106) Solar Radiation Average (watt/m2),2106,Lehman,Solar Radiation Average (watt/m2),srad
+Lehman (2106) Wind Speed Average (mph),2106,Lehman,Wind Speed Average (mph),wind
+Levelland (2105) Soil Moisture Percent -2in (pct),2105,Levelland,Soil Moisture Percent -2in (pct),sm2
+Levelland (2105) Soil Moisture Percent -4in (pct),2105,Levelland,Soil Moisture Percent -4in (pct),sm4
+Levelland (2105) Soil Moisture Percent -8in (pct),2105,Levelland,Soil Moisture Percent -8in (pct),sm8
+Levelland (2105) Soil Moisture Percent -20in (pct),2105,Levelland,Soil Moisture Percent -20in (pct),sm20
+Levelland (2105) Soil Moisture Percent -40in (pct),2105,Levelland,Soil Moisture Percent -40in (pct),sm40
+Levelland (2105) Soil Moisture Percent -2in QC Flag,2105,Levelland,Soil Moisture Percent -2in QC Flag,qc2
+Levelland (2105) Soil Moisture Percent -4in QC Flag,2105,Levelland,Soil Moisture Percent -4in QC Flag,qc4
+Levelland (2105) Soil Moisture Percent -8in QC Flag,2105,Levelland,Soil Moisture Percent -8in QC Flag,qc8
+Levelland (2105) Soil Moisture Percent -20in QC Flag,2105,Levelland,Soil Moisture Percent -20in QC Flag,qc20
+Levelland (2105) Soil Moisture Percent -40in QC Flag,2105,Levelland,Soil Moisture Percent -40in QC Flag,qc40
+Levelland (2105) Soil Temperature Observed -2in (degF),2105,Levelland,Soil Temperature Observed -2in (degF),st2
+Levelland (2105) Soil Temperature Observed -8in (degF),2105,Levelland,Soil Temperature Observed -8in (degF),st8
+Levelland (2105) Precipitation Increment (in),2105,Levelland,Precipitation Increment (in),prcp
+Levelland (2105) Air Temperature Observed (degF),2105,Levelland,Air Temperature Observed (degF),tair
+Levelland (2105) Relative Humidity (pct),2105,Levelland,Relative Humidity (pct),rh
+Levelland (2105) Solar Radiation Average (watt/m2),2105,Levelland,Solar Radiation Average (watt/m2),srad
+Levelland (2105) Wind Speed Average (mph),2105,Levelland,Wind Speed Average (mph),wind
+Nacogdoches (2228) Soil Moisture Percent -2in (pct),2228,Nacogdoches,Soil Moisture Percent -2in (pct),sm2
+Nacogdoches (2228) Soil Moisture Percent -4in (pct),2228,Nacogdoches,Soil Moisture Percent -4in (pct),sm4
+Nacogdoches (2228) Soil Moisture Percent -8in (pct),2228,Nacogdoches,Soil Moisture Percent -8in (pct),sm8
+Nacogdoches (2228) Soil Moisture Percent -20in (pct),2228,Nacogdoches,Soil Moisture Percent -20in (pct),sm20
+Nacogdoches (2228) Soil Moisture Percent -40in (pct),2228,Nacogdoches,Soil Moisture Percent -40in (pct),sm40
+Nacogdoches (2228) Soil Moisture Percent -2in QC Flag,2228,Nacogdoches,Soil Moisture Percent -2in QC Flag,qc2
+Nacogdoches (2228) Soil Moisture Percent -4in QC Flag,2228,Nacogdoches,Soil Moisture Percent -4in QC Flag,qc4
+Nacogdoches (2228) Soil Moisture Percent -8in QC Flag,2228,Nacogdoches,Soil Moisture Percent -8in QC Flag,qc8
+Nacogdoches (2228) Soil Moisture Percent -20in QC Flag,2228,Nacogdoches,Soil Moisture Percent -20in QC Flag,qc20
+Nacogdoches (2228) Soil Moisture Percent -40in QC Flag,2228,Nacogdoches,Soil Moisture Percent -40in QC Flag,qc40
+Nacogdoches (2228) Soil Temperature Observed -2in (degF),2228,Nacogdoches,Soil Temperature Observed -2in (degF),st2
+Nacogdoches (2228) Soil Temperature Observed -8in (degF),2228,Nacogdoches,Soil Temperature Observed -8in (degF),st8
+Nacogdoches (2228) Precipitation Increment (in),2228,Nacogdoches,Precipitation Increment (in),prcp
+Nacogdoches (2228) Air Temperature Observed (degF),2228,Nacogdoches,Air Temperature Observed (degF),tair
+Nacogdoches (2228) Relative Humidity (pct),2228,Nacogdoches,Relative Humidity (pct),rh
+Nacogdoches (2228) Solar Radiation Average (watt/m2),2228,Nacogdoches,Solar Radiation Average (watt/m2),srad
+Nacogdoches (2228) Wind Speed Average (mph),2228,Nacogdoches,Wind Speed Average (mph),wind
+Prairie View #1 (2016) Soil Moisture Percent -2in (pct),2016,Prairie View #1,Soil Moisture Percent -2in (pct),sm2
+Prairie View #1 (2016) Soil Moisture Percent -4in (pct),2016,Prairie View #1,Soil Moisture Percent -4in (pct),sm4
+Prairie View #1 (2016) Soil Moisture Percent -8in (pct),2016,Prairie View #1,Soil Moisture Percent -8in (pct),sm8
+Prairie View #1 (2016) Soil Moisture Percent -20in (pct),2016,Prairie View #1,Soil Moisture Percent -20in (pct),sm20
+Prairie View #1 (2016) Soil Moisture Percent -40in (pct),2016,Prairie View #1,Soil Moisture Percent -40in (pct),sm40
+Prairie View #1 (2016) Soil Moisture Percent -2in QC Flag,2016,Prairie View #1,Soil Moisture Percent -2in QC Flag,qc2
+Prairie View #1 (2016) Soil Moisture Percent -4in QC Flag,2016,Prairie View #1,Soil Moisture Percent -4in QC Flag,qc4
+Prairie View #1 (2016) Soil Moisture Percent -8in QC Flag,2016,Prairie View #1,Soil Moisture Percent -8in QC Flag,qc8
+Prairie View #1 (2016) Soil Moisture Percent -20in QC Flag,2016,Prairie View #1,Soil Moisture Percent -20in QC Flag,qc20
+Prairie View #1 (2016) Soil Moisture Percent -40in QC Flag,2016,Prairie View #1,Soil Moisture Percent -40in QC Flag,qc40
+Prairie View #1 (2016) Soil Temperature Observed -2in (degF),2016,Prairie View #1,Soil Temperature Observed -2in (degF),st2
+Prairie View #1 (2016) Soil Temperature Observed -8in (degF),2016,Prairie View #1,Soil Temperature Observed -8in (degF),st8
+Prairie View #1 (2016) Precipitation Increment (in),2016,Prairie View #1,Precipitation Increment (in),prcp
+Prairie View #1 (2016) Air Temperature Observed (degF),2016,Prairie View #1,Air Temperature Observed (degF),tair
+Prairie View #1 (2016) Relative Humidity (pct),2016,Prairie View #1,Relative Humidity (pct),rh
+Prairie View #1 (2016) Solar Radiation Average (watt/m2),2016,Prairie View #1,Solar Radiation Average (watt/m2),srad
+Prairie View #1 (2016) Wind Speed Average (mph),2016,Prairie View #1,Wind Speed Average (mph),wind
+Reese Center (2104) Soil Moisture Percent -2in (pct),2104,Reese Center,Soil Moisture Percent -2in (pct),sm2
+Reese Center (2104) Soil Moisture Percent -4in (pct),2104,Reese Center,Soil Moisture Percent -4in (pct),sm4
+Reese Center (2104) Soil Moisture Percent -8in (pct),2104,Reese Center,Soil Moisture Percent -8in (pct),sm8
+Reese Center (2104) Soil Moisture Percent -20in (pct),2104,Reese Center,Soil Moisture Percent -20in (pct),sm20
+Reese Center (2104) Soil Moisture Percent -40in (pct),2104,Reese Center,Soil Moisture Percent -40in (pct),sm40
+Reese Center (2104) Soil Moisture Percent -2in QC Flag,2104,Reese Center,Soil Moisture Percent -2in QC Flag,qc2
+Reese Center (2104) Soil Moisture Percent -4in QC Flag,2104,Reese Center,Soil Moisture Percent -4in QC Flag,qc4
+Reese Center (2104) Soil Moisture Percent -8in QC Flag,2104,Reese Center,Soil Moisture Percent -8in QC Flag,qc8
+Reese Center (2104) Soil Moisture Percent -20in QC Flag,2104,Reese Center,Soil Moisture Percent -20in QC Flag,qc20
+Reese Center (2104) Soil Moisture Percent -40in QC Flag,2104,Reese Center,Soil Moisture Percent -40in QC Flag,qc40
+Reese Center (2104) Soil Temperature Observed -2in (degF),2104,Reese Center,Soil Temperature Observed -2in (degF),st2
+Reese Center (2104) Soil Temperature Observed -8in (degF),2104,Reese Center,Soil Temperature Observed -8in (degF),st8
+Reese Center (2104) Precipitation Increment (in),2104,Reese Center,Precipitation Increment (in),prcp
+Reese Center (2104) Air Temperature Observed (degF),2104,Reese Center,Air Temperature Observed (degF),tair
+Reese Center (2104) Relative Humidity (pct),2104,Reese Center,Relative Humidity (pct),rh
+Reese Center (2104) Solar Radiation Average (watt/m2),2104,Reese Center,Solar Radiation Average (watt/m2),srad
+Reese Center (2104) Wind Speed Average (mph),2104,Reese Center,Wind Speed Average (mph),wind
+Riesel (2199) Soil Moisture Percent -2in (pct),2199,Riesel,Soil Moisture Percent -2in (pct),sm2
+Riesel (2199) Soil Moisture Percent -4in (pct),2199,Riesel,Soil Moisture Percent -4in (pct),sm4
+Riesel (2199) Soil Moisture Percent -8in (pct),2199,Riesel,Soil Moisture Percent -8in (pct),sm8
+Riesel (2199) Soil Moisture Percent -20in (pct),2199,Riesel,Soil Moisture Percent -20in (pct),sm20
+Riesel (2199) Soil Moisture Percent -40in (pct),2199,Riesel,Soil Moisture Percent -40in (pct),sm40
+Riesel (2199) Soil Moisture Percent -2in QC Flag,2199,Riesel,Soil Moisture Percent -2in QC Flag,qc2
+Riesel (2199) Soil Moisture Percent -4in QC Flag,2199,Riesel,Soil Moisture Percent -4in QC Flag,qc4
+Riesel (2199) Soil Moisture Percent -8in QC Flag,2199,Riesel,Soil Moisture Percent -8in QC Flag,qc8
+Riesel (2199) Soil Moisture Percent -20in QC Flag,2199,Riesel,Soil Moisture Percent -20in QC Flag,qc20
+Riesel (2199) Soil Moisture Percent -40in QC Flag,2199,Riesel,Soil Moisture Percent -40in QC Flag,qc40
+Riesel (2199) Soil Temperature Observed -2in (degF),2199,Riesel,Soil Temperature Observed -2in (degF),st2
+Riesel (2199) Soil Temperature Observed -8in (degF),2199,Riesel,Soil Temperature Observed -8in (degF),st8
+Riesel (2199) Precipitation Increment (in),2199,Riesel,Precipitation Increment (in),prcp
+Riesel (2199) Air Temperature Observed (degF),2199,Riesel,Air Temperature Observed (degF),tair
+Riesel (2199) Relative Humidity (pct),2199,Riesel,Relative Humidity (pct),rh
+Riesel (2199) Solar Radiation Average (watt/m2),2199,Riesel,Solar Radiation Average (watt/m2),srad
+Riesel (2199) Wind Speed Average (mph),2199,Riesel,Wind Speed Average (mph),wind
+San Angelo (2200) Soil Moisture Percent -2in (pct),2200,San Angelo,Soil Moisture Percent -2in (pct),sm2
+San Angelo (2200) Soil Moisture Percent -4in (pct),2200,San Angelo,Soil Moisture Percent -4in (pct),sm4
+San Angelo (2200) Soil Moisture Percent -8in (pct),2200,San Angelo,Soil Moisture Percent -8in (pct),sm8
+San Angelo (2200) Soil Moisture Percent -20in (pct),2200,San Angelo,Soil Moisture Percent -20in (pct),sm20
+San Angelo (2200) Soil Moisture Percent -40in (pct),2200,San Angelo,Soil Moisture Percent -40in (pct),sm40
+San Angelo (2200) Soil Moisture Percent -2in QC Flag,2200,San Angelo,Soil Moisture Percent -2in QC Flag,qc2
+San Angelo (2200) Soil Moisture Percent -4in QC Flag,2200,San Angelo,Soil Moisture Percent -4in QC Flag,qc4
+San Angelo (2200) Soil Moisture Percent -8in QC Flag,2200,San Angelo,Soil Moisture Percent -8in QC Flag,qc8
+San Angelo (2200) Soil Moisture Percent -20in QC Flag,2200,San Angelo,Soil Moisture Percent -20in QC Flag,qc20
+San Angelo (2200) Soil Moisture Percent -40in QC Flag,2200,San Angelo,Soil Moisture Percent -40in QC Flag,qc40
+San Angelo (2200) Soil Temperature Observed -2in (degF),2200,San Angelo,Soil Temperature Observed -2in (degF),st2
+San Angelo (2200) Soil Temperature Observed -8in (degF),2200,San Angelo,Soil Temperature Observed -8in (degF),st8
+San Angelo (2200) Precipitation Increment (in),2200,San Angelo,Precipitation Increment (in),prcp
+San Angelo (2200) Air Temperature Observed (degF),2200,San Angelo,Air Temperature Observed (degF),tair
+San Angelo (2200) Relative Humidity (pct),2200,San Angelo,Relative Humidity (pct),rh
+San Angelo (2200) Solar Radiation Average (watt/m2),2200,San Angelo,Solar Radiation Average (watt/m2),srad
+San Angelo (2200) Wind Speed Average (mph),2200,San Angelo,Wind Speed Average (mph),wind
+Stephenville (2203) Soil Moisture Percent -2in (pct),2203,Stephenville,Soil Moisture Percent -2in (pct),sm2
+Stephenville (2203) Soil Moisture Percent -4in (pct),2203,Stephenville,Soil Moisture Percent -4in (pct),sm4
+Stephenville (2203) Soil Moisture Percent -8in (pct),2203,Stephenville,Soil Moisture Percent -8in (pct),sm8
+Stephenville (2203) Soil Moisture Percent -20in (pct),2203,Stephenville,Soil Moisture Percent -20in (pct),sm20
+Stephenville (2203) Soil Moisture Percent -40in (pct),2203,Stephenville,Soil Moisture Percent -40in (pct),sm40
+Stephenville (2203) Soil Moisture Percent -2in QC Flag,2203,Stephenville,Soil Moisture Percent -2in QC Flag,qc2
+Stephenville (2203) Soil Moisture Percent -4in QC Flag,2203,Stephenville,Soil Moisture Percent -4in QC Flag,qc4
+Stephenville (2203) Soil Moisture Percent -8in QC Flag,2203,Stephenville,Soil Moisture Percent -8in QC Flag,qc8
+Stephenville (2203) Soil Moisture Percent -20in QC Flag,2203,Stephenville,Soil Moisture Percent -20in QC Flag,qc20
+Stephenville (2203) Soil Moisture Percent -40in QC Flag,2203,Stephenville,Soil Moisture Percent -40in QC Flag,qc40
+Stephenville (2203) Soil Temperature Observed -2in (degF),2203,Stephenville,Soil Temperature Observed -2in (degF),st2
+Stephenville (2203) Soil Temperature Observed -8in (degF),2203,Stephenville,Soil Temperature Observed -8in (degF),st8
+Stephenville (2203) Precipitation Increment (in),2203,Stephenville,Precipitation Increment (in),prcp
+Stephenville (2203) Air Temperature Observed (degF),2203,Stephenville,Air Temperature Observed (degF),tair
+Stephenville (2203) Relative Humidity (pct),2203,Stephenville,Relative Humidity (pct),rh
+Stephenville (2203) Solar Radiation Average (watt/m2),2203,Stephenville,Solar Radiation Average (watt/m2),srad
+Stephenville (2203) Wind Speed Average (mph),2203,Stephenville,Wind Speed Average (mph),wind
+Uvalde (2204) Soil Moisture Percent -2in (pct),2204,Uvalde,Soil Moisture Percent -2in (pct),sm2
+Uvalde (2204) Soil Moisture Percent -4in (pct),2204,Uvalde,Soil Moisture Percent -4in (pct),sm4
+Uvalde (2204) Soil Moisture Percent -8in (pct),2204,Uvalde,Soil Moisture Percent -8in (pct),sm8
+Uvalde (2204) Soil Moisture Percent -20in (pct),2204,Uvalde,Soil Moisture Percent -20in (pct),sm20
+Uvalde (2204) Soil Moisture Percent -40in (pct),2204,Uvalde,Soil Moisture Percent -40in (pct),sm40
+Uvalde (2204) Soil Moisture Percent -2in QC Flag,2204,Uvalde,Soil Moisture Percent -2in QC Flag,qc2
+Uvalde (2204) Soil Moisture Percent -4in QC Flag,2204,Uvalde,Soil Moisture Percent -4in QC Flag,qc4
+Uvalde (2204) Soil Moisture Percent -8in QC Flag,2204,Uvalde,Soil Moisture Percent -8in QC Flag,qc8
+Uvalde (2204) Soil Moisture Percent -20in QC Flag,2204,Uvalde,Soil Moisture Percent -20in QC Flag,qc20
+Uvalde (2204) Soil Moisture Percent -40in QC Flag,2204,Uvalde,Soil Moisture Percent -40in QC Flag,qc40
+Uvalde (2204) Soil Temperature Observed -2in (degF),2204,Uvalde,Soil Temperature Observed -2in (degF),st2
+Uvalde (2204) Soil Temperature Observed -8in (degF),2204,Uvalde,Soil Temperature Observed -8in (degF),st8
+Uvalde (2204) Precipitation Increment (in),2204,Uvalde,Precipitation Increment (in),prcp
+Uvalde (2204) Air Temperature Observed (degF),2204,Uvalde,Air Temperature Observed (degF),tair
+Uvalde (2204) Relative Humidity (pct),2204,Uvalde,Relative Humidity (pct),rh
+Uvalde (2204) Solar Radiation Average (watt/m2),2204,Uvalde,Solar Radiation Average (watt/m2),srad
+Uvalde (2204) Wind Speed Average (mph),2204,Uvalde,Wind Speed Average (mph),wind
+Vernon (2202) Soil Moisture Percent -2in (pct),2202,Vernon,Soil Moisture Percent -2in (pct),sm2
+Vernon (2202) Soil Moisture Percent -4in (pct),2202,Vernon,Soil Moisture Percent -4in (pct),sm4
+Vernon (2202) Soil Moisture Percent -8in (pct),2202,Vernon,Soil Moisture Percent -8in (pct),sm8
+Vernon (2202) Soil Moisture Percent -20in (pct),2202,Vernon,Soil Moisture Percent -20in (pct),sm20
+Vernon (2202) Soil Moisture Percent -40in (pct),2202,Vernon,Soil Moisture Percent -40in (pct),sm40
+Vernon (2202) Soil Moisture Percent -2in QC Flag,2202,Vernon,Soil Moisture Percent -2in QC Flag,qc2
+Vernon (2202) Soil Moisture Percent -4in QC Flag,2202,Vernon,Soil Moisture Percent -4in QC Flag,qc4
+Vernon (2202) Soil Moisture Percent -8in QC Flag,2202,Vernon,Soil Moisture Percent -8in QC Flag,qc8
+Vernon (2202) Soil Moisture Percent -20in QC Flag,2202,Vernon,Soil Moisture Percent -20in QC Flag,qc20
+Vernon (2202) Soil Moisture Percent -40in QC Flag,2202,Vernon,Soil Moisture Percent -40in QC Flag,qc40
+Vernon (2202) Soil Temperature Observed -2in (degF),2202,Vernon,Soil Temperature Observed -2in (degF),st2
+Vernon (2202) Soil Temperature Observed -8in (degF),2202,Vernon,Soil Temperature Observed -8in (degF),st8
+Vernon (2202) Precipitation Increment (in),2202,Vernon,Precipitation Increment (in),prcp
+Vernon (2202) Air Temperature Observed (degF),2202,Vernon,Air Temperature Observed (degF),tair
+Vernon (2202) Relative Humidity (pct),2202,Vernon,Relative Humidity (pct),rh
+Vernon (2202) Solar Radiation Average (watt/m2),2202,Vernon,Solar Radiation Average (watt/m2),srad
+Vernon (2202) Wind Speed Average (mph),2202,Vernon,Wind Speed Average (mph),wind
+Weslaco (2205) Soil Moisture Percent -2in (pct),2205,Weslaco,Soil Moisture Percent -2in (pct),sm2
+Weslaco (2205) Soil Moisture Percent -4in (pct),2205,Weslaco,Soil Moisture Percent -4in (pct),sm4
+Weslaco (2205) Soil Moisture Percent -8in (pct),2205,Weslaco,Soil Moisture Percent -8in (pct),sm8
+Weslaco (2205) Soil Moisture Percent -20in (pct),2205,Weslaco,Soil Moisture Percent -20in (pct),sm20
+Weslaco (2205) Soil Moisture Percent -40in (pct),2205,Weslaco,Soil Moisture Percent -40in (pct),sm40
+Weslaco (2205) Soil Moisture Percent -2in QC Flag,2205,Weslaco,Soil Moisture Percent -2in QC Flag,qc2
+Weslaco (2205) Soil Moisture Percent -4in QC Flag,2205,Weslaco,Soil Moisture Percent -4in QC Flag,qc4
+Weslaco (2205) Soil Moisture Percent -8in QC Flag,2205,Weslaco,Soil Moisture Percent -8in QC Flag,qc8
+Weslaco (2205) Soil Moisture Percent -20in QC Flag,2205,Weslaco,Soil Moisture Percent -20in QC Flag,qc20
+Weslaco (2205) Soil Moisture Percent -40in QC Flag,2205,Weslaco,Soil Moisture Percent -40in QC Flag,qc40
+Weslaco (2205) Soil Temperature Observed -2in (degF),2205,Weslaco,Soil Temperature Observed -2in (degF),st2
+Weslaco (2205) Soil Temperature Observed -8in (degF),2205,Weslaco,Soil Temperature Observed -8in (degF),st8
+Weslaco (2205) Precipitation Increment (in),2205,Weslaco,Precipitation Increment (in),prcp
+Weslaco (2205) Air Temperature Observed (degF),2205,Weslaco,Air Temperature Observed (degF),tair
+Weslaco (2205) Relative Humidity (pct),2205,Weslaco,Relative Humidity (pct),rh
+Weslaco (2205) Solar Radiation Average (watt/m2),2205,Weslaco,Solar Radiation Average (watt/m2),srad
+Weslaco (2205) Wind Speed Average (mph),2205,Weslaco,Wind Speed Average (mph),wind

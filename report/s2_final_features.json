@@ -1,0 +1,60 @@
+{
+  "24": {
+    "groups": [
+      "GFS rain (nearest cell)",
+      "wetting front"
+    ],
+    "features": [
+      "sm2",
+      "sm4",
+      "sm8",
+      "sm20",
+      "sm8_lag24",
+      "sm8_lag168",
+      "sm8_d24",
+      "sm8_mean7d",
+      "prcp_24h",
+      "prcp_7d",
+      "hours_since_rain",
+      "tair_mean72h",
+      "rh_mean24h",
+      "srad_24h",
+      "wind_mean24h",
+      "hours_since_frozen",
+      "gfs_prcp_24h",
+      "sm2_d6",
+      "sm2_d24",
+      "sm4_d6",
+      "sm4_d24",
+      "grad_2_8",
+      "grad_4_8"
+    ]
+  },
+  "72": {
+    "groups": [
+      "GFS rain (3x3 area)"
+    ],
+    "features": [
+      "sm2",
+      "sm4",
+      "sm8",
+      "sm20",
+      "sm8_lag24",
+      "sm8_lag168",
+      "sm8_d24",
+      "sm8_mean7d",
+      "prcp_24h",
+      "prcp_7d",
+      "hours_since_rain",
+      "tair_mean72h",
+      "rh_mean24h",
+      "srad_24h",
+      "wind_mean24h",
+      "hours_since_frozen",
+      "gfs_prcp_24h_nbmean",
+      "gfs_prcp_24h_nbmax",
+      "gfs_prcp_72h_nbmean",
+      "gfs_prcp_72h_nbmax"
+    ]
+  }
+}

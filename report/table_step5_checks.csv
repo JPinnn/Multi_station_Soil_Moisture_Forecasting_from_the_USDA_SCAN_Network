@@ -1,0 +1,8 @@
+figure,exists,dpi,size_kb,has_caption,pass
+fig_rq1_1_distribution.png,True,300,366,True,True
+fig_rq1_2_timeseries.png,True,300,916,True,True
+fig_rq1_3_heatmap_station_month.png,True,300,234,True,True
+fig_rq1_4_box_depth.png,True,300,666,True,True
+fig_rq1_5_scatter_rain_rise.png,True,300,405,True,True
+fig_rq1_6_corr.png,True,300,413,True,True
+fig_rq1_7_region_bars.png,True,300,301,True,True

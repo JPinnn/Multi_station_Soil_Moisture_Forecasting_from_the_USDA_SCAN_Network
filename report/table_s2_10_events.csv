@@ -1,0 +1,25 @@
+event,horizon_h,method,n_rows,events,warnings,POD,FAR,CSI,F1
+irrigation trigger,24,persistence,1569,56,0,0.0,0.0,0.0,0.0
+irrigation trigger,24,climatology drift,1569,56,22,0.3036,0.2273,0.2787,0.4359
+irrigation trigger,24,A. current (16 features),1569,56,40,0.5357,0.25,0.4545,0.625
+irrigation trigger,24,B. + GFS (nearest cell),1569,56,41,0.5357,0.2683,0.4478,0.6186
+irrigation trigger,24,F. final stage-2 model,1569,56,44,0.5714,0.2727,0.4706,0.64
+irrigation trigger,24,C. + future rain (oracle),1569,56,41,0.5357,0.2683,0.4478,0.6186
+irrigation trigger,72,persistence,1569,153,0,0.0,0.0,0.0,0.0
+irrigation trigger,72,climatology drift,1569,153,57,0.268,0.2807,0.2426,0.3905
+irrigation trigger,72,A. current (16 features),1569,153,114,0.5621,0.2456,0.4751,0.6442
+irrigation trigger,72,B. + GFS (nearest cell),1569,153,109,0.5817,0.1835,0.5145,0.6794
+irrigation trigger,72,F. final stage-2 model,1569,153,112,0.5882,0.1964,0.5143,0.6792
+irrigation trigger,72,C. + future rain (oracle),1569,153,119,0.6471,0.1681,0.5723,0.7279
+drought entry,24,persistence,5528,73,0,0.0,0.0,0.0,0.0
+drought entry,24,climatology drift,5528,73,39,0.2329,0.5641,0.1789,0.3036
+drought entry,24,A. current (16 features),5528,73,59,0.3699,0.5424,0.2571,0.4091
+drought entry,24,B. + GFS (nearest cell),5528,73,58,0.3699,0.5345,0.2596,0.4122
+drought entry,24,F. final stage-2 model,5528,73,51,0.3014,0.5686,0.2157,0.3548
+drought entry,24,C. + future rain (oracle),5528,73,55,0.3288,0.5636,0.2308,0.375
+drought entry,72,persistence,5528,159,0,0.0,0.0,0.0,0.0
+drought entry,72,climatology drift,5528,159,122,0.2956,0.6148,0.2009,0.3345
+drought entry,72,A. current (16 features),5528,159,162,0.5094,0.5,0.3375,0.5047
+drought entry,72,B. + GFS (nearest cell),5528,159,149,0.5031,0.4631,0.3509,0.5195
+drought entry,72,F. final stage-2 model,5528,159,146,0.5031,0.4521,0.3556,0.5246
+drought entry,72,C. + future rain (oracle),5528,159,156,0.5283,0.4615,0.3636,0.5333

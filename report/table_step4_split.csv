@@ -1,0 +1,5 @@
+split,role,n_rows,share_pct,n_stations,n_core,n_extended,first_date,last_date
+train,fit,27786,56.7,22,16,6,2019-01-01,2022-12-28
+val,select / tune,6537,13.3,22,16,6,2023-01-01,2023-12-28
+test,report,7185,14.7,22,16,6,2024-01-01,2024-12-28
+extra,extra check only,7468,15.2,22,16,6,2025-01-01,2025-12-28

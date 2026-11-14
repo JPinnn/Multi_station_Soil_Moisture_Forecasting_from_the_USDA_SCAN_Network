@@ -1,0 +1,11 @@
+test,pass
+test nằm sau train và val,True
+không cột y_/fut_ trong đặc trưng mô hình chính,True
+cột fut_ chỉ xuất hiện ở thí nghiệm biết trước mưa,True
+không mã trạm / tháng trong đặc trưng,True
+24 h: LightGBM thắng persistence trên val,True
+24 h: số dự báo = số dòng test,True
+72 h: LightGBM thắng persistence trên val,True
+72 h: số dự báo = số dòng test,True
+cùng seed thì cùng kết quả,True
+SHAP cộng tính đúng,True

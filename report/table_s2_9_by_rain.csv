@@ -1,0 +1,65 @@
+horizon_h,eval,group,setting,n_rows,MAE,MAE_persistence,skill_%
+24,test 2024,dry (<1 mm),A. current (16 features),5815,0.2698,0.3321,18.7798
+24,test 2024,light (1-10 mm),A. current (16 features),620,0.576,0.6129,6.0163
+24,test 2024,heavy (>=10 mm),A. current (16 features),313,3.1955,3.1026,-2.9962
+24,extra 2025,dry (<1 mm),A. current (16 features),6190,0.2662,0.3362,20.8451
+24,extra 2025,light (1-10 mm),A. current (16 features),705,0.4807,0.5424,11.3786
+24,extra 2025,heavy (>=10 mm),A. current (16 features),343,2.9235,2.8321,-3.2288
+24,test 2024,dry (<1 mm),B. + GFS (nearest cell),5815,0.2719,0.3321,18.1257
+24,test 2024,light (1-10 mm),B. + GFS (nearest cell),620,0.574,0.6129,6.3483
+24,test 2024,heavy (>=10 mm),B. + GFS (nearest cell),313,3.0423,3.1026,1.9414
+24,extra 2025,dry (<1 mm),B. + GFS (nearest cell),6190,0.2684,0.3362,20.1866
+24,extra 2025,light (1-10 mm),B. + GFS (nearest cell),705,0.4896,0.5424,9.7423
+24,extra 2025,heavy (>=10 mm),B. + GFS (nearest cell),343,2.8448,2.8321,-0.4482
+24,test 2024,dry (<1 mm),F. final stage-2 model,5815,0.2654,0.3321,20.0976
+24,test 2024,light (1-10 mm),F. final stage-2 model,620,0.5559,0.6129,9.3068
+24,test 2024,heavy (>=10 mm),F. final stage-2 model,313,3.0778,3.1026,0.7974
+24,extra 2025,dry (<1 mm),F. final stage-2 model,6190,0.2614,0.3362,22.2619
+24,extra 2025,light (1-10 mm),F. final stage-2 model,705,0.475,0.5424,12.4289
+24,extra 2025,heavy (>=10 mm),F. final stage-2 model,343,2.8575,2.8321,-0.8975
+24,test 2024,dry (<1 mm),C. + future rain (oracle),5815,0.2694,0.3321,18.8711
+24,test 2024,light (1-10 mm),C. + future rain (oracle),620,0.5429,0.6129,11.4189
+24,test 2024,heavy (>=10 mm),C. + future rain (oracle),313,2.4939,3.1026,19.617
+24,extra 2025,dry (<1 mm),C. + future rain (oracle),6190,0.2662,0.3362,20.846
+24,extra 2025,light (1-10 mm),C. + future rain (oracle),705,0.4629,0.5424,14.6551
+24,extra 2025,heavy (>=10 mm),C. + future rain (oracle),343,2.5517,2.8321,9.8982
+24,test 2024,big rise (>3 pts),A. current (16 features),120,8.7656,8.6175,-1.7182
+24,extra 2025,big rise (>3 pts),A. current (16 features),115,9.0465,8.8904,-1.7551
+24,test 2024,big rise (>3 pts),B. + GFS (nearest cell),120,8.4244,8.6175,2.2409
+24,extra 2025,big rise (>3 pts),B. + GFS (nearest cell),115,8.8521,8.8904,0.4314
+24,test 2024,big rise (>3 pts),F. final stage-2 model,120,8.422,8.6175,2.2681
+24,extra 2025,big rise (>3 pts),F. final stage-2 model,115,8.8148,8.8904,0.8512
+24,test 2024,big rise (>3 pts),C. + future rain (oracle),120,5.8204,8.6175,32.4589
+24,extra 2025,big rise (>3 pts),C. + future rain (oracle),115,6.5586,8.8904,26.229
+72,test 2024,dry (<1 mm),A. current (16 features),4630,0.4762,0.6833,30.3107
+72,test 2024,light (1-10 mm),A. current (16 features),1171,0.6343,0.8619,26.4065
+72,test 2024,heavy (>=10 mm),A. current (16 features),948,3.4651,3.2257,-7.4189
+72,extra 2025,dry (<1 mm),A. current (16 features),4884,0.4773,0.7072,32.5106
+72,extra 2025,light (1-10 mm),A. current (16 features),1342,0.5822,0.7803,25.3868
+72,extra 2025,heavy (>=10 mm),A. current (16 features),1015,3.2773,3.0319,-8.0926
+72,test 2024,dry (<1 mm),B. + GFS (nearest cell),4630,0.4795,0.6833,29.8234
+72,test 2024,light (1-10 mm),B. + GFS (nearest cell),1171,0.6879,0.8619,20.1852
+72,test 2024,heavy (>=10 mm),B. + GFS (nearest cell),948,3.1439,3.2257,2.5362
+72,extra 2025,dry (<1 mm),B. + GFS (nearest cell),4884,0.4808,0.7072,32.0147
+72,extra 2025,light (1-10 mm),B. + GFS (nearest cell),1342,0.6339,0.7803,18.7602
+72,extra 2025,heavy (>=10 mm),B. + GFS (nearest cell),1015,3.1125,3.0319,-2.6561
+72,test 2024,dry (<1 mm),F. final stage-2 model,4630,0.4801,0.6833,29.7359
+72,test 2024,light (1-10 mm),F. final stage-2 model,1171,0.6971,0.8619,19.1266
+72,test 2024,heavy (>=10 mm),F. final stage-2 model,948,3.1325,3.2257,2.889
+72,extra 2025,dry (<1 mm),F. final stage-2 model,4884,0.4821,0.7072,31.831
+72,extra 2025,light (1-10 mm),F. final stage-2 model,1342,0.6367,0.7803,18.3958
+72,extra 2025,heavy (>=10 mm),F. final stage-2 model,1015,3.1074,3.0319,-2.4885
+72,test 2024,dry (<1 mm),C. + future rain (oracle),4630,0.4705,0.6833,31.1387
+72,test 2024,light (1-10 mm),C. + future rain (oracle),1171,0.6043,0.8619,29.8842
+72,test 2024,heavy (>=10 mm),C. + future rain (oracle),948,2.4586,3.2257,23.7833
+72,extra 2025,dry (<1 mm),C. + future rain (oracle),4884,0.4724,0.7072,33.2034
+72,extra 2025,light (1-10 mm),C. + future rain (oracle),1342,0.5719,0.7803,26.7072
+72,extra 2025,heavy (>=10 mm),C. + future rain (oracle),1015,2.5288,3.0319,16.5927
+72,test 2024,big rise (>3 pts),A. current (16 features),307,9.5057,9.1007,-4.4506
+72,extra 2025,big rise (>3 pts),A. current (16 features),314,9.1964,8.7118,-5.5625
+72,test 2024,big rise (>3 pts),B. + GFS (nearest cell),307,8.6602,9.1007,4.8399
+72,extra 2025,big rise (>3 pts),B. + GFS (nearest cell),314,8.7146,8.7118,-0.0321
+72,test 2024,big rise (>3 pts),F. final stage-2 model,307,8.5456,9.1007,6.0988
+72,extra 2025,big rise (>3 pts),F. final stage-2 model,314,8.6772,8.7118,0.3969
+72,test 2024,big rise (>3 pts),C. + future rain (oracle),307,5.3676,9.1007,41.0197
+72,extra 2025,big rise (>3 pts),C. + future rain (oracle),314,5.4995,8.7118,36.8727

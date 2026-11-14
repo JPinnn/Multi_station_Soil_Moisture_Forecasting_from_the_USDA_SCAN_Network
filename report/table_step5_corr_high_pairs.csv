@@ -1,0 +1,6 @@
+feature_a,feature_b,spearman
+sm8_lag24,sm8,0.991
+sm8_lag168,sm8_lag24,0.95
+sm8_mean7d,sm8,0.982
+sm8_mean7d,sm8_lag24,0.989
+sm8_mean7d,sm8_lag168,0.978

@@ -1,0 +1,258 @@
+%% ICIIT 2027 - ACM proceedings. Two-column conference format (sigconf),
+%% as in the ACM sample-sigconf template provided by the conference.
+\documentclass[sigconf]{acmart}
+\usepackage{tikz}
+\usetikzlibrary{shapes.symbols, arrows.meta}
+\usepackage{multirow}
+\usepackage{flafter}
+\hyphenation{LightGBM}
+\captionsetup{labelfont=normalfont, textfont=normalfont}
+% Make the "ACM Reference Format" block smaller so it fits in the left column
+\makeatletter
+\patchcmd{\@mkbibcitation}{\par\medskip\small}{\par\medskip\footnotesize}{}{}
+\apptocmd{\@mkbibcitation}{\par\medskip}{}{}
+\makeatother
+\emergencystretch=1.5em % avoid lines overflowing the narrow columns
+
+\setcopyright{acmlicensed}
+\copyrightyear{2027}
+\acmYear{2027}
+\acmConference[ICIIT 2027]{2027 12th International Conference on Intelligent Information Technology}{March 4--7, 2027}{Ho Chi Minh City, Vietnam}
+\acmBooktitle{ICIIT 2027: 12th International Conference on Intelligent Information Technology, March 4--7, 2027, Ho Chi Minh City, Vietnam}
+\acmDOI{}
+\acmISBN{}
+
+\raggedbottom
+
+\settopmatter{authorsperrow=4}
+\makeatletter
+\def\@authorfont{\Large}           % tên tác giả: nhỏ hơn mặc định một bậc
+\def\@affiliationfont{\normalsize} % trường, quốc gia, email: 10 pt thay vì 12 pt
+\makeatother
+
+\begin{document}
+
+\title[Multi-station Soil Moisture Forecasting from the USDA SCAN Network]{Multi-station Soil Moisture Forecasting for Precision Agriculture and Drought Monitoring from the USDA SCAN Sensor Network}
+
+\author{Nguyen Thien Bao}
+\affiliation{%
+  \institution{FPT University}
+  \country{Vietnam}}
+\email{nguyenthiennbao@gmail.com}
+
+\author{Duong Hai Nam}
+\affiliation{%
+  \institution{FPT University}
+  \country{Vietnam}}
+\email{hainam020806@gmail.com}
+
+\author{Thu Le}
+\affiliation{%
+  \institution{FPT University}
+  \country{Vietnam}}
+\email{thulvm@fpt.edu.vn}
+
+\renewcommand{\shortauthors}{Nguyen et al.}
+
+\begin{abstract}
+Short-term forecasts of root-zone soil moisture can support irrigation scheduling and drought early warning, but at 1--3-day lead times their skill is limited by rainfall that has not yet fallen. We forecast 24-h and 72-h changes in 20-cm soil moisture at 22 USDA Soil Climate Analysis Network (SCAN) stations in the U.S.\ Great Plains (2019--2025) using LightGBM, with year-based splits and leave-one-station-out evaluation. Relative to persistence, a model using only past observations reduced mean absolute error by 10.9\% (24~h) and 13.9\% (72~h), whereas an oracle given observed future rainfall reached 18.1\% and 27.7\%, suggesting that unknown rainfall is a major limitation. Adding Global Forecast System (GFS) precipitation forecasts and, at 24~h, wetting-front features from shallow sensors, selected on a validation year, raised the reductions to 13.2\% and 16.9\% on the 2024 test year, closing about one third and one fifth of the gap to the oracle. The gains remained positive in 2025 and at unseen stations, being significant at 24~h in 2025 and at 72~h at unseen stations, and on heavy-rain days the model shifted from underperforming to outperforming persistence. Static soil properties from the Soil Survey Geographic Database (SSURGO) performed no better than random station constants and degraded skill at unseen stations. As a decision tool, the model anticipated irrigation-threshold crossings 72~h ahead with a critical success index of 0.51, versus 0.24 for climatology. Rainfall forecasts and shallow-sensor observations thus add more value than static soil data.
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+ <concept>
+  <concept_id>10010147.10010257</concept_id>
+  <concept_desc>Computing methodologies~Machine learning</concept_desc>
+  <concept_significance>500</concept_significance>
+ </concept>
+ <concept>
+  <concept_id>10010405.10010432.10010437</concept_id>
+  <concept_desc>Applied computing~Earth and atmospheric sciences</concept_desc>
+  <concept_significance>300</concept_significance>
+ </concept>
+</ccs2012>
+\end{CCSXML}
+\ccsdesc[500]{Computing methodologies~Machine learning}
+\ccsdesc[300]{Applied computing~Earth and atmospheric sciences}
+\keywords{soil moisture forecasting, gradient boosting, rainfall forecasts, irrigation scheduling, drought monitoring}
+
+\maketitle
+
+%% ===========================================================================
+\section{Introduction}
+
+Root-zone soil moisture determines the water available to crops and is a central variable in drought monitoring \cite{svoboda2002usdm}, especially for flash droughts that develop within weeks \cite{otkin2018flash}. Irrigation is typically triggered when soil water has been depleted by a given fraction of the available water capacity \cite{allen1998fao56}, so a reliable forecast 1--3 days ahead would let farmers schedule irrigation in advance and help agencies issue earlier drought warnings.
+
+To provide such forecasts, this study uses the USDA Soil Climate Analysis Network (SCAN) \cite{schaefer2007scan}, which supplies hourly in-situ soil moisture at multiple depths, similar to the networks compiled in the International Soil Moisture Network (ISMN) \cite{dorigo2021ismn}, combined with Global Forecast System (GFS) precipitation forecasts \cite{ncep_gfs_archive} and SSURGO soil properties \cite{ssurgo}. Two challenges arise. Soil moisture at 20~cm changes slowly, so the persistence forecast (tomorrow equals today) is hard to beat and $R^2$ on moisture levels is uninformative; and the largest errors occur on rainy days, when the rain has not yet fallen at forecast time. At 2--4-week lead times, skill comes mainly from the initial land state rather than from dynamical model output \cite{lorenz2024s2s}, but at 1--3 days, when upcoming rainfall acts directly on the soil, the value of real rainfall forecasts remains unclear.
+
+To address these challenges, a LightGBM model predicts the change in 20-cm soil moisture over the next 24 and 72~h at 22 SCAN stations in the U.S.\ Great Plains (2019--2025; Fig.~\ref{fig:map}) and is compared with persistence; feature groups are selected on 2023, and performance is tested on 2024, on 2025 and on unseen stations. Three information sources are evaluated: GFS rainfall forecasts, benchmarked against an oracle given the observed future rainfall as a reference scenario that cannot be reached in practice; shallow sensors at 5 and 10~cm, which anticipate the wetting front moving downwards; and SSURGO soil properties, compared with a random station-constant placebo to separate physical information from the memorisation of station identities. Forecasts are assessed with station-level significance tests, by rainfall class, and as irrigation-trigger and drought-onset decisions. The contributions of this study are therefore threefold: it quantifies how much of the skill lost to unknown rainfall can be recovered with operational rainfall forecasts; it tests static soil properties against a placebo and at unseen stations; and it evaluates soil moisture forecasts as irrigation and drought warnings rather than only by their errors.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.9\columnwidth]{figures/fig_stations_map_col.pdf}
+\caption{Locations of the 22 SCAN stations.}
+\Description{Map of six U.S. Great Plains states with the 22 station locations marked by region.}
+\label{fig:map}
+\end{figure}
+
+The final model improves on the base model at both lead times but closes only part of the gap to the oracle, suggesting that rainfall forecast accuracy is the main limitation, whereas static soil properties perform no better than the placebo. Section~\ref{sec:related} reviews related work, Section~\ref{sec:method} describes the data and models, Section~\ref{sec:results} presents the experiments, and Section~\ref{sec:concl} concludes.
+
+%% ===========================================================================
+\section{Related Work}\label{sec:related}
+
+Machine learning is increasingly used to forecast soil moisture from sensor data. Wang et al.\ \cite{wang2024dl} compared three machine-learning models with ten deep-learning architectures for 1-, 3- and 7-day forecasts at 30 ISMN sites and found that LSTM captured temporal dependencies well, and Granata et al.\ \cite{granata2022stacked} stacked a multilayer perceptron, random forest and support vector regression to estimate daily soil water content. Deep learning has also been used to extend SMAP satellite soil moisture over the continental United States \cite{fang2017smap} and to build a global soil moisture dataset from in-situ measurements \cite{o2021somo}, while for time series in general simple linear models (LTSF-Linear) can match many Transformer-based models \cite{zeng2023ltsf}. Most of these studies report errors on moisture levels and use observed weather as input, so they do not show how much a model improves on persistence when the weather of the forecast window is unknown.
+
+Numerical weather prediction can supply this missing information. The NOAA GFS provides precipitation forecasts on a global 0.25$^\circ$ grid several times a day \cite{ncep_gfs_archive}. At subseasonal lead times, Lorenz et al.\ \cite{lorenz2024s2s} combined dynamical forecasts with nonlinear machine learning and found that most of the skill came from current and past land surface conditions rather than from the dynamical output. At 1--3 days, upcoming rainfall affects soil moisture much more directly, yet its value has rarely been quantified against an upper bound in which the model knows the actual future rainfall.
+
+On the application side, FAO-56 \cite{allen1998fao56} recommends irrigating when about half of the available water has been depleted, Adeyemi et al.\ \cite{adeyemi2018irrigation} developed a dynamic neural network for predictive irrigation scheduling, and drought monitoring relies on soil moisture percentiles and their rate of decline \cite{svoboda2002usdm,ford2017flash,otkin2018flash}. Few studies, however, score soil moisture forecasts with decision metrics such as the critical success index. Finally, soil maps such as SSURGO \cite{ssurgo} are often added to machine-learning models as static features, but with few stations each feature takes only a few distinct values, so a tree-based model may use them as station identifiers instead of learning physical relations; this possibility is rarely tested with a random control feature or at unseen stations.
+
+%% ===========================================================================
+\section{Methodology}\label{sec:method}
+
+Figure~\ref{fig:workflow} summarises the study design, showing the information available to each model relative to the 06:00 issue time.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_workflow_timeline_col.pdf}
+\caption{Information available to each model at the 06:00 issue time.}
+\Description{Timeline with columns for past days, issue time, forecast window and target time. Model A uses moisture and rain history and the current state; model F adds wetting-front features and the GFS rainfall forecast; the oracle adds observed rainfall. All three forecast the change in 20-cm soil moisture at 24 and 72 hours.}
+\label{fig:workflow}
+\end{figure}
+
+\subsection{Data Set}\label{sec:data}
+
+To forecast root-zone soil moisture at station level, hourly SCAN measurements \cite{schaefer2007scan} were collected for 35 stations in Texas, Oklahoma, Kansas, Nebraska, Colorado and New Mexico from 2019 to 2025. Stations measure volumetric soil moisture at 5, 10, 20, 50 and 100~cm together with soil temperature, precipitation, air temperature, relative humidity, solar radiation and wind speed. The forecast target is soil moisture at 20~cm, a shallow root-zone layer that is less noisy than the surface layer yet still responds to rainfall within about a day. After cleaning and completeness screening (Section~\ref{sec:prep}), 22 stations are retained (Fig.~\ref{fig:map}): 16 in the more humid core region (TX, OK, KS, NE) and 6 in the drier extended region (CO, NM).
+
+Rainfall forecasts are added so that the model knows about upcoming rain. They are taken from the 0.25$^\circ$ GFS archived at NSF NCAR \cite{ncep_gfs_archive}, using the 00~UTC run, which is issued before the 06:00 forecast time; precipitation is accumulated from forecast hour 12 to 36 for the next 24~h and from hour 12 to 84 for the next 72~h. Hour 12 corresponds to 06:00 Central Standard Time, so the window starts one hour early at the six Mountain Time stations; shifting the observed rainfall window by one hour changes its correlation with GFS by less than 0.005. For each station, we take the nearest grid cell and the mean and maximum over the surrounding $3\times3$ cells (about 75~km). The forecasts are complete for all 2{,}557 days, and their correlation with 24-h gauge rainfall over the 6{,}955 station-days of 2024 is 0.59, dropping to 0.13 when shifted by one day, which confirms correct time alignment. To test whether soil characteristics improve the forecasts, SSURGO properties \cite{ssurgo} are retrieved at each station for the horizon containing 20~cm, averaged across soil components weighted by their area. Finally, to evaluate the models as they would be used in practice, the data are split by year, with one forecast per station-day at 06:00: 2019--2022 for training (27{,}786 samples), 2023 for model and feature selection (6{,}537), 2024 as the test year, scored only once (7{,}185), and 2025 as an additional unseen year (7{,}468).
+
+
+\subsection{Preprocessing}\label{sec:prep}
+
+To ensure that the model learns only from reliable measurements, invalid values are set to missing while the hourly grid is kept intact, so that lagged features remain aligned. Values flagged by USDA as estimated or suspect, physically impossible values, frozen-soil hours (soil temperature at or below 0\,$^\circ$C, when the sensor reports spuriously dry soil), flat lines from stuck sensors and spikes without rain are removed. Rain gauges are checked against the soil response: an hour with at least 25~mm of rain is treated as a gauge error if the surface layer, neither frozen nor already wet, rises by less than one percentage point within the next 24~h (110 hours), and a station-year is rejected if its annual total exceeds 1.8 times the median of the station's other years and it contains at least five hours of at least 25~mm (seven station-years); in both cases only the rainfall values are set to missing. Gaps of up to 6~h are linearly interpolated, and in total only 2.5\% of 20-cm values are removed. Because these rules are applied retrospectively to the archived record, some of them use observations made after the issue time; however, only 0.12\% of samples have an interpolated 20-cm value at issue time, all station-years flagged by the annual-rainfall rule fall within the training period, and excluding the test samples affected by interpolation or by a rejected rain hour in the preceding week changes skill by at most 0.06 points. Stations are kept if at least 70\% of their 20-cm hours in 2019--2023 are valid and data exist for at least 50\% of 2024, which retains 22 of the 35 stations.
+
+To reproduce operational use, each sample is one station on one day, issued at 06:00 local standard time, and all inputs use only data available before that time; a buffer removes samples whose 72-h target falls in the next split, leaving 48{,}976 samples. The 16 base features describe the current state (moisture at 5, 10, 20 and 50~cm), the moisture history (20-cm moisture 24~h and 7~days earlier, its 24-h change and 7-day mean), past rainfall (24-h and 7-day totals and hours since the last rain), drying weather (72-h mean air temperature, humidity, radiation and wind speed) and the hours since the soil was last frozen. Station identifiers and calendar month are excluded so that the model must rely on physical quantities and can be applied to unseen stations. To test which information improves the forecasts, six candidate groups are built for feature selection: GFS rainfall at the nearest grid cell; GFS rainfall as the mean and maximum over the $3\times3$ cells; wetting-front features (6-h and 24-h changes at 5 and 10~cm and the 5--20~cm and 10--20~cm moisture differences); rainfall intensity; an antecedent precipitation index; and two day-of-year harmonics. Five static SSURGO properties (clay, sand, field capacity, available water capacity and log saturated hydraulic conductivity) are tested separately against a placebo (Section~\ref{sec:models}).
+
+\subsection{Models and Evaluation}\label{sec:models}
+
+To evaluate forecasting skill properly, the model predicts the change in soil moisture rather than its level, because predicting the slowly varying level yields $R^2\approx0.99$ even for a trivial forecast. The target and the skill score relative to persistence ($\hat\Delta_h=0$) are
+\begin{gather}
+\Delta_h = \theta(t+h) - \theta(t),\qquad h\in\{24,72\}\ \mathrm{h}, \label{eq:delta}\\
+\mathrm{Skill} = 100\left(1-\frac{\mathrm{MAE}_{\mathrm{model}}}{\mathrm{MAE}_{\mathrm{persistence}}}\right)[\%], \label{eq:skill}
+\end{gather}
+where $\theta(t)$ is the 20-cm moisture at issue time $t$, so the MAE on $\Delta_h$ equals the MAE on the moisture level. The main model is LightGBM \cite{ke2017lightgbm} trained with an L1 loss, which matches the metric and is less affected by the long right tail of $\Delta_h$ caused by heavy rain. The baselines are median drift, Ridge regression, random forest \cite{breiman2001rf} and LTSF-Linear \cite{zeng2023ltsf} applied to the preceding 168~h of 20-cm moisture. Models are selected on 2023, refitted on 2019--2023 and scored once on the test year.
+
+To measure the error caused by not knowing future rainfall, an oracle identical to the base model additionally receives the observed rainfall within the forecast window; it cannot be used in practice and serves only as a reference scenario. The share of the gap closed by a configuration B relative to the base model A is $(\mathrm{Skill}_B-\mathrm{Skill}_A)/(\mathrm{Skill}_{\mathrm{oracle}}-\mathrm{Skill}_A)$. Feature groups are chosen by forward selection on 2023, keeping in each round the group that most reduces validation MAE, provided the reduction is at least 0.5\%. To test whether soil properties carry physical information, they are compared with a placebo of three uniform random constants per station, drawn 10 times independently, and transferability is assessed by leave-one-station-out (LOSO) evaluation, in which the model is refitted on 2019--2023 data from the other 21 stations and scored on the held-out station in 2024; to keep the held-out station fully independent, the forward selection of feature groups is repeated within each fold using only the other 21 stations, and the hyperparameters are kept at their defaults.
+
+Finally, to evaluate the forecasts as a decision tool, the field capacity $\theta_{\mathrm{FC}}$ and wilting point $\theta_{\mathrm{WP}}$ of each station are estimated from the 90th and 2nd percentiles of training-year moisture, and the depletion is $D=(\theta_{\mathrm{FC}}-\theta)/(\theta_{\mathrm{FC}}-\theta_{\mathrm{WP}})$; these thresholds are data-derived proxies rather than values calibrated for a particular crop or rooting depth. An irrigation trigger occurs when $D$ exceeds the 50\% management-allowed depletion of FAO-56 \cite{allen1998fao56} during April--September, and drought onset occurs when moisture falls below the station's 20th percentile for the same month. Only transitions are scored, using the probability of detection (POD), false-alarm ratio (FAR) and critical success index (CSI), against persistence and a climatological forecast that adds the median change for each station and month. Errors are also expressed in millimetres of water in a 20-cm layer (one percentage point is about 2~mm), and 10--90\% prediction intervals are produced with quantile LightGBM.
+
+%% ===========================================================================
+\section{Experimental Results}\label{sec:results}
+
+\subsection{Experimental Setup}\label{sec:setup}
+
+To ensure a fair and reproducible comparison, all configurations are scored on the same 6{,}978 test samples in 2024, namely those with the 168-h history required by LTSF-Linear, differ only in their input features, and are averaged over five seeds, whose spread is at most 0.3 skill points. Because samples from one station are dependent, the station is the unit of inference: 95\% confidence intervals are obtained by resampling whole stations 1{,}000 times, and differences from the base model are tested with the Wilcoxon signed-rank test \cite{wilcoxon1945} on per-station MAE with Holm adjustment \cite{holm1979}. LightGBM uses 800 trees, a learning rate of 0.03, 31 leaves, at least 20 samples per leaf, 0.8 row subsampling at every iteration and 0.8 column subsampling; a random search over 30 configurations on 2023 improved validation MAE by only 0.3\%, so these defaults were kept. The choice of loss mattered far more: with L1 loss the models outperformed persistence in all 8 validation cases, but with L2 loss in only 1, because the heavy-rain tail pulls an L2 model towards rain events that cannot be anticipated.
+
+\subsection{Results}\label{sec:results-main}
+
+To select the base model, the learners were first compared using the 16 base features (Table~\ref{tab:baselines}). LightGBM was best at both lead times, 2 to 3 skill points ahead of random forest, and outperformed persistence at 18 and 19 of the 22 stations, whereas LTSF-Linear, which sees only the past moisture series, was clearly weaker at 72~h; LightGBM is therefore used as the base model A.
+
+\begin{table}[tbp]
+\caption{Baseline learners using the 16 base features (test 2024). MAE is in percentage points of volumetric moisture; skill is relative to persistence.}
+\label{tab:baselines}
+\small
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccc}
+\toprule
+ & \multicolumn{2}{c}{24 h} & \multicolumn{2}{c}{72 h} \\
+\cmidrule{2-3}\cmidrule{4-5}
+Model & MAE & Skill (\%) & MAE & Skill (\%) \\
+\midrule
+Persistence    & 0.478 & 0.0  & 1.053 & 0.0 \\
+Median drift   & 0.466 & 2.4  & 1.017 & 3.4 \\
+Ridge          & 0.462 & 3.4  & 1.001 & 4.9 \\
+LTSF-Linear    & 0.452 & 5.4  & 1.003 & 4.7 \\
+Random forest  & 0.436 & 8.8  & 0.934 & 11.3 \\
+LightGBM       & \textbf{0.426} & \textbf{10.9} & \textbf{0.907} & \textbf{13.9} \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+To assess the value of the new information sources, Table~\ref{tab:main} compares A with B, which adds the nearest-cell GFS forecast; F, the final model selected on 2023, which adds the nearest-cell GFS forecast and the wetting-front features at 24~h but only the $3\times3$ GFS group at 72~h; and the oracle C. The final model improves significantly on the base model at both lead times, by 2.3 and 3.0 skill points, corresponding to a mean absolute error of 0.83 and 1.75~mm of water in the 20-cm layer against 0.96 and 2.10~mm for persistence, and at unseen stations, with feature selection repeated inside each fold, the final model also improves on the base model, significantly at 72~h ($p=0.04$) but not at 24~h ($p=0.09$). At 24~h, GFS alone gives no significant gain, so most of the improvement comes from the wetting-front features, whereas at 72~h almost all of it comes from GFS. In 2025 the improvement remains significant at 24~h but not at 72~h. The oracle nevertheless remains far higher, so the final model closes only about one third of the gap at 24~h and one fifth at 72~h.
+
+\begin{table}[tbp]
+\caption{Skill (\%) relative to persistence; higher is better. * Significantly better than the base model (Wilcoxon test, Holm-adjusted $p<0.05$).}
+\label{tab:main}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccc}
+\toprule
+Evaluation & Base & + GFS & Final & Oracle \\
+\midrule
+\multicolumn{5}{l}{\textit{24-h forecast}} \\
+Test year 2024                & 10.9   & 12.0  & 13.2* & 18.1 \\
+Heavy-rain days ($\geq$10 mm) & $-3.0$ & 1.9   & 0.8   & 19.6 \\
+Unseen year 2025              & 12.9   & 13.1  & 14.5* & 17.0 \\
+Unseen stations (LOSO)        & 7.7    & --    & 9.3   & --   \\
+Gap to oracle closed, 2024    & --     & 15\%  & 32\%  & --   \\
+\midrule
+\multicolumn{5}{l}{\textit{72-h forecast}} \\
+Test year 2024                & 13.9   & 16.9* & 16.9* & 27.7 \\
+Heavy-rain days ($\geq$10 mm) & $-7.4$ & 2.5   & 2.9   & 23.8 \\
+Unseen year 2025              & 14.9   & 16.0  & 15.9  & 25.4 \\
+Unseen stations (LOSO)        & 10.2   & --    & 13.9* & --   \\
+Gap to oracle closed, 2024    & --     & 22\%  & 22\%  & --   \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+To locate the improvement, the results were split by the observed rainfall within the forecast window. On heavy-rain days (313 and 948 samples at 24 and 72~h), the base model is worse than persistence, whereas the final model outperforms it (Table~\ref{tab:main}); on light-rain days at 72~h, by contrast, skill falls by about 7 points, partly because GFS false alarms lead the model to forecast wetting that does not occur. On dry days, about 80\% of the samples, the final model already matches the oracle, so the entire remaining gap lies on rainy days. This is consistent with the depth response of 703 clean rain events, in which water took about 20~h to reach 20~cm, so the shallow layers reveal water that is still infiltrating. Grouped by the rainfall that actually fell within the forecast window, the base model predicts drying even before heavy rain, the oracle follows the observed wetting, and the final model recovers only a small part of it, mostly at 72~h (Fig.~\ref{fig:rain}).
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_rain_response_col2.pdf}
+\caption{Mean observed and forecast 20-cm moisture change by the rainfall observed within the forecast window (all stations, 2024).}
+\Description{Two panels for 24 and 72 hours. Observed change rises to about 8 to 9 percentage points when more than 50 mm of rain falls; the oracle follows it, the base model stays slightly negative, and the final model rises only slightly.}
+\label{fig:rain}
+\end{figure}
+
+\subsection{Ablation Studies}\label{sec:ablation}
+
+To quantify the contribution of each information source, every candidate group was added separately to the base model. GFS rainfall gives the largest gain at 72~h, while adding the $3\times3$ group on top of the nearest cell changes skill by only 0.2 points. Among the groups derived from the SCAN sensors, the wetting-front features are the most useful, raising 24-h skill by 0.9 points, a gain that is significant in 2025, whereas the antecedent precipitation index, rainfall intensity and seasonal harmonics change skill by at most 0.4 points. Forward selection on 2023 accordingly kept the nearest-cell GFS and wetting-front groups at 24~h and only the $3\times3$ GFS group at 72~h. Repeating the selection within each leave-one-station-out fold confirmed this pattern, as a GFS group was selected in all 22 folds at 72~h and the wetting-front group in 18 of 22 folds at 24~h, although the choice between the nearest cell and the $3\times3$ area varied between folds. This is consistent with the depth response: at 24~h water already infiltrating matters as much as upcoming rain, whereas at 72~h the rainfall of the next three days dominates.
+
+
+To test whether soil properties carry genuine physical information, they were compared with the random station constants (Fig.~\ref{fig:soil}). On the test year, the soil properties raise skill by the same amount as the random constants, staying within the range of the 10 placebo draws, and at unseen stations both reduce skill, every placebo draw included. With only 22 stations, this pattern suggests that the model uses soil properties mainly to recognise stations rather than to learn a transferable relation between soil and water, while the station's own moisture history already reflects its soil; soil properties were therefore excluded from the final model. This does not mean that soil properties carry no predictive value, only that their value could not be demonstrated with the present network.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_soil_placebo_col2.pdf}
+\caption{Soil properties versus random station constants (placebo, 10 draws) at seen and unseen stations.}
+\Description{Grouped bars comparing base, soil and random-constant models for seen and unseen stations at 24 and 72 hours.}
+\label{fig:soil}
+\end{figure}
+
+\subsection{Comparative Analysis}\label{sec:comparative}
+
+To understand why GFS leaves most of the gap to the oracle unclosed, the forecasts were verified against gauge rainfall. In 2024, GFS detected 59\% of the days with at least 5~mm in the next 24~h, but 48\% of its rain forecasts were false alarms, and it performed worst in summer, when convective rain is small-scale. Its value also differed between regions: adding the nearest-cell GFS forecast (B) improved 72-h skill by 3.8 points at the 16 core stations but not at the six drier Colorado and New Mexico stations, where its correlation with gauge rainfall was lower (0.38 vs.\ 0.49 at 24~h) while the oracle still gained; with only six stations, this regional pattern is descriptive rather than formally tested. Days on which GFS correctly forecast rain account for about half of the remaining gap between B and the oracle, because even on these days B stays far below the oracle, so errors in rainfall amount matter as much as errors in rain occurrence; missed rain accounts for about 31\%. In a retrospective sensitivity analysis, progressively blending the GFS forecast towards observed rainfall increased 72-h skill from 16.9\% to 22.5\% as the correlation between forecast and observed 72-h rainfall rose from 0.58 to 0.90; the blended inputs are not available operationally, but the result indicates the potential value of more accurate rainfall forecasts.
+
+To evaluate the forecasts as decisions (Fig.~\ref{fig:decision}), the sensor-derived thresholds were first checked: field capacity and wilting point correlate at 0.62 and 0.44 with their SSURGO counterparts. Persistence never issues a warning, because it assumes that the soil does not change, whereas all learned models clearly outperform climatology. The final model is slightly better than the base model for irrigation triggers at 72~h, but the 95\% interval of the change in CSI, $[-0.01, 0.08]$ with only 153 events, includes zero, and for drought onset the final model is worse at 24~h and only slightly better at 72~h, so these decision results should be regarded as preliminary. The 10--90\% prediction intervals contain 77\% and 74\% of the observations at 24 and 72~h, fewer than the nominal 80\%, so they would need recalibration before operational use; issuing a warning when the 10th percentile reaches the threshold raises the detection of irrigation events at 72~h from 59\% to 87\%, at the cost of a false-alarm ratio rising from 0.20 to 0.41.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_decision_col2.pdf}
+\caption{Critical success index for irrigation triggers and drought onset in 2024.}
+\Description{Grouped bars of CSI for persistence, climatology, base, final and oracle at 24 and 72 hours.}
+\label{fig:decision}
+\end{figure}
+
+Taken together, these results suggest that, within the LightGBM configurations evaluated, adding information about upcoming rain or infiltrating water improves skill more than hyperparameter tuning; deep sequence models, which were not tested, may behave differently. The remaining gap may also partly reflect spatial representativeness, because the oracle uses station-gauge rainfall whereas GFS represents precipitation over a grid cell of about 25~km.
+
+%% ===========================================================================
+\section{Conclusion}\label{sec:concl}
+
+This study showed that short-term forecasts of 20-cm soil moisture can be improved by information about rain that has not yet reached the sensor. GFS rainfall forecasts and, at 24~h, wetting-front features from the shallow sensors raised skill relative to persistence by 2.3 and 3.0 points, with gains that remained at unseen stations and turned heavy-rain days from worse than persistence to better, whereas static soil properties added nothing beyond a random station label. Because the oracle remains far ahead, more accurate rainfall forecasts are the most promising route to further gains; the forecasts already outperform climatology as irrigation and drought warnings, although the decision gains over the base model remain preliminary.
+
+The study is limited to 22 mostly grassland stations in one region, one depth and a single test year; hyperparameters were not retuned for each feature set, GFS changed versions during the study period, and deep sequence models such as LSTM were not evaluated. Future work will extend the evaluation to other climates, depths and sensor networks, test higher-resolution and ensemble rainfall forecasts, and assess the warnings with farmers and drought-monitoring agencies. The code and the list of stations are available from the authors on request.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\end{document}

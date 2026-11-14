@@ -1,0 +1,13 @@
+check,pass,detail
+sha256 matches manifest,True,"file cd910aff3c4c…, manifest cd910aff3c4c…"
+row count matches manifest,True,"48,976 vs 48,976"
+station count matches manifest,True,22 vs 22
+all manifest columns present,True,ok
+no unexpected column,True,ok
+exactly 16 features,True,16
+no future/key column among features,True,ok
+persistence column as expected,True,sm8
+persistence column is a feature,True,sm8
+split names as expected,True,"['train', 'val', 'test', 'extra']"
+rows per split match manifest,True,"train 27,786, val 6,537, test 7,185, extra 7,468"
+date range per split matches manifest,True,ok

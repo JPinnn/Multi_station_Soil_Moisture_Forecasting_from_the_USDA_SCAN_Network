@@ -1,0 +1,12 @@
+step,what,why,result,time
+3.0,Khai báo tham số Bước 3,"mọi ngưỡng ở một chỗ, dễ giải thích và dễ đổi",27 tham số; DuckDB 1.5.5,2026-10-14 11:58:15
+3.1,Q5: kiểm tra đầu vào,"LAG/LEAD chỉ đúng khi lưới giờ liên tục, không trùng","2,147,880 dòng, 35 trạm × 61,368 giờ; 0 trùng, 0 khoảng nhảy, mọi biến trong khoảng hợp lệ",2026-10-14 11:58:15
+3.2,Q2: ghép thông tin trạm,cần vùng/tên/độ cao cho bảng và hình; chỉ giữ trạm đã chọn,"khớp 35/35 trạm (100%); 2,147,880 → 2,147,880 dòng; giữ 22 trạm ({'core': 16, 'extended': 6})",2026-10-14 11:58:16
+3.3,Q1: độ ẩm theo tầng × tháng,RQ1a: tầng sâu có trễ pha và dao động ít hơn tầng mặt không,đỉnh: sm2 T2 → sm4 T2 → sm8 T3 → sm20 T5 → sm40 T6; theo trạm (trung vị 20 trạm đủ 5 tầng): biên độ 10.2 → 10.5 → 7.1 → 7.1 → 5.3; thay đổi/ngày 0.96 → 0.69 → 0.35 → 0.19 → 0.13; biên độ của đường trung bình 7.2 → 6.1 → 5.9 → 4.1 → 3.4,2026-10-14 11:58:17
+3.4,Q4: phản ứng với mưa,"RQ1b: nước thấm xuống từng tầng nhiều bao nhiêu, mất bao lâu","1,464 giờ ứng viên → 1,016 trận (703 sạch); tỷ lệ phản ứng sm2 91% → sm4 77% → sm8 61% → sm20 31% → sm40 19%; giờ tới đỉnh 11h → 16h → 20h → 26h → 37h",2026-10-14 11:58:18
+3.5,Kiểm định thống kê (RQ1c),các khác biệt ở 3.3-3.4 có thật hay do ngẫu nhiên,"11 giả thuyết: 8 ủng hộ (Holm p < 0.05), 3 chưa đủ bằng chứng",2026-10-14 11:58:18
+3.6,Bỏ bức xạ ngày có cảm biến hỏng,"ban đêm bức xạ phải gần 0; giá trị sai làm đặc trưng ""nắng"" sai","333 trạm × ngày: 3057: 290, 2017: 35, 2001: 3, 2171: 2",2026-10-14 11:58:19
+3.6,Q3: tạo đặc trưng và mục tiêu,mỗi dòng là một bản dự báo 06:00; đặc trưng chỉ nhìn quá khứ,"56,254 dòng 06:00 (22 trạm, 2019-01-01 → 2025-12-31); 16 đặc trưng, 4 mục tiêu, 2 cột fut_; trống nhiều nhất: sm2 26%, sm4 19%, sm20 17%",2026-10-14 11:58:19
+3.7,Chia tập và lọc dòng,"chia theo thời gian, bỏ dòng thiếu mục tiêu và dòng giáp ranh giữa hai tập","48,976 dòng: train 27,786, val 6,537, test 7,185, extra 7,468; khoảng đệm bỏ 163 dòng",2026-10-14 11:58:19
+3.8,Kiểm tra tay SQL so với pandas,chứng minh LAG/LEAD/cửa sổ không lệch giờ,Knox City 2023-05-20 → 2023-05-29: 22 cột × 10 ngày khớp hoàn toàn (lệch lớn nhất 1.4e-14),2026-10-14 11:58:19
+3.9,Lưu bảng đặc trưng và manifest,"file bàn giao cho Notebook_B, kèm bằng chứng kiểm tra","data\processed\feat.parquet (2.3 MB, 48,976 dòng, sha256 cd910aff3c4c…); 10/10 kiểm tra đạt; sql/queries.sql có 55 truy vấn",2026-10-14 11:58:19

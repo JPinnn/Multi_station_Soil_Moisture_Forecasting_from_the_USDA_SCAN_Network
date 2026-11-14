@@ -1,0 +1,25 @@
+Sự kiện,Tầm (giờ),Phương pháp,Thứ tự,Số sự kiện,Số lần báo,POD,FAR,CSI
+Báo trước lúc cần tưới,24,Persistence,1,56,0,0.0,0.0,0.0
+Báo trước lúc cần tưới,24,Khí hậu,2,56,22,0.3036,0.2273,0.2787
+Báo trước lúc cần tưới,24,A · LightGBM gốc,3,56,40,0.5357,0.25,0.4545
+Báo trước lúc cần tưới,24,B · + GFS,4,56,41,0.5357,0.2683,0.4478
+Báo trước lúc cần tưới,24,F · Mô hình cuối,5,56,44,0.5714,0.2727,0.4706
+Báo trước lúc cần tưới,24,C · Oracle,6,56,41,0.5357,0.2683,0.4478
+Báo trước lúc cần tưới,72,Persistence,1,153,0,0.0,0.0,0.0
+Báo trước lúc cần tưới,72,Khí hậu,2,153,57,0.268,0.2807,0.2426
+Báo trước lúc cần tưới,72,A · LightGBM gốc,3,153,114,0.5621,0.2456,0.4751
+Báo trước lúc cần tưới,72,B · + GFS,4,153,109,0.5817,0.1835,0.5145
+Báo trước lúc cần tưới,72,F · Mô hình cuối,5,153,112,0.5882,0.1964,0.5143
+Báo trước lúc cần tưới,72,C · Oracle,6,153,119,0.6471,0.1681,0.5723
+Báo trước lúc vào hạn,24,Persistence,1,73,0,0.0,0.0,0.0
+Báo trước lúc vào hạn,24,Khí hậu,2,73,39,0.2329,0.5641,0.1789
+Báo trước lúc vào hạn,24,A · LightGBM gốc,3,73,59,0.3699,0.5424,0.2571
+Báo trước lúc vào hạn,24,B · + GFS,4,73,58,0.3699,0.5345,0.2596
+Báo trước lúc vào hạn,24,F · Mô hình cuối,5,73,51,0.3014,0.5686,0.2157
+Báo trước lúc vào hạn,24,C · Oracle,6,73,55,0.3288,0.5636,0.2308
+Báo trước lúc vào hạn,72,Persistence,1,159,0,0.0,0.0,0.0
+Báo trước lúc vào hạn,72,Khí hậu,2,159,122,0.2956,0.6148,0.2009
+Báo trước lúc vào hạn,72,A · LightGBM gốc,3,159,162,0.5094,0.5,0.3375
+Báo trước lúc vào hạn,72,B · + GFS,4,159,149,0.5031,0.4631,0.3509
+Báo trước lúc vào hạn,72,F · Mô hình cuối,5,159,146,0.5031,0.4521,0.3556
+Báo trước lúc vào hạn,72,C · Oracle,6,159,156,0.5283,0.4615,0.3636

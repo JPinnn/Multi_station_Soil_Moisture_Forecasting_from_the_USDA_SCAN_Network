@@ -1,0 +1,6 @@
+depth,n_event_depth,n_stations,rise_median,share_responded,t_peak_median_h,n_responded
+sm2,244,20,14.45,0.92,9.0,225
+sm4,274,22,9.65,0.83,14.0,228
+sm8,301,22,4.8,0.76,18.0,230
+sm20,266,22,0.8,0.46,22.0,123
+sm40,230,20,0.4,0.28,25.5,64

@@ -1,0 +1,14 @@
+feature,n_null_train,share_null_train,top_station,top_station_share_of_nulls,n_stations_hold_80pct_nulls,stations_over_50pct_null
+sm2,6102,0.22,Cheyenne-Arapaho,0.201,7,"Bushland #1, Alcalde, Iowa Tribe, Cheyenne-Arapaho"
+sm4,3744,0.135,Uvalde,0.276,7,Uvalde
+prcp_7d,3589,0.129,Phillipsburg,0.37,3,"Phillipsburg, Centralia Lake"
+prcp_24h,3456,0.124,Phillipsburg,0.383,3,"Phillipsburg, Centralia Lake"
+rh_mean24h,2567,0.092,Prairie View #1,0.351,3,"Prairie View #1, Levelland, Willow Wells"
+srad_24h,2317,0.083,Uvalde,0.447,3,Uvalde
+sm20,1856,0.067,Uvalde,0.301,4,-
+wind_mean24h,981,0.035,Reese Center,0.895,1,Reese Center
+tair_mean72h,957,0.034,Willow Wells,0.924,1,Willow Wells
+sm8_lag168,483,0.017,CPER,0.114,13,-
+sm8_mean7d,419,0.015,CPER,0.115,12,-
+sm8_lag24,101,0.004,CPER,0.119,13,-
+sm8_d24,101,0.004,CPER,0.119,13,-

@@ -1,0 +1,7 @@
+horizon_h,setting,skill_pooled_%,stations_better,n_stations,p_vs_base
+24,A. current (16 features),7.7322,16,22,
+24,+ soil (SSURGO map),5.2178,13,22,0.4434
+24,+ random per station (placebo),4.7639,15,22,0.0059
+72,A. current (16 features),10.216,18,22,
+72,+ soil (SSURGO map),7.2718,17,22,0.3209
+72,+ random per station (placebo),5.7338,15,22,0.0501

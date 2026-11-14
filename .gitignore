@@ -1,0 +1,34 @@
+# Thư mục lưu trữ tạm (bản thử, bản cũ) — không đưa lên GitHub
+_luu_tru/
+
+# Script dọn thư mục (chỉ chạy một lần trên máy)
+don_dep_github.ps1
+
+# Dữ liệu gốc và trung gian: quá lớn cho GitHub, tải lại theo README
+data/raw/*
+!data/raw/soil_ssurgo_raw.csv
+data/interim/
+gfs/
+
+# Python, Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# File tạm của Office và Windows
+~$*
+*.tmp
+desktop.ini
+Thumbs.db
+
+# LaTeX build
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg

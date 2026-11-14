@@ -1,0 +1,11 @@
+check,pass,detail
+"no duplicate (station, date)",True,0
+no missing target,True,0
+"rows >= 30,000",True,48976
+time order train < val < test < extra,True,"train: 2019-01-01..2022-12-28, val: 2023-01-01..2023-12-28, test: 2024-01-01..2024-12-28, extra: 2025-01-01..2025-12-28"
+no y_/fut_ column among features,True,"['sm2', 'sm4', 'sm8', 'sm20', 'sm8_lag24', 'sm8_lag168', 'sm8_d24', 'sm8_mean7d', 'prcp_24h', 'prcp_7d', 'hours_since_rain', 'tair_mean72h', 'rh_mean24h', 'srad_24h', 'wind_mean24h', 'hours_since_frozen']"
+no key/meta column among features,True,
+LEAD/FOLLOWING only in y_/fut_ columns (checked on SQL text),True,ok
+feature values within plausible limits,True,ok
+persistence MAE plausible (0.1 < MAE24 < 3),True,"train 0.54, val 0.51, test 0.48, extra 0.47"
+manual check SQL == pandas (3.8),True,1.4e-14

@@ -1,0 +1,109 @@
+{
+  "created": "2026-10-14 11:58:19",
+  "notebook": "Buoc3_SQL_dac_trung.ipynb",
+  "source": "data/processed/scan_clean.parquet",
+  "file": "data/processed/feat.parquet",
+  "sha256": "cd910aff3c4c6d24da7c2bcea4e8b0c8d93dd61fd1111bf0bf0989bb4c200890",
+  "n_rows": 48976,
+  "n_stations": 22,
+  "row_unit": "one station x one day, issued at 06:00 local standard time",
+  "keys": [
+    "station",
+    "date",
+    "ts_issue",
+    "region",
+    "split"
+  ],
+  "features": [
+    "sm2",
+    "sm4",
+    "sm8",
+    "sm20",
+    "sm8_lag24",
+    "sm8_lag168",
+    "sm8_d24",
+    "sm8_mean7d",
+    "prcp_24h",
+    "prcp_7d",
+    "hours_since_rain",
+    "tair_mean72h",
+    "rh_mean24h",
+    "srad_24h",
+    "wind_mean24h",
+    "hours_since_frozen"
+  ],
+  "targets": [
+    "y_sm8_24h",
+    "y_sm8_72h",
+    "y_d24",
+    "y_d72"
+  ],
+  "experiment_only_not_for_main_model": [
+    "fut_prcp_24h",
+    "fut_prcp_72h"
+  ],
+  "flags": [
+    "frozen_now",
+    "y24_frozen",
+    "y72_frozen",
+    "y24_filled",
+    "y72_filled"
+  ],
+  "persistence_forecast_column": "sm8",
+  "splits": {
+    "train": {
+      "n_rows": 27786,
+      "first_date": "2019-01-01",
+      "last_date": "2022-12-28"
+    },
+    "val": {
+      "n_rows": 6537,
+      "first_date": "2023-01-01",
+      "last_date": "2023-12-28"
+    },
+    "test": {
+      "n_rows": 7185,
+      "first_date": "2024-01-01",
+      "last_date": "2024-12-28"
+    },
+    "extra": {
+      "n_rows": 7468,
+      "first_date": "2025-01-01",
+      "last_date": "2025-12-28"
+    }
+  },
+  "params": {
+    "analysis_years": [
+      2019,
+      2024
+    ],
+    "issue_hour": 6,
+    "horizons": [
+      24,
+      72
+    ],
+    "min_hours_cell": 500,
+    "min_months_station": 10,
+    "min_hours_year": 4380,
+    "min_hours_day": 18,
+    "rain_event_mm": 10.0,
+    "rain_event_mm_sensitivity": 20.0,
+    "dry_hours": 72,
+    "dry_max_mm": 1.0,
+    "event_window_h": 96,
+    "event_min_gap_h": 96,
+    "clean_after_max_mm": 5.0,
+    "response_min": 1.0,
+    "window_min_valid": 0.8,
+    "min_resp_events": 3,
+    "min_events_spearman": 8,
+    "rain_hour_mm": 1.0,
+    "cap_hours": 720,
+    "srad_night_max": 20.0,
+    "srad_day_max_mj": 36.0,
+    "frac_sum": 0.9,
+    "frac_mean": 0.75,
+    "min_rows": 30000,
+    "alpha": 0.05
+  }
+}

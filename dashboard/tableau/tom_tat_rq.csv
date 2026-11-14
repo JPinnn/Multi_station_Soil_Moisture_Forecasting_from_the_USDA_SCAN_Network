@@ -1,0 +1,31 @@
+RQ,Phân tích,Nhóm,Tầm (giờ),Giá trị,Đơn vị
+RQ3,Bỏ nhóm biến,Trạng thái các tầng khác,24,0.3,% MAE tăng
+RQ3,Bỏ nhóm biến,Lịch sử độ ẩm,24,5.3,% MAE tăng
+RQ3,Bỏ nhóm biến,Mưa đã qua,24,0.8,% MAE tăng
+RQ3,Bỏ nhóm biến,Thời tiết làm khô,24,-0.5,% MAE tăng
+RQ3,Bỏ nhóm biến,Đóng băng,24,0.0,% MAE tăng
+RQ3,Bỏ nhóm biến,Trạng thái các tầng khác,72,0.7,% MAE tăng
+RQ3,Bỏ nhóm biến,Lịch sử độ ẩm,72,6.3,% MAE tăng
+RQ3,Bỏ nhóm biến,Mưa đã qua,72,1.0,% MAE tăng
+RQ3,Bỏ nhóm biến,Thời tiết làm khô,72,-0.3,% MAE tăng
+RQ3,Bỏ nhóm biến,Đóng băng,72,-0.1,% MAE tăng
+RQ5,Trạm đã thấy,A · gốc,24,10.9,Skill %
+RQ5,Trạm đã thấy,+ đất SSURGO,24,11.5,Skill %
+RQ5,Trạm đã thấy,+ hằng số ngẫu nhiên,24,11.5,Skill %
+RQ5,Trạm chưa thấy,A · gốc,24,7.7,Skill %
+RQ5,Trạm chưa thấy,+ đất SSURGO,24,5.2,Skill %
+RQ5,Trạm chưa thấy,+ hằng số ngẫu nhiên,24,5.5,Skill %
+RQ5,Trạm đã thấy,A · gốc,72,13.9,Skill %
+RQ5,Trạm đã thấy,+ đất SSURGO,72,14.6,Skill %
+RQ5,Trạm đã thấy,+ hằng số ngẫu nhiên,72,14.8,Skill %
+RQ5,Trạm chưa thấy,A · gốc,72,10.2,Skill %
+RQ5,Trạm chưa thấy,+ đất SSURGO,72,7.3,Skill %
+RQ5,Trạm chưa thấy,+ hằng số ngẫu nhiên,72,6.1,Skill %
+RQ4,"Trạm chưa thấy, LOSO lồng nhau",A · gốc,24,7.7,Skill %
+RQ4,"Trạm chưa thấy, LOSO lồng nhau",F · cuối,24,9.3,Skill %
+RQ4,"Trạm chưa thấy, LOSO lồng nhau",A · gốc,72,10.2,Skill %
+RQ4,"Trạm chưa thấy, LOSO lồng nhau",F · cuối,72,13.9,Skill %
+RQ3,Oracle,A · gốc,24,10.9,Skill %
+RQ3,Oracle,C · Oracle,24,18.1,Skill %
+RQ3,Oracle,A · gốc,72,13.9,Skill %
+RQ3,Oracle,C · Oracle,72,27.7,Skill %

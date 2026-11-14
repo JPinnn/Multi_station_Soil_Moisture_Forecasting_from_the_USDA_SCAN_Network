@@ -1,0 +1,12 @@
+hypothesis,test,n_stations,statistic,p,effect_name,effect,detail,p_holm,conclusion
+Daily change decreases with depth,Friedman,20,71.72,0.0,Kendall's W,0.8965,"station medians: sm2 0.96, sm4 0.69, sm8 0.35, sm20 0.19, sm40 0.13",0.0,supported
+Seasonal amplitude decreases with depth,Friedman,20,31.2,3e-06,Kendall's W,0.39,"station medians: sm2 10.22, sm4 10.53, sm8 7.14, sm20 7.06, sm40 5.26",2.5e-05,supported
+Time to peak after rain increases with depth,Friedman,15,16.2,0.001032,Kendall's W,0.36,"station medians: sm2 9.00, sm4 18.50, sm8 21.00, sm20 23.00",0.006191,supported
+Deep layer (100 cm) lags surface (5 cm) in the seasonal cycle,Wilcoxon one-sample,20,,0.264377,median lag (months),2.5,share of stations > 0: 0.65,0.532508,not enough evidence
+Rise increases with rain amount (sm2),Spearman per station + Wilcoxon,20,,1e-05,median rho,0.522168,share of stations > 0: 0.90,7.6e-05,supported
+Rise increases with rain amount (sm8),Spearman per station + Wilcoxon,22,,0.0,median rho,0.534905,share of stations > 0: 1.00,5e-06,supported
+Rise increases with rain amount (sm20),Spearman per station + Wilcoxon,22,,0.000428,median rho,0.382951,share of stations > 0: 0.86,0.002997,supported
+Dry west (extended) has lower sm8 level,Mann-Whitney,16 + 6,83.0,0.007988,rank-biserial,0.729167,"median core 23.84, extended 13.49",0.039939,supported
+Dry west has slower daily change (sm8),Mann-Whitney,16 + 6,82.0,0.0104,rank-biserial,0.708333,"median core 0.43, extended 0.27",0.041601,supported
+Dry west has smaller seasonal amplitude (sm8),Mann-Whitney,16 + 6,67.0,0.177503,rank-biserial,0.395833,"median core 8.79, extended 5.52",0.532508,not enough evidence
+Dry west reaches peak later after rain (sm8),Mann-Whitney,16 + 6,30.0,0.196124,rank-biserial,-0.375,"median core 19.00, extended 29.50",0.532508,not enough evidence

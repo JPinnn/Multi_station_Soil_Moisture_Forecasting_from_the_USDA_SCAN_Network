@@ -1,0 +1,5 @@
+event,horizon_h,CSI_F_minus_A,CI_low,CI_high
+irrigation trigger,24,0.016,-0.0217,0.0718
+irrigation trigger,72,0.0391,-0.0142,0.0849
+drought entry,24,-0.0415,-0.1224,0.037
+drought entry,72,0.0181,-0.0242,0.056

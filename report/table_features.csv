@@ -1,0 +1,17 @@
+feature,group,definition,source,share_null_train
+sm2,current state,sm2 at 06:00,scan_clean.parquet (USDA SCAN hourly),0.2196
+sm4,current state,sm4 at 06:00,scan_clean.parquet (USDA SCAN hourly),0.1347
+sm8,current state,sm8 at 06:00 (= persistence forecast),scan_clean.parquet (USDA SCAN hourly),0.0
+sm20,current state,sm20 at 06:00,scan_clean.parquet (USDA SCAN hourly),0.0668
+sm8_lag24,moisture history,"LAG(sm8, 24)",scan_clean.parquet (USDA SCAN hourly),0.0036
+sm8_lag168,moisture history,"LAG(sm8, 168)",scan_clean.parquet (USDA SCAN hourly),0.0174
+sm8_d24,moisture history,"sm8 - LAG(sm8, 24)",scan_clean.parquet (USDA SCAN hourly),0.0036
+sm8_mean7d,moisture history,AVG(sm8) over past 168 h (>=75% valid),scan_clean.parquet (USDA SCAN hourly),0.0151
+prcp_24h,past rain,SUM(prcp_mm) over past 24 h (>=90% valid),scan_clean.parquet (USDA SCAN hourly),0.1244
+prcp_7d,past rain,SUM(prcp_mm) over past 168 h (>=90% valid),scan_clean.parquet (USDA SCAN hourly),0.1292
+hours_since_rain,past rain,"hours since last hour with prcp >= 1.0 mm, capped at 720",scan_clean.parquet (USDA SCAN hourly),0.0
+tair_mean72h,drying weather,"AVG(tair) over past 72 h (>=75% valid), degC",scan_clean.parquet (USDA SCAN hourly),0.0344
+rh_mean24h,drying weather,"AVG(rh) over past 24 h (>=75% valid), %",scan_clean.parquet (USDA SCAN hourly),0.0924
+srad_24h,drying weather,"AVG(srad) over past 24 h x 0.0864, MJ/m2/day",scan_clean.parquet (USDA SCAN hourly),0.0834
+wind_mean24h,drying weather,"AVG(wind_ms) over past 24 h (>=75% valid), m/s",scan_clean.parquet (USDA SCAN hourly),0.0353
+hours_since_frozen,freeze/thaw,"hours since last frozen8 hour, capped at 720",scan_clean.parquet (USDA SCAN hourly),0.0

@@ -1,0 +1,5 @@
+horizon_h,rows,n,MAE_Persistence,skill_LTSF-Linear_%,skill_LightGBM_%,skill_Median drift_%,skill_Random Forest_%,skill_Ridge_%
+24,all rows,7309,0.472,5.698,12.838,2.003,9.579,3.883
+24,reviewed (V) only,4422,0.391,5.402,12.121,1.883,9.27,2.49
+72,all rows,7309,1.039,4.97,14.879,2.753,11.165,4.668
+72,reviewed (V) only,4421,0.885,4.241,13.442,2.535,10.308,3.737

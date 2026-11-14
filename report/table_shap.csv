@@ -1,0 +1,33 @@
+horizon_h,feature,group,mean_abs_shap,direction_spearman,ridge_coef_std,rank,share_%,same_sign_as_ridge
+24,sm8_d24,moisture history,0.07163,-0.18905,-0.01569,1,17.27224,True
+24,tair_mean72h,drying weather,0.06529,-0.9267,-0.05894,2,15.74272,True
+24,sm8,current state,0.05082,-0.92784,-0.05988,3,12.25517,True
+24,sm8_lag168,moisture history,0.02847,-0.71133,-0.02412,4,6.86536,True
+24,sm8_mean7d,moisture history,0.0258,-0.5206,0.02572,5,6.22162,False
+24,sm20,current state,0.02479,0.43392,0.00634,6,5.97856,True
+24,wind_mean24h,drying weather,0.02148,-0.92636,-0.01858,7,5.1803,True
+24,sm8_lag24,moisture history,0.01826,-0.82919,-0.01613,8,4.40337,True
+24,sm4,current state,0.01825,0.66072,-0.0038,9,4.40005,False
+24,srad_24h,drying weather,0.01756,-0.7135,-0.01564,10,4.23485,True
+24,hours_since_rain,past rain,0.01683,0.1929,0.00331,11,4.05788,True
+24,sm2,current state,0.0138,0.54446,0.01721,12,3.32689,True
+24,rh_mean24h,drying weather,0.01379,-0.56938,-0.00906,13,3.32482,True
+24,prcp_24h,past rain,0.01344,0.58773,0.03236,14,3.24091,True
+24,prcp_7d,past rain,0.01261,0.03437,-0.04231,15,3.04002,False
+24,hours_since_frozen,freeze/thaw,0.00189,-0.22529,-0.00607,16,0.45525,True
+72,sm8_d24,moisture history,0.16726,0.23154,-0.01328,1,17.2333,False
+72,tair_mean72h,drying weather,0.15362,-0.90288,-0.12815,2,15.82797,True
+72,sm8,current state,0.10769,-0.92971,-0.21477,3,11.09511,True
+72,sm8_mean7d,moisture history,0.10062,-0.7924,0.04764,4,10.36681,False
+72,sm20,current state,0.05889,0.49281,0.0259,5,6.06756,True
+72,sm8_lag24,moisture history,0.05281,-0.90773,0.05806,6,5.44102,False
+72,sm8_lag168,moisture history,0.05098,-0.56189,-0.10573,7,5.25219,True
+72,srad_24h,drying weather,0.05084,-0.83214,-0.02202,8,5.23848,True
+72,sm4,current state,0.0467,0.86292,-0.00963,9,4.81202,False
+72,sm2,current state,0.03975,0.60204,0.05014,10,4.09519,True
+72,hours_since_rain,past rain,0.03233,-0.13764,-0.01284,11,3.33118,True
+72,prcp_24h,past rain,0.02999,0.50575,0.07495,12,3.09027,True
+72,prcp_7d,past rain,0.02748,0.02412,-0.13238,13,2.83175,False
+72,wind_mean24h,drying weather,0.02685,-0.81906,-0.02442,14,2.76655,True
+72,rh_mean24h,drying weather,0.02061,-0.27294,0.01397,15,2.12307,False
+72,hours_since_frozen,freeze/thaw,0.00415,-0.24374,-0.01507,16,0.42753,True

@@ -1,0 +1,12 @@
+hypothesis,pair,n_stations,median_a,median_b,share_stations_a_gt_b,p,p_holm_within_test
+Daily change decreases with depth,sm2 vs sm4,20,0.956686,0.687448,0.85,3.6e-05,7.2e-05
+Daily change decreases with depth,sm4 vs sm8,20,0.687448,0.353518,0.95,4e-06,1.5e-05
+Daily change decreases with depth,sm8 vs sm20,20,0.353518,0.193448,0.95,4e-06,1.5e-05
+Daily change decreases with depth,sm20 vs sm40,20,0.193448,0.131518,0.75,0.036234,0.036234
+Seasonal amplitude decreases with depth,sm2 vs sm4,20,10.220197,10.533252,0.5,0.898317,0.898317
+Seasonal amplitude decreases with depth,sm4 vs sm8,20,10.533252,7.140595,0.8,0.023951,0.095802
+Seasonal amplitude decreases with depth,sm8 vs sm20,20,7.140595,7.06198,0.6,0.311794,0.623589
+Seasonal amplitude decreases with depth,sm20 vs sm40,20,7.06198,5.263334,0.65,0.036234,0.108702
+Time to peak after rain increases with depth,sm2 vs sm4,15,9.0,18.5,0.2,0.021329,0.063988
+Time to peak after rain increases with depth,sm4 vs sm8,15,18.5,21.0,0.266667,0.131908,0.263817
+Time to peak after rain increases with depth,sm8 vs sm20,15,21.0,23.0,0.266667,0.172588,0.263817

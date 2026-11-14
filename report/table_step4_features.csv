@@ -1,0 +1,19 @@
+feature,group,definition,source,share_null_train,share_null_val,share_null_test,share_null_extra,used_in_main_model
+sm2,current state,sm2 at 06:00,scan_clean.parquet (USDA SCAN hourly),0.2196,0.1484,0.126,0.1257,True
+sm4,current state,sm4 at 06:00,scan_clean.parquet (USDA SCAN hourly),0.1347,0.0815,0.0583,0.0722,True
+sm8,current state,sm8 at 06:00 (= persistence forecast),scan_clean.parquet (USDA SCAN hourly),0.0,0.0,0.0,0.0,True
+sm20,current state,sm20 at 06:00,scan_clean.parquet (USDA SCAN hourly),0.0668,0.1117,0.0472,0.0771,True
+sm8_lag24,moisture history,"LAG(sm8, 24)",scan_clean.parquet (USDA SCAN hourly),0.0036,0.0028,0.0031,0.0031,True
+sm8_lag168,moisture history,"LAG(sm8, 168)",scan_clean.parquet (USDA SCAN hourly),0.0174,0.0122,0.0145,0.0099,True
+sm8_d24,moisture history,"sm8 - LAG(sm8, 24)",scan_clean.parquet (USDA SCAN hourly),0.0036,0.0028,0.0031,0.0031,True
+sm8_mean7d,moisture history,AVG(sm8) over past 168 h (>=75% valid),scan_clean.parquet (USDA SCAN hourly),0.0151,0.008,0.0127,0.0112,True
+prcp_24h,past rain,SUM(prcp_mm) over past 24 h (>=90% valid),scan_clean.parquet (USDA SCAN hourly),0.1244,0.0503,0.0324,0.0115,True
+prcp_7d,past rain,SUM(prcp_mm) over past 168 h (>=90% valid),scan_clean.parquet (USDA SCAN hourly),0.1292,0.0519,0.0341,0.011,True
+hours_since_rain,past rain,"hours since last hour with prcp >= 1.0 mm, capped at 720",scan_clean.parquet (USDA SCAN hourly),0.0,0.0,0.0,0.0,True
+tair_mean72h,drying weather,"AVG(tair) over past 72 h (>=75% valid), degC",scan_clean.parquet (USDA SCAN hourly),0.0344,0.0098,0.0095,0.0467,True
+rh_mean24h,drying weather,"AVG(rh) over past 24 h (>=75% valid), %",scan_clean.parquet (USDA SCAN hourly),0.0924,0.021,0.0089,0.0469,True
+srad_24h,drying weather,"AVG(srad) over past 24 h x 0.0864, MJ/m2/day",scan_clean.parquet (USDA SCAN hourly),0.0834,0.0003,0.0001,0.0,True
+wind_mean24h,drying weather,"AVG(wind_ms) over past 24 h (>=75% valid), m/s",scan_clean.parquet (USDA SCAN hourly),0.0353,0.0557,0.05,0.0481,True
+hours_since_frozen,freeze/thaw,"hours since last frozen8 hour, capped at 720",scan_clean.parquet (USDA SCAN hourly),0.0,0.0,0.0,0.0,True
+fut_prcp_24h,future rain (experiment only),SUM(prcp_mm) over next 24h (>=90% valid),scan_clean.parquet (USDA SCAN hourly),0.1234,0.05,0.032,0.0114,False
+fut_prcp_72h,future rain (experiment only),SUM(prcp_mm) over next 72h (>=90% valid),scan_clean.parquet (USDA SCAN hourly),0.1234,0.0505,0.0319,0.011,False

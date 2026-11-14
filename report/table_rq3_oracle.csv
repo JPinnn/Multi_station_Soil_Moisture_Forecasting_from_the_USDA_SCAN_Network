@@ -1,0 +1,5 @@
+horizon_h,setting,n_features,MAE,MAE_dry (<1 mm),MAE_light (1-10 mm),MAE_heavy (>=10 mm),MAE_big_rise,MAE_sd,skill_vs_persistence_%,MAE_change_vs_all_%,MAE_big_rise_persistence
+24,all features,16,0.4261,0.27,0.5762,3.1965,8.7669,0.0003,10.8089,0.0,8.6175
+24,all features + future rain (oracle),17,0.392,0.2697,0.544,2.504,5.8467,0.001,17.9501,-8.0066,8.6175
+72,all features,16,0.9067,0.4762,0.6341,3.4666,9.5087,0.0011,13.8539,0.0,9.1007
+72,all features + future rain (oracle),18,0.7605,0.4692,0.6048,2.4603,5.355,0.003,27.7428,-16.1225,9.1007

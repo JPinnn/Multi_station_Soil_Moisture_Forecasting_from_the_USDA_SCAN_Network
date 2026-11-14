@@ -1,0 +1,23 @@
+station,name,state,region,elevation_m,lat,lon
+2092,Abrams,KS,core,363.0,37.1313,-97.0859
+2093,Phillipsburg,KS,core,604.0,39.78638,-99.32953
+2094,Centralia Lake,KS,core,399.0,39.70045,-96.1629
+3057,Iowa Tribe,KS,core,311.0,39.98829,-95.37394
+2001,Rogers Farm #1,NE,core,366.0,40.84617,-96.46625
+2111,Johnson Farm,NE,core,1015.0,40.37092,-101.72007
+2022,Fort Reno #1,OK,core,421.0,35.5572,-98.01627
+3060,Cheyenne-Arapaho,OK,core,741.0,35.61296,-99.89755
+2006,Bushland #1,TX,core,1167.0,35.17459,-102.09452
+2016,Prairie View #1,TX,core,85.0,30.09168,-95.97695
+2104,Reese Center,TX,core,1015.0,33.61536,-102.03869
+2105,Levelland,TX,core,1070.0,33.55125,-102.37392
+2106,Lehman,TX,core,1146.0,33.62647,-102.7453
+2200,San Angelo,TX,core,600.0,31.5496,-100.50748
+2201,Knox City,TX,core,445.0,33.44635,-99.86657
+2204,Uvalde,TX,core,283.0,29.21578,-99.75517
+2017,Nunn #1,CO,extended,1667.0,40.85989,-104.74033
+2197,CPER,CO,extended,1628.0,40.8228,-104.71068
+2015,Adams Ranch #1,NM,extended,1881.0,34.25294,-105.41973
+2108,Willow Wells,NM,extended,1326.0,33.53382,-103.63097
+2171,Sevilleta,NM,extended,1600.0,34.35813,-106.69127
+2172,Alcalde,NM,extended,1731.0,36.0908,-106.05668

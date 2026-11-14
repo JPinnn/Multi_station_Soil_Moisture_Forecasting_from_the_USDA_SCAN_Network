@@ -1,0 +1,15 @@
+step,what,why,result,time
+1.0,Kiểm tra môi trường và đường dẫn,đảm bảo đọc đúng file gốc,pandas 2.3.3; file ① = data\raw\SCAN_hourly_2019-2025_wide_filled.csv (124.1 MB),2026-10-12 13:23:20
+1.1,Đọc file CSV gốc,"nạp dữ liệu, kiểm tra quy mô","61,368 dòng x 582 cột, đọc trong 3 s",2026-10-12 13:23:31
+1.1,Kiểm tra trục thời gian,mỗi giờ phải có đúng 1 dòng,"từ 2019-01-01 00:00:00 đến 2025-12-31 23:00:00; trùng = 0; thiếu = 0; cần 61,368 giờ",2026-10-12 13:23:31
+1.2,Lập từ điển cột,"biết mỗi cột thuộc trạm nào, biến nào","581 cột, 35 trạm, 17 loại biến",2026-10-12 13:23:38
+1.2,Đếm số cột mỗi trạm,phát hiện trạm thiếu cảm biến,"{12: 1, 14: 3, 17: 31}",2026-10-12 13:23:38
+1.3,Đặt tên ngắn cho biến,thống nhất tên cột với notebook mẫu và SQL,"17 biến đã có tên ngắn; trạm thiếu biến: {'3057 Iowa Tribe': ['sm2', 'st2', 'qc2'], '3060 Cheyenne-Arapaho': ['sm2', 'st2', 'qc2'], '3061 Bull Hollow': ['sm2', 'sm20', 'st2', 'qc2', 'qc20'], '3062 Choctaw Nation': ['sm2', 'st2', 'qc2']}",2026-10-12 13:23:49
+1.4,Xếp lại thành bảng dọc,"mỗi dòng = 1 trạm x 1 giờ, tên cột thống nhất","2,147,880 dòng x 19 cột trong 2 s; RAM ~ 243 MB",2026-10-12 13:23:54
+1.5,Kiểm tra số dòng và khoá,"mỗi trạm phải có đủ mọi giờ, không trùng","2,147,880 dòng = 35 trạm x 61,368 giờ; 0 trùng",2026-10-12 13:24:04
+1.5,So số ô có giá trị từng biến,phát hiện mất dữ liệu hoặc gán nhầm cột,17/17 biến khớp tuyệt đối,2026-10-12 13:24:04
+1.5,Đối chiếu ngẫu nhiên 20 ô,kiểm tra trực tiếp giá trị không bị đổi,20/20 ô khớp,2026-10-12 13:24:04
+1.6,Lưu file ② (parquet),đầu vào cho EDA thô và Bước 2,data\interim\scan_long_raw.parquet (25.4 MB),2026-10-12 13:24:30
+1.6,Lưu bản mẫu CSV,xem nhanh bằng Excel,data\interim\sample_knoxcity_202306.csv (720 dòng),2026-10-12 13:24:30
+1.6,Đọc lại file ② để kiểm tra,đảm bảo file lưu không hỏng,"đọc lại (2147880, 19)",2026-10-12 13:24:30
+1.7,Lập bảng thông tin trạm,"thuộc tính tĩnh, chia nhóm core/extended","35 trạm: {'core': 26, 'extended': 9}; thiếu độ cao: ['Iowa Tribe', 'Cheyenne-Arapaho', 'Bull Hollow', 'Choctaw Nation']",2026-10-12 13:24:35

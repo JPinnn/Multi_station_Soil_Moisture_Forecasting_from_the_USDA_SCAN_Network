@@ -1,0 +1,17 @@
+step,what,why,result,time
+2.0,Khai báo tham số làm sạch,"mọi ngưỡng ở một chỗ, dễ giải thích và dễ đổi",30 tham số,2026-10-14 11:57:56
+2.1,Đọc file ②,đầu vào của bước làm sạch,"2,147,880 dòng x 19 cột; 35 trạm",2026-10-14 11:57:56
+2.1,Độ đầy đủ sm8 TRƯỚC làm sạch,mốc để so sánh,79.3% số giờ có giá trị,2026-10-14 11:57:56
+2.2,Đổi đơn vị sang hệ mét,ngưỡng phía sau viết theo hệ mét,"st2, st8, tair: °C; prcp_mm: mm/h; wind_ms: m/s",2026-10-14 11:57:56
+2.3,Xoá giá trị cờ K/S,không phải số đo thật hoặc USDA đánh dấu đáng ngờ,xoá 330 giá trị; cờ N năm 2025 = 55.0 %,2026-10-14 11:57:57
+2.4,Xoá giá trị phi vật lý,lỗi cảm biến hoặc truyền số liệu,"xoá 70,598 giá trị",2026-10-14 11:57:58
+2.4,Trạm có nhiều sm8 > 60 % nhất,kiểm tra có phải sai lệch hiệu chuẩn theo trạm,"{2199: 4691, 2147: 831, 2001: 0, 2171: 0, 2197: 0}",2026-10-14 11:57:58
+2.5,Xoá nhiệt độ đất mâu thuẫn với không khí,cảm biến nhiệt hỏng sẽ làm xoá oan độ ẩm mùa hè,"{'soil_temp_no_cold_air': 2686, 'soil_temp_warm_air': 4432, 'warm_month_unconfirmed': 1154}",2026-10-14 11:57:58
+2.5,Xoá giờ đất đóng băng,cảm biến đọc nước đá như đất khô,"sm8 bị xoá 34,879 giá trị; giờ đóng băng theo tháng: {1: 17998, 2: 14305, 3: 2998, 4: 124, 10: 80, 11: 1233, 12: 6921}",2026-10-14 11:57:58
+2.6,Xoá đường phẳng và gai nhọn,cảm biến treo và nhiễu tạo mưa ảo,"{'flatline': 7133, 'spike': 1965}",2026-10-14 11:57:59
+2.6b,Xoá mưa giả,máy đo mưa báo sai làm sai đặc trưng mưa và phân tích phản ứng sau mưa,"581 giờ mưa >= 25 mm; 410 giờ đủ điều kiện xét; quy tắc A xoá 110 giờ; quy tắc B xoá 7 trạm × năm (56,823 giờ): Fort Reno #1 2020 (1,448 mm, gấp 2.0 lần), Phillipsburg 2019 (2,616 mm, gấp 3.0 lần), Phillipsburg 2020 (1,875 mm, gấp 2.2 lần), Phillipsburg 2021 (1,714 mm, gấp 2.0 lần), Centralia Lake 2019 (1,851 mm, gấp 2.1 lần), Centralia Lake 2020 (1,688 mm, gấp 1.9 lần), Centralia Lake 2021 (1,967 mm, gấp 2.2 lần)",2026-10-14 11:58:01
+2.7,Lấp lỗ ngắn <= 6 giờ,"mất tín hiệu ngắn, độ ẩm thay đổi chậm","{'sm2': 12469, 'sm4': 10987, 'sm8': 5407, 'sm20': 5967, 'sm40': 6825, 'st2': 943, 'st8': 844, 'tair': 842, 'rh': 1473}",2026-10-14 11:58:03
+2.8,Chọn trạm,đủ dữ liệu để huấn luyện và đánh giá,"chọn 22/35: {'core': 16, 'extended': 6}; bị loại: ['Crossroads', 'Ku-Nesa', 'Jornada Exp Range', 'Los Lunas PMC', 'Riesel', 'Vernon', 'Stephenville', 'Weslaco', 'Kingsville', 'Beaumont', 'Nacogdoches', 'Bull Hollow', 'Choctaw Nation']",2026-10-14 11:58:04
+2.9,Kiểm tra sau làm sạch,"chỉ xoá giá trị, không xoá dòng; mọi giá trị trong khoảng hợp lệ","đủ 2,147,880 dòng; sm8 còn 77.6% số giờ (trước: 79.3%); quy tắc > 5 %: 0",2026-10-14 11:58:04
+2.10,Vẽ hình trước/sau,"bằng chứng bằng mắt, phát hiện xoá nhầm","['report\\fig_step2_frozen_johnsonfarm.png', 'report\\fig_step2_normal_knoxcity.png', 'report\\fig_step2_badtemp_nunn.png']",2026-10-14 11:58:09
+2.11,Lưu file ③,đầu vào cho SQL (Bước 3),"data\processed\scan_clean.parquet (26.6 MB), (2147880, 16)",2026-10-14 11:58:10

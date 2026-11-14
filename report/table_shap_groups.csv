@@ -1,0 +1,11 @@
+group,mean_abs_shap,n_features,share_%,horizon_h
+moisture history,0.1442,4,34.7626,24
+drying weather,0.1181,4,28.4827,24
+current state,0.1077,4,25.9607,24
+past rain,0.0429,3,10.3388,24
+freeze/thaw,0.0019,1,0.4552,24
+moisture history,0.3717,4,38.2933,72
+current state,0.253,4,26.0699,72
+drying weather,0.2519,4,25.9561,72
+past rain,0.0898,3,9.2532,72
+freeze/thaw,0.0041,1,0.4275,72

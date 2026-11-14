@@ -1,0 +1,5 @@
+split,rows_0600,has_sm8_now,has_targets,not_frozen,embargo_ok
+train,32142,28126,27843,27834,27786
+val,8030,6641,6588,6588,6537
+test,8052,7311,7250,7249,7185
+extra,8030,7621,7472,7468,7468

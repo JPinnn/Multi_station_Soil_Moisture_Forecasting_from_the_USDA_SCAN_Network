@@ -1,0 +1,11 @@
+horizon_h,model,skill_%,ci_low_%,ci_high_%
+24,Median drift,2.394,1.078,3.349
+24,Ridge,3.386,0.495,5.558
+24,Random Forest,8.845,6.35,10.923
+24,LTSF-Linear,5.366,3.705,6.689
+24,LightGBM,10.859,8.059,13.284
+72,Median drift,3.374,2.252,4.36
+72,Ridge,4.928,1.615,7.495
+72,Random Forest,11.297,8.207,13.865
+72,LTSF-Linear,4.701,3.163,6.019
+72,LightGBM,13.869,10.325,17.049

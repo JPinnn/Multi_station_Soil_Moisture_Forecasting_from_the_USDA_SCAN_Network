@@ -1,0 +1,7 @@
+check,value,expected,pass
+"duplicate (station, ts)",0,0,True
+stations,35,35,True
+stations with hours != expected,0,0,True
+hours per station (min),61368,61368,True
+gaps between consecutive hours,0,0,True
+variables outside allowed range,0,0,True

@@ -1,0 +1,7 @@
+horizon_h,rows,n,skill_Median drift_%,skill_Ridge_%,skill_Random Forest_%,skill_LTSF-Linear_%,skill_LightGBM_%
+24,all rows,6978,2.394,3.386,8.845,5.366,10.859
+24,reviewed (V) only,6153,2.437,3.175,8.898,5.362,10.859
+24,with unreviewed (N),825,2.099,4.83,8.483,5.397,10.858
+72,all rows,6978,3.374,4.928,11.297,4.701,13.869
+72,reviewed (V) only,6135,3.283,4.732,11.285,4.497,13.795
+72,with unreviewed (N),843,4.023,6.329,11.387,6.168,14.398

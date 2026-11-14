@@ -1,0 +1,23 @@
+horizon_h,model,reference,n_stations,n_stations_better,median_MAE_gain,p,p_holm
+24,Median drift,Persistence,22,16,0.014813,0.007443,0.037217
+24,Ridge,Persistence,22,16,0.018744,0.014095,0.056379
+24,Random Forest,Persistence,22,18,0.036535,8.1e-05,0.001209
+24,LTSF-Linear,Persistence,22,18,0.029437,0.000146,0.001903
+24,LightGBM,Persistence,22,18,0.048072,9.9e-05,0.001382
+24,Ridge,Median drift,22,15,0.005784,0.063419,0.090353
+24,Random Forest,Median drift,22,19,0.024574,9e-06,0.000199
+24,LTSF-Linear,Median drift,22,17,0.013129,0.004685,0.032794
+24,LightGBM,Median drift,22,20,0.035844,1.6e-05,0.00033
+24,LightGBM,LTSF-Linear,22,17,0.025876,0.003239,0.025913
+24,LightGBM,Random Forest,22,18,0.007547,0.000362,0.004343
+72,Median drift,Persistence,22,18,0.04568,0.000694,0.007632
+72,Ridge,Persistence,22,16,0.063658,0.004685,0.032794
+72,Random Forest,Persistence,22,19,0.111414,2.6e-05,0.000472
+72,LTSF-Linear,Persistence,22,17,0.055633,0.001091,0.009823
+72,LightGBM,Persistence,22,19,0.130172,2.6e-05,0.000472
+72,Ridge,Median drift,22,15,0.020367,0.030118,0.090353
+72,Random Forest,Median drift,22,20,0.069603,1.6e-05,0.00033
+72,LTSF-Linear,Median drift,22,16,0.018228,0.039073,0.090353
+72,LightGBM,Median drift,22,20,0.099507,2.1e-05,0.00039
+72,LightGBM,LTSF-Linear,22,19,0.07597,5.2e-05,0.000839
+72,LightGBM,Random Forest,22,19,0.023815,0.000694,0.007632

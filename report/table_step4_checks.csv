@@ -1,0 +1,12 @@
+check,pass
+no y_/fut_/flag column in X_cols,True
+no station code / month / key in X_cols,True
+fut_ columns only in experiment list,True
+train < val < test < extra in time,True
+all 22 stations in every split,True
+"test > 3,000 rows",True
+persistence MAE matches step 3,True
+"preprocessing fitted on train only, no NaN after",True
+every feature in exactly one group,True
+"LTSF window aligned with feat (last = sm8, -24 h = sm8_lag24)",True
+LTSF window complete for >= 90 % rows of every split,True

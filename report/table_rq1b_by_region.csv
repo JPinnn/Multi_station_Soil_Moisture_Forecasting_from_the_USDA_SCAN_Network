@@ -1,0 +1,11 @@
+region,depth,n_event_depth,n_stations,rise_median,share_responded,t_peak_median_h,n_responded
+core,sm2,435,14,11.5,0.91,11.0,395
+core,sm4,510,16,5.8,0.76,16.0,388
+core,sm8,553,16,2.0,0.61,19.0,337
+core,sm20,496,16,0.5,0.34,25.0,168
+core,sm40,425,14,0.3,0.22,34.0,93
+extended,sm2,89,6,9.7,0.92,11.5,82
+extended,sm4,96,6,5.95,0.82,18.0,79
+extended,sm8,102,6,2.3,0.61,28.0,62
+extended,sm20,102,6,0.45,0.19,37.0,19
+extended,sm40,102,6,0.4,0.05,52.0,5

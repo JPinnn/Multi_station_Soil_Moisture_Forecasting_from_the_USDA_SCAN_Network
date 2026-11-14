@@ -1,0 +1,12 @@
+numpy
+pandas>=2.3
+pyarrow
+duckdb>=1.5
+scipy
+scikit-learn>=1.9
+lightgbm>=4.7
+shap
+matplotlib
+pillow
+xarray
+jupyter
