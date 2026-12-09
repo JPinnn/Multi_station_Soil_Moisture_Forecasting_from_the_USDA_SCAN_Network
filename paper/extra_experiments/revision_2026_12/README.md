@@ -8,7 +8,7 @@ Extra experiments run for the revision of the ICIIT 2027 paper. Run every script
 | `placebo5.py` | Placebo with five uniform random constants per station (one per SSURGO property), 10 draws, test 2024 and LOSO | `placebo5_rows.csv` |
 | `lstm.py` | LSTM baseline: 168 h of nine hourly SCAN variables at 3-h steps + the 16 base features, L1 loss, 3 seeds | `pred_lstm.parquet`, `lstm.log` |
 | `exp34.py` | Final model with GFS shifted by one day (both directions), and conformalised quantile regression (CQR) calibrated on 2023 | `exp3_summary.csv`, `exp4_cqr.csv`, `exp34.log` |
-| `figures/fig3.py`, `fig4.py`, `fig5.py` | Figures 4, 5 and 6 of the revised paper (rain response, soil placebo, decision CSI) | `figures/*.pdf` |
+| `figures/fig3.py`, `fig4.py`, `fig5.py` | Figures 4, 5 and 6 of the revised paper (rain response, soil placebo, decision CSI). The `_colv2` files are the official versions used in the paper | `figures/*.pdf` |
 
 Station selection without the 2024 rule needs no script: every station excluded by the 2024 rule already has less than 70% valid 20-cm hours in 2019 to 2023 (`report/table_station_completeness.csv`), so the same 22 stations are selected.
 

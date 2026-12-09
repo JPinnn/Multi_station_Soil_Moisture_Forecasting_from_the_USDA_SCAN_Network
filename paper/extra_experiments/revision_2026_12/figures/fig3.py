@@ -30,5 +30,5 @@ for a in axes: a.set_xlabel('Observed rain in the forecast window (mm)', fontsiz
 hd, lb = axes[0].get_legend_handles_labels()
 fig.legend(hd, lb, ncol=4, frameon=False, loc='lower center', bbox_to_anchor=(0.5, -0.03), handlelength=2.6)
 fig.tight_layout(rect=(0, 0.07, 1, 1), w_pad=1.5)
-fig.savefig('paper/extra_experiments/revision_2026_12/figures/fig_rain_response.pdf'); fig.savefig('paper/extra_experiments/revision_2026_12/figures/fig_rain_response.png', dpi=200)
+fig.savefig('paper/extra_experiments/revision_2026_12/figures/fig_rain_response_col2.pdf'); fig.savefig('paper/extra_experiments/revision_2026_12/figures/fig_rain_response_col2.png', dpi=200)
 print(pd.DataFrame(rows).round(2).to_string(index=False))
