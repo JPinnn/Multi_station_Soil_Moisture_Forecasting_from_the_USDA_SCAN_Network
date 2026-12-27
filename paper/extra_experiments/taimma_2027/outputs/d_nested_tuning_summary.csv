@@ -1,0 +1,5 @@
+horizon_h,model,folds_tuned,median_best_gain_val_%,skill_default_%,skill_chosen_%,skill_best_%,p_final_vs_base_chosen,p_final_vs_base_best
+24,base,0,0.283,7.73,7.73,7.73,,
+24,final,0,0.197,9.34,9.34,9.53,0.0853,0.0087
+72,base,0,0.222,10.22,10.22,10.57,,
+72,final,2,0.572,13.85,13.6,13.29,0.0359,0.0127

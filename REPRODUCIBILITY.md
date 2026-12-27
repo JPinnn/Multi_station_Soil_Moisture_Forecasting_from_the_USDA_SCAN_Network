@@ -60,7 +60,10 @@ Scripts in `paper/extra_experiments/taimma_2027/`, run from the repository root 
 
 * `exp_a_analysis.py`: paired MAE, per-station effects, station and calendar-week bootstrap of the skill gain and of the gap ratio, regional and seasonal results, GFS correlation shifted by one day, wetting-front effect by past rain, antecedent moisture and clay content, decision scores (POD, FAR, CSI with 95 % intervals; climatology and trend-rule baselines; alternative thresholds), worked example.
 * `exp_b_intervals.py`: 10-90 % intervals and conformal calibration, coverage and width by station, season and rainfall.
-* `exp_c_replay.py`: causal (past-only) replay of the issue-time inputs (`exact` and `conservative` modes).
+* `exp_c_replay.py`: causal (past-only) replay of the issue-time inputs reconstructed from the cleaned data (`exact` and `conservative` modes).
+* `raw_to_long.py` + `exp_c2_replay_raw.py`: the same replay using the original SCAN download (`data/raw/SCAN_hourly_2019-2025_wide_filled.csv`), which identifies interpolated hours, flagged gauge hours and flat lines exactly (`python -I exp_c2_replay_raw.py . <out> raw <raw22.parquet>`). This is the version reported in the paper.
+* `exp_d_nested_tuning.py`: hyperparameter search repeated inside each leave-one-station-out fold.
+* `exp_e_depths.py`: base, final and oracle models at 10 cm and 50 cm.
 * `fig_map.py`, `fig_decision.py`, `fig4_heldout.py`: Figures 1, 5 and 4 of the revised paper (`fig_map.py` needs the US state boundaries of the npm package `us-atlas`, converted to GeoJSON).
 
 Outputs are in `paper/extra_experiments/taimma_2027/outputs/`.
