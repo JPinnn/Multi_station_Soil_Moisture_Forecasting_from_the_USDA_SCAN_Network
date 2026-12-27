@@ -1,0 +1,353 @@
+horizon_h,eval,setting,station,n,MAE,MAE_persistence,skill_%
+24,extra 2025,A. current (16 features),2001,303,0.5203,0.5795,10.2223
+24,extra 2025,A. current (16 features),2006,362,0.5644,0.6329,10.8269
+24,extra 2025,A. current (16 features),2015,350,0.2315,0.2654,12.782
+24,extra 2025,A. current (16 features),2016,362,0.4861,0.6177,21.3007
+24,extra 2025,A. current (16 features),2017,307,0.2374,0.2521,5.8342
+24,extra 2025,A. current (16 features),2022,342,0.3272,0.3552,7.8854
+24,extra 2025,A. current (16 features),2092,255,0.5624,0.669,15.936
+24,extra 2025,A. current (16 features),2093,362,0.3989,0.4782,16.5813
+24,extra 2025,A. current (16 features),2094,362,0.242,0.2412,-0.3285
+24,extra 2025,A. current (16 features),2104,362,0.3244,0.4011,19.1328
+24,extra 2025,A. current (16 features),2105,362,0.1605,0.1671,3.9916
+24,extra 2025,A. current (16 features),2106,348,0.1993,0.2026,1.6117
+24,extra 2025,A. current (16 features),2108,362,0.2988,0.3273,8.7194
+24,extra 2025,A. current (16 features),2111,293,0.3555,0.3775,5.8193
+24,extra 2025,A. current (16 features),2171,352,0.3503,0.4006,12.5413
+24,extra 2025,A. current (16 features),2172,319,0.3051,0.3191,4.385
+24,extra 2025,A. current (16 features),2197,275,0.4706,0.5149,8.6107
+24,extra 2025,A. current (16 features),2200,362,0.7976,1.0732,25.6821
+24,extra 2025,A. current (16 features),2201,236,0.5843,0.7081,17.4807
+24,extra 2025,A. current (16 features),2204,362,0.3501,0.2903,-20.5948
+24,extra 2025,A. current (16 features),3057,323,0.6724,0.8108,17.0678
+24,extra 2025,A. current (16 features),3060,348,0.7126,0.8221,13.3214
+24,extra 2025,B. + GFS (nearest cell),2001,303,0.5257,0.5795,9.2883
+24,extra 2025,B. + GFS (nearest cell),2006,362,0.5592,0.6329,11.6335
+24,extra 2025,B. + GFS (nearest cell),2015,350,0.2334,0.2654,12.0778
+24,extra 2025,B. + GFS (nearest cell),2016,362,0.4689,0.6177,24.0948
+24,extra 2025,B. + GFS (nearest cell),2017,307,0.2398,0.2521,4.8842
+24,extra 2025,B. + GFS (nearest cell),2022,342,0.3249,0.3552,8.5412
+24,extra 2025,B. + GFS (nearest cell),2092,255,0.5542,0.669,17.1643
+24,extra 2025,B. + GFS (nearest cell),2093,362,0.3996,0.4782,16.426
+24,extra 2025,B. + GFS (nearest cell),2094,362,0.2439,0.2412,-1.1303
+24,extra 2025,B. + GFS (nearest cell),2104,362,0.3192,0.4011,20.4188
+24,extra 2025,B. + GFS (nearest cell),2105,362,0.1621,0.1671,2.9801
+24,extra 2025,B. + GFS (nearest cell),2106,348,0.2038,0.2026,-0.5785
+24,extra 2025,B. + GFS (nearest cell),2108,362,0.2957,0.3273,9.6577
+24,extra 2025,B. + GFS (nearest cell),2111,293,0.3559,0.3775,5.7086
+24,extra 2025,B. + GFS (nearest cell),2171,352,0.3503,0.4006,12.5383
+24,extra 2025,B. + GFS (nearest cell),2172,319,0.3109,0.3191,2.5872
+24,extra 2025,B. + GFS (nearest cell),2197,275,0.4665,0.5149,9.403
+24,extra 2025,B. + GFS (nearest cell),2200,362,0.7886,1.0732,26.5206
+24,extra 2025,B. + GFS (nearest cell),2201,236,0.5996,0.7081,15.3115
+24,extra 2025,B. + GFS (nearest cell),2204,362,0.3577,0.2903,-23.2054
+24,extra 2025,B. + GFS (nearest cell),3057,323,0.6658,0.8108,17.8898
+24,extra 2025,B. + GFS (nearest cell),3060,348,0.7095,0.8221,13.7009
+24,extra 2025,C. + future rain (oracle),2001,303,0.4818,0.5795,16.8598
+24,extra 2025,C. + future rain (oracle),2006,362,0.5769,0.6329,8.8493
+24,extra 2025,C. + future rain (oracle),2015,350,0.2358,0.2654,11.1733
+24,extra 2025,C. + future rain (oracle),2016,362,0.4099,0.6177,33.6339
+24,extra 2025,C. + future rain (oracle),2017,307,0.2443,0.2521,3.1148
+24,extra 2025,C. + future rain (oracle),2022,342,0.3064,0.3552,13.7241
+24,extra 2025,C. + future rain (oracle),2092,255,0.4595,0.669,31.3248
+24,extra 2025,C. + future rain (oracle),2093,362,0.4433,0.4782,7.3011
+24,extra 2025,C. + future rain (oracle),2094,362,0.2516,0.2412,-4.3184
+24,extra 2025,C. + future rain (oracle),2104,362,0.2917,0.4011,27.2678
+24,extra 2025,C. + future rain (oracle),2105,362,0.2171,0.1671,-29.8893
+24,extra 2025,C. + future rain (oracle),2106,348,0.3078,0.2026,-51.9515
+24,extra 2025,C. + future rain (oracle),2108,362,0.2736,0.3273,16.4171
+24,extra 2025,C. + future rain (oracle),2111,293,0.3869,0.3775,-2.4944
+24,extra 2025,C. + future rain (oracle),2171,352,0.3333,0.4006,16.7976
+24,extra 2025,C. + future rain (oracle),2172,319,0.3257,0.3191,-2.058
+24,extra 2025,C. + future rain (oracle),2197,275,0.4441,0.5149,13.7537
+24,extra 2025,C. + future rain (oracle),2200,362,0.672,1.0732,37.3824
+24,extra 2025,C. + future rain (oracle),2201,236,0.5229,0.7081,26.1442
+24,extra 2025,C. + future rain (oracle),2204,362,0.4015,0.2903,-38.2931
+24,extra 2025,C. + future rain (oracle),3057,323,0.5415,0.8108,33.2158
+24,extra 2025,C. + future rain (oracle),3060,348,0.5641,0.8221,31.3881
+24,extra 2025,F. final stage-2 model,2001,303,0.5213,0.5795,10.0565
+24,extra 2025,F. final stage-2 model,2006,362,0.5509,0.6329,12.9467
+24,extra 2025,F. final stage-2 model,2015,350,0.2255,0.2654,15.0534
+24,extra 2025,F. final stage-2 model,2016,362,0.46,0.6177,25.5272
+24,extra 2025,F. final stage-2 model,2017,307,0.2322,0.2521,7.899
+24,extra 2025,F. final stage-2 model,2022,342,0.3229,0.3552,9.0808
+24,extra 2025,F. final stage-2 model,2092,255,0.5383,0.669,19.5319
+24,extra 2025,F. final stage-2 model,2093,362,0.3912,0.4782,18.1827
+24,extra 2025,F. final stage-2 model,2094,362,0.2363,0.2412,1.9973
+24,extra 2025,F. final stage-2 model,2104,362,0.3115,0.4011,22.3362
+24,extra 2025,F. final stage-2 model,2105,362,0.157,0.1671,6.0325
+24,extra 2025,F. final stage-2 model,2106,348,0.2082,0.2026,-2.7885
+24,extra 2025,F. final stage-2 model,2108,362,0.2683,0.3273,18.0522
+24,extra 2025,F. final stage-2 model,2111,293,0.3406,0.3775,9.7764
+24,extra 2025,F. final stage-2 model,2171,352,0.3499,0.4006,12.66
+24,extra 2025,F. final stage-2 model,2172,319,0.3091,0.3191,3.1545
+24,extra 2025,F. final stage-2 model,2197,275,0.4614,0.5149,10.3846
+24,extra 2025,F. final stage-2 model,2200,362,0.8011,1.0732,25.3572
+24,extra 2025,F. final stage-2 model,2201,236,0.5857,0.7081,17.2742
+24,extra 2025,F. final stage-2 model,2204,362,0.3482,0.2903,-19.9323
+24,extra 2025,F. final stage-2 model,3057,323,0.6548,0.8108,19.2451
+24,extra 2025,F. final stage-2 model,3060,348,0.7051,0.8221,14.2322
+24,test 2024,A. current (16 features),2001,340,0.6541,0.7326,10.7157
+24,test 2024,A. current (16 features),2006,363,0.4868,0.4702,-3.5181
+24,test 2024,A. current (16 features),2015,363,0.232,0.2606,10.9693
+24,test 2024,A. current (16 features),2016,355,0.7837,0.8831,11.2607
+24,test 2024,A. current (16 features),2017,206,0.3712,0.4519,17.8688
+24,test 2024,A. current (16 features),2022,267,0.3111,0.3371,7.708
+24,test 2024,A. current (16 features),2092,345,0.5073,0.6249,18.8304
+24,test 2024,A. current (16 features),2093,363,0.5162,0.6118,15.6264
+24,test 2024,A. current (16 features),2094,363,0.2403,0.2309,-4.1078
+24,test 2024,A. current (16 features),2104,363,0.2917,0.3421,14.7548
+24,test 2024,A. current (16 features),2105,363,0.198,0.205,3.4094
+24,test 2024,A. current (16 features),2106,350,0.1912,0.192,0.4067
+24,test 2024,A. current (16 features),2108,363,0.3119,0.3353,6.9802
+24,test 2024,A. current (16 features),2111,336,0.3192,0.3042,-4.9426
+24,test 2024,A. current (16 features),2171,363,0.3375,0.3832,11.9157
+24,test 2024,A. current (16 features),2172,121,0.23,0.2264,-1.5605
+24,test 2024,A. current (16 features),2197,315,0.3706,0.4292,13.6514
+24,test 2024,A. current (16 features),2200,210,0.7604,0.9095,16.398
+24,test 2024,A. current (16 features),2201,363,0.4777,0.5309,10.0142
+24,test 2024,A. current (16 features),2204,211,0.3087,0.354,12.8173
+24,test 2024,A. current (16 features),3057,304,0.7845,0.9141,14.1792
+24,test 2024,A. current (16 features),3060,351,0.6606,0.7786,15.1539
+24,test 2024,B. + GFS (nearest cell),2001,340,0.6249,0.7326,14.7061
+24,test 2024,B. + GFS (nearest cell),2006,363,0.4806,0.4702,-2.2013
+24,test 2024,B. + GFS (nearest cell),2015,363,0.2268,0.2606,12.9591
+24,test 2024,B. + GFS (nearest cell),2016,355,0.7719,0.8831,12.5971
+24,test 2024,B. + GFS (nearest cell),2017,206,0.373,0.4519,17.4753
+24,test 2024,B. + GFS (nearest cell),2022,267,0.3185,0.3371,5.5044
+24,test 2024,B. + GFS (nearest cell),2092,345,0.4961,0.6249,20.6182
+24,test 2024,B. + GFS (nearest cell),2093,363,0.5228,0.6118,14.5594
+24,test 2024,B. + GFS (nearest cell),2094,363,0.2255,0.2309,2.3399
+24,test 2024,B. + GFS (nearest cell),2104,363,0.2916,0.3421,14.7746
+24,test 2024,B. + GFS (nearest cell),2105,363,0.199,0.205,2.9198
+24,test 2024,B. + GFS (nearest cell),2106,350,0.1949,0.192,-1.4979
+24,test 2024,B. + GFS (nearest cell),2108,363,0.3161,0.3353,5.7099
+24,test 2024,B. + GFS (nearest cell),2111,336,0.3156,0.3042,-3.7518
+24,test 2024,B. + GFS (nearest cell),2171,363,0.3361,0.3832,12.2809
+24,test 2024,B. + GFS (nearest cell),2172,121,0.2379,0.2264,-5.0414
+24,test 2024,B. + GFS (nearest cell),2197,315,0.3704,0.4292,13.6991
+24,test 2024,B. + GFS (nearest cell),2200,210,0.7414,0.9095,18.4896
+24,test 2024,B. + GFS (nearest cell),2201,363,0.4824,0.5309,9.1219
+24,test 2024,B. + GFS (nearest cell),2204,211,0.3105,0.354,12.2987
+24,test 2024,B. + GFS (nearest cell),3057,304,0.7392,0.9141,19.1364
+24,test 2024,B. + GFS (nearest cell),3060,351,0.6585,0.7786,15.4348
+24,test 2024,C. + future rain (oracle),2001,340,0.5808,0.7326,20.7243
+24,test 2024,C. + future rain (oracle),2006,363,0.5303,0.4702,-12.7731
+24,test 2024,C. + future rain (oracle),2015,363,0.2334,0.2606,10.422
+24,test 2024,C. + future rain (oracle),2016,355,0.6883,0.8831,22.057
+24,test 2024,C. + future rain (oracle),2017,206,0.358,0.4519,20.7801
+24,test 2024,C. + future rain (oracle),2022,267,0.3036,0.3371,9.9174
+24,test 2024,C. + future rain (oracle),2092,345,0.4292,0.6249,31.319
+24,test 2024,C. + future rain (oracle),2093,363,0.5073,0.6118,17.0842
+24,test 2024,C. + future rain (oracle),2094,363,0.2394,0.2309,-3.6862
+24,test 2024,C. + future rain (oracle),2104,363,0.265,0.3421,22.5542
+24,test 2024,C. + future rain (oracle),2105,363,0.267,0.205,-30.2935
+24,test 2024,C. + future rain (oracle),2106,350,0.2453,0.192,-27.774
+24,test 2024,C. + future rain (oracle),2108,363,0.2553,0.3353,23.8544
+24,test 2024,C. + future rain (oracle),2111,336,0.3495,0.3042,-14.8959
+24,test 2024,C. + future rain (oracle),2171,363,0.3297,0.3832,13.9675
+24,test 2024,C. + future rain (oracle),2172,121,0.2567,0.2264,-13.3721
+24,test 2024,C. + future rain (oracle),2197,315,0.3665,0.4292,14.6088
+24,test 2024,C. + future rain (oracle),2200,210,0.5698,0.9095,37.3548
+24,test 2024,C. + future rain (oracle),2201,363,0.4024,0.5309,24.1892
+24,test 2024,C. + future rain (oracle),2204,211,0.3545,0.354,-0.1346
+24,test 2024,C. + future rain (oracle),3057,304,0.5547,0.9141,39.3202
+24,test 2024,C. + future rain (oracle),3060,351,0.4908,0.7786,36.9623
+24,test 2024,F. final stage-2 model,2001,340,0.63,0.7326,14.0125
+24,test 2024,F. final stage-2 model,2006,363,0.4737,0.4702,-0.7366
+24,test 2024,F. final stage-2 model,2015,363,0.2226,0.2606,14.6015
+24,test 2024,F. final stage-2 model,2016,355,0.7496,0.8831,15.1212
+24,test 2024,F. final stage-2 model,2017,206,0.387,0.4519,14.3661
+24,test 2024,F. final stage-2 model,2022,267,0.3112,0.3371,7.6772
+24,test 2024,F. final stage-2 model,2092,345,0.4838,0.6249,22.5784
+24,test 2024,F. final stage-2 model,2093,363,0.5083,0.6118,16.9296
+24,test 2024,F. final stage-2 model,2094,363,0.2155,0.2309,6.6549
+24,test 2024,F. final stage-2 model,2104,363,0.2737,0.3421,20.0173
+24,test 2024,F. final stage-2 model,2105,363,0.1979,0.205,3.4555
+24,test 2024,F. final stage-2 model,2106,350,0.1982,0.192,-3.2281
+24,test 2024,F. final stage-2 model,2108,363,0.3066,0.3353,8.5366
+24,test 2024,F. final stage-2 model,2111,336,0.3032,0.3042,0.3087
+24,test 2024,F. final stage-2 model,2171,363,0.337,0.3832,12.0496
+24,test 2024,F. final stage-2 model,2172,121,0.2384,0.2264,-5.2971
+24,test 2024,F. final stage-2 model,2197,315,0.3698,0.4292,13.8367
+24,test 2024,F. final stage-2 model,2200,210,0.7395,0.9095,18.6904
+24,test 2024,F. final stage-2 model,2201,363,0.4689,0.5309,11.6788
+24,test 2024,F. final stage-2 model,2204,211,0.3064,0.354,13.4516
+24,test 2024,F. final stage-2 model,3057,304,0.7443,0.9141,18.5819
+24,test 2024,F. final stage-2 model,3060,351,0.6602,0.7786,15.215
+72,extra 2025,A. current (16 features),2001,303,1.0351,1.1898,13.0015
+72,extra 2025,A. current (16 features),2006,362,1.2007,1.3508,11.1162
+72,extra 2025,A. current (16 features),2015,350,0.4972,0.6169,19.3968
+72,extra 2025,A. current (16 features),2016,362,1.355,1.6323,16.9889
+72,extra 2025,A. current (16 features),2017,307,0.4699,0.5124,8.2882
+72,extra 2025,A. current (16 features),2022,342,0.6694,0.8287,19.2236
+72,extra 2025,A. current (16 features),2092,255,1.5237,1.5753,3.2779
+72,extra 2025,A. current (16 features),2093,362,0.9276,1.1848,21.7109
+72,extra 2025,A. current (16 features),2094,362,0.5632,0.5445,-3.4308
+72,extra 2025,A. current (16 features),2104,362,0.7315,0.9608,23.8667
+72,extra 2025,A. current (16 features),2105,362,0.2463,0.2851,13.606
+72,extra 2025,A. current (16 features),2106,348,0.3071,0.333,7.791
+72,extra 2025,A. current (16 features),2108,362,0.6594,0.7108,7.233
+72,extra 2025,A. current (16 features),2111,293,0.6723,0.7034,4.4184
+72,extra 2025,A. current (16 features),2171,352,0.6206,0.7812,20.5654
+72,extra 2025,A. current (16 features),2172,319,0.4548,0.4699,3.2153
+72,extra 2025,A. current (16 features),2197,275,0.8704,0.9851,11.6397
+72,extra 2025,A. current (16 features),2200,362,1.9924,2.6586,25.0576
+72,extra 2025,A. current (16 features),2201,236,1.2908,1.6621,22.3405
+72,extra 2025,A. current (16 features),2204,362,0.7226,0.6207,-16.4058
+72,extra 2025,A. current (16 features),3057,323,1.4877,1.7851,16.6612
+72,extra 2025,A. current (16 features),3060,348,1.3774,1.6898,18.4914
+72,extra 2025,B. + GFS (nearest cell),2001,303,1.11,1.1898,6.7021
+72,extra 2025,B. + GFS (nearest cell),2006,362,1.1893,1.3508,11.9582
+72,extra 2025,B. + GFS (nearest cell),2015,350,0.5015,0.6169,18.7049
+72,extra 2025,B. + GFS (nearest cell),2016,362,1.2454,1.6323,23.7067
+72,extra 2025,B. + GFS (nearest cell),2017,307,0.463,0.5124,9.6284
+72,extra 2025,B. + GFS (nearest cell),2022,342,0.6718,0.8287,18.9379
+72,extra 2025,B. + GFS (nearest cell),2092,255,1.4015,1.5753,11.035
+72,extra 2025,B. + GFS (nearest cell),2093,362,0.9339,1.1848,21.1797
+72,extra 2025,B. + GFS (nearest cell),2094,362,0.5769,0.5445,-5.9471
+72,extra 2025,B. + GFS (nearest cell),2104,362,0.7316,0.9608,23.8503
+72,extra 2025,B. + GFS (nearest cell),2105,362,0.2671,0.2851,6.3039
+72,extra 2025,B. + GFS (nearest cell),2106,348,0.3458,0.333,-3.8355
+72,extra 2025,B. + GFS (nearest cell),2108,362,0.629,0.7108,11.5002
+72,extra 2025,B. + GFS (nearest cell),2111,293,0.6757,0.7034,3.9343
+72,extra 2025,B. + GFS (nearest cell),2171,352,0.6109,0.7812,21.8015
+72,extra 2025,B. + GFS (nearest cell),2172,319,0.4612,0.4699,1.8562
+72,extra 2025,B. + GFS (nearest cell),2197,275,0.8324,0.9851,15.5048
+72,extra 2025,B. + GFS (nearest cell),2200,362,1.964,2.6586,26.1266
+72,extra 2025,B. + GFS (nearest cell),2201,236,1.2716,1.6621,23.4914
+72,extra 2025,B. + GFS (nearest cell),2204,362,0.7469,0.6207,-20.3358
+72,extra 2025,B. + GFS (nearest cell),3057,323,1.4457,1.7851,19.0129
+72,extra 2025,B. + GFS (nearest cell),3060,348,1.3307,1.6898,21.2539
+72,extra 2025,C. + future rain (oracle),2001,303,0.927,1.1898,22.0863
+72,extra 2025,C. + future rain (oracle),2006,362,1.1324,1.3508,16.1735
+72,extra 2025,C. + future rain (oracle),2015,350,0.4769,0.6169,22.6845
+72,extra 2025,C. + future rain (oracle),2016,362,1.0781,1.6323,33.9499
+72,extra 2025,C. + future rain (oracle),2017,307,0.4467,0.5124,12.8274
+72,extra 2025,C. + future rain (oracle),2022,342,0.546,0.8287,34.1191
+72,extra 2025,C. + future rain (oracle),2092,255,0.9486,1.5753,39.7844
+72,extra 2025,C. + future rain (oracle),2093,362,0.8814,1.1848,25.609
+72,extra 2025,C. + future rain (oracle),2094,362,0.5582,0.5445,-2.5278
+72,extra 2025,C. + future rain (oracle),2104,362,0.4839,0.9608,49.6296
+72,extra 2025,C. + future rain (oracle),2105,362,0.4958,0.2851,-73.8991
+72,extra 2025,C. + future rain (oracle),2106,348,0.6887,0.333,-106.7885
+72,extra 2025,C. + future rain (oracle),2108,362,0.5023,0.7108,29.3324
+72,extra 2025,C. + future rain (oracle),2111,293,0.7479,0.7034,-6.3192
+72,extra 2025,C. + future rain (oracle),2171,352,0.5494,0.7812,29.6708
+72,extra 2025,C. + future rain (oracle),2172,319,0.5279,0.4699,-12.3351
+72,extra 2025,C. + future rain (oracle),2197,275,0.7502,0.9851,23.847
+72,extra 2025,C. + future rain (oracle),2200,362,1.5561,2.6586,41.4668
+72,extra 2025,C. + future rain (oracle),2201,236,0.8828,1.6621,46.8842
+72,extra 2025,C. + future rain (oracle),2204,362,0.9186,0.6207,-47.9919
+72,extra 2025,C. + future rain (oracle),3057,323,1.0259,1.7851,42.5296
+72,extra 2025,C. + future rain (oracle),3060,348,0.9429,1.6898,44.2005
+72,extra 2025,F. final stage-2 model,2001,303,1.1234,1.1898,5.5774
+72,extra 2025,F. final stage-2 model,2006,362,1.1897,1.3508,11.9257
+72,extra 2025,F. final stage-2 model,2015,350,0.5013,0.6169,18.7396
+72,extra 2025,F. final stage-2 model,2016,362,1.2484,1.6323,23.5219
+72,extra 2025,F. final stage-2 model,2017,307,0.45,0.5124,12.1675
+72,extra 2025,F. final stage-2 model,2022,342,0.6738,0.8287,18.6942
+72,extra 2025,F. final stage-2 model,2092,255,1.3791,1.5753,12.4546
+72,extra 2025,F. final stage-2 model,2093,362,0.9371,1.1848,20.9044
+72,extra 2025,F. final stage-2 model,2094,362,0.5734,0.5445,-5.3047
+72,extra 2025,F. final stage-2 model,2104,362,0.7199,0.9608,25.0747
+72,extra 2025,F. final stage-2 model,2105,362,0.2588,0.2851,9.214
+72,extra 2025,F. final stage-2 model,2106,348,0.341,0.333,-2.394
+72,extra 2025,F. final stage-2 model,2108,362,0.6324,0.7108,11.0327
+72,extra 2025,F. final stage-2 model,2111,293,0.6763,0.7034,3.8579
+72,extra 2025,F. final stage-2 model,2171,352,0.6125,0.7812,21.6025
+72,extra 2025,F. final stage-2 model,2172,319,0.4587,0.4699,2.3912
+72,extra 2025,F. final stage-2 model,2197,275,0.8365,0.9851,15.0822
+72,extra 2025,F. final stage-2 model,2200,362,1.983,2.6586,25.4116
+72,extra 2025,F. final stage-2 model,2201,236,1.2723,1.6621,23.4509
+72,extra 2025,F. final stage-2 model,2204,362,0.7572,0.6207,-21.983
+72,extra 2025,F. final stage-2 model,3057,323,1.4731,1.7851,17.4772
+72,extra 2025,F. final stage-2 model,3060,348,1.319,1.6898,21.9436
+72,test 2024,A. current (16 features),2001,340,1.3307,1.4332,7.1544
+72,test 2024,A. current (16 features),2006,363,1.0428,1.089,4.2427
+72,test 2024,A. current (16 features),2015,363,0.4605,0.5832,21.0426
+72,test 2024,A. current (16 features),2016,355,1.9939,2.1299,6.3818
+72,test 2024,A. current (16 features),2017,206,0.8369,1.0806,22.5537
+72,test 2024,A. current (16 features),2022,267,0.6821,0.8584,20.5392
+72,test 2024,A. current (16 features),2092,345,1.3161,1.6157,18.5378
+72,test 2024,A. current (16 features),2093,363,1.21,1.4804,18.2689
+72,test 2024,A. current (16 features),2094,363,0.4904,0.4631,-5.8912
+72,test 2024,A. current (16 features),2104,363,0.634,0.8085,21.5929
+72,test 2024,A. current (16 features),2105,363,0.3378,0.378,10.6144
+72,test 2024,A. current (16 features),2106,350,0.2995,0.3349,10.5508
+72,test 2024,A. current (16 features),2108,363,0.6103,0.7074,13.7368
+72,test 2024,A. current (16 features),2111,336,0.6561,0.5932,-10.6074
+72,test 2024,A. current (16 features),2171,363,0.5739,0.6917,17.04
+72,test 2024,A. current (16 features),2172,121,0.3481,0.3064,-13.6302
+72,test 2024,A. current (16 features),2197,315,0.7316,0.913,19.8732
+72,test 2024,A. current (16 features),2200,210,1.7854,2.2557,20.8508
+72,test 2024,A. current (16 features),2201,363,0.9575,1.1388,15.9228
+72,test 2024,A. current (16 features),2204,211,0.7533,0.8777,14.1755
+72,test 2024,A. current (16 features),3057,304,1.5121,1.7523,13.7095
+72,test 2024,A. current (16 features),3060,351,1.3457,1.6934,20.5352
+72,test 2024,B. + GFS (nearest cell),2001,340,1.27,1.4332,11.3866
+72,test 2024,B. + GFS (nearest cell),2006,363,1.013,1.089,6.9814
+72,test 2024,B. + GFS (nearest cell),2015,363,0.4518,0.5832,22.5229
+72,test 2024,B. + GFS (nearest cell),2016,355,1.8006,2.1299,15.4596
+72,test 2024,B. + GFS (nearest cell),2017,206,0.8323,1.0806,22.9808
+72,test 2024,B. + GFS (nearest cell),2022,267,0.6841,0.8584,20.3085
+72,test 2024,B. + GFS (nearest cell),2092,345,1.1932,1.6157,26.1486
+72,test 2024,B. + GFS (nearest cell),2093,363,1.2151,1.4804,17.9239
+72,test 2024,B. + GFS (nearest cell),2094,363,0.4583,0.4631,1.0253
+72,test 2024,B. + GFS (nearest cell),2104,363,0.5724,0.8085,29.2054
+72,test 2024,B. + GFS (nearest cell),2105,363,0.3408,0.378,9.842
+72,test 2024,B. + GFS (nearest cell),2106,350,0.3357,0.3349,-0.2485
+72,test 2024,B. + GFS (nearest cell),2108,363,0.6379,0.7074,9.8366
+72,test 2024,B. + GFS (nearest cell),2111,336,0.6512,0.5932,-9.78
+72,test 2024,B. + GFS (nearest cell),2171,363,0.5693,0.6917,17.6976
+72,test 2024,B. + GFS (nearest cell),2172,121,0.3707,0.3064,-21.0084
+72,test 2024,B. + GFS (nearest cell),2197,315,0.7266,0.913,20.4138
+72,test 2024,B. + GFS (nearest cell),2200,210,1.7271,2.2557,23.4335
+72,test 2024,B. + GFS (nearest cell),2201,363,0.8913,1.1388,21.7336
+72,test 2024,B. + GFS (nearest cell),2204,211,0.7272,0.8777,17.1523
+72,test 2024,B. + GFS (nearest cell),3057,304,1.4598,1.7523,16.6928
+72,test 2024,B. + GFS (nearest cell),3060,351,1.3189,1.6934,22.1186
+72,test 2024,C. + future rain (oracle),2001,340,1.0573,1.4332,26.2278
+72,test 2024,C. + future rain (oracle),2006,363,1.1474,1.089,-5.3614
+72,test 2024,C. + future rain (oracle),2015,363,0.3881,0.5832,33.4586
+72,test 2024,C. + future rain (oracle),2016,355,1.5284,2.1299,28.2413
+72,test 2024,C. + future rain (oracle),2017,206,0.7548,1.0806,30.1447
+72,test 2024,C. + future rain (oracle),2022,267,0.5071,0.8584,40.9266
+72,test 2024,C. + future rain (oracle),2092,345,0.9923,1.6157,38.5795
+72,test 2024,C. + future rain (oracle),2093,363,1.0064,1.4804,32.0218
+72,test 2024,C. + future rain (oracle),2094,363,0.4663,0.4631,-0.6931
+72,test 2024,C. + future rain (oracle),2104,363,0.5356,0.8085,33.7513
+72,test 2024,C. + future rain (oracle),2105,363,0.5806,0.378,-53.6257
+72,test 2024,C. + future rain (oracle),2106,350,0.5507,0.3349,-64.4703
+72,test 2024,C. + future rain (oracle),2108,363,0.4775,0.7074,32.5027
+72,test 2024,C. + future rain (oracle),2111,336,0.6915,0.5932,-16.5813
+72,test 2024,C. + future rain (oracle),2171,363,0.5184,0.6917,25.0512
+72,test 2024,C. + future rain (oracle),2172,121,0.4291,0.3064,-40.0423
+72,test 2024,C. + future rain (oracle),2197,315,0.6678,0.913,26.86
+72,test 2024,C. + future rain (oracle),2200,210,1.2166,2.2557,46.0636
+72,test 2024,C. + future rain (oracle),2201,363,0.6434,1.1388,43.5052
+72,test 2024,C. + future rain (oracle),2204,211,0.7342,0.8777,16.3519
+72,test 2024,C. + future rain (oracle),3057,304,0.9607,1.7523,45.1738
+72,test 2024,C. + future rain (oracle),3060,351,0.8359,1.6934,50.6374
+72,test 2024,F. final stage-2 model,2001,340,1.2802,1.4332,10.6747
+72,test 2024,F. final stage-2 model,2006,363,1.0089,1.089,7.3515
+72,test 2024,F. final stage-2 model,2015,363,0.4575,0.5832,21.5579
+72,test 2024,F. final stage-2 model,2016,355,1.7769,2.1299,16.5707
+72,test 2024,F. final stage-2 model,2017,206,0.8338,1.0806,22.8395
+72,test 2024,F. final stage-2 model,2022,267,0.6796,0.8584,20.8353
+72,test 2024,F. final stage-2 model,2092,345,1.1951,1.6157,26.0305
+72,test 2024,F. final stage-2 model,2093,363,1.2204,1.4804,17.5676
+72,test 2024,F. final stage-2 model,2094,363,0.4551,0.4631,1.7211
+72,test 2024,F. final stage-2 model,2104,363,0.5747,0.8085,28.9184
+72,test 2024,F. final stage-2 model,2105,363,0.3537,0.378,6.4239
+72,test 2024,F. final stage-2 model,2106,350,0.3302,0.3349,1.3942
+72,test 2024,F. final stage-2 model,2108,363,0.6365,0.7074,10.0207
+72,test 2024,F. final stage-2 model,2111,336,0.6425,0.5932,-8.3248
+72,test 2024,F. final stage-2 model,2171,363,0.5663,0.6917,18.1351
+72,test 2024,F. final stage-2 model,2172,121,0.3763,0.3064,-22.812
+72,test 2024,F. final stage-2 model,2197,315,0.7274,0.913,20.3262
+72,test 2024,F. final stage-2 model,2200,210,1.731,2.2557,23.2611
+72,test 2024,F. final stage-2 model,2201,363,0.9072,1.1388,20.3416
+72,test 2024,F. final stage-2 model,2204,211,0.7337,0.8777,16.4059
+72,test 2024,F. final stage-2 model,3057,304,1.4549,1.7523,16.9716
+72,test 2024,F. final stage-2 model,3060,351,1.317,1.6934,22.2297

@@ -1,0 +1,19 @@
+{
+ "n_rows": 14653,
+ "changed_any_%": 18.433,
+ "test_changed_any_%": 18.246,
+ "test_changed_interp_n": 1242,
+ "test_changed_rain_n": 3,
+ "test_changed_flat_n": 82,
+ "test_changed_n": 1311,
+ "extra_changed_any_%": 18.613,
+ "extra_changed_interp_n": 1302,
+ "extra_changed_rain_n": 2,
+ "extra_changed_flat_n": 107,
+ "extra_changed_n": 1390,
+ "detector_check": {
+  "sm8_flag_detected": 20,
+  "sm8_flag_total": 23,
+  "sm8_detect_false": 607
+ }
+}

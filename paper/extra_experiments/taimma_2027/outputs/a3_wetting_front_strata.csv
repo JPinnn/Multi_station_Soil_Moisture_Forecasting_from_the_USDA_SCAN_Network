@@ -1,0 +1,10 @@
+stratum,level,n,n_stations,skill_B,skill_F,gain_pts,gain_lo,gain_hi
+past_rain,1-10 mm,621,22,7.56,7.93,0.37,-1.26,2.27
+past_rain,<1 mm,5814,22,13.89,14.94,1.05,0.46,1.67
+past_rain,>=10 mm,313,22,6.7,9.19,2.49,0.1,4.87
+antecedent,dry,1894,21,6.44,7.21,0.77,-0.43,1.94
+antecedent,medium,2662,21,11.52,12.82,1.31,0.11,2.52
+antecedent,wet,2422,20,17.13,18.57,1.44,0.11,2.66
+texture,high clay,2056,7,11.8,12.54,0.74,-0.6,2.05
+texture,low clay,1505,5,12.35,13.67,1.31,-0.13,2.46
+texture,medium clay,3417,10,11.83,13.3,1.47,0.34,3.01
