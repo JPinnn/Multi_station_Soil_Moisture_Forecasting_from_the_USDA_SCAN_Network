@@ -1,90 +1,84 @@
-# Dự báo độ ẩm đất 20 cm nhiều trạm từ mạng cảm biến USDA SCAN
+# Multi-station Soil Moisture Forecasting from the USDA SCAN Sensor Network
 
-**Multi-station Soil Moisture Forecasting for Precision Agriculture and Drought Monitoring from the USDA SCAN Sensor Network**
+Code, processed data and results for the paper
 
-Nhóm 6, môn ADY201m, Đại học FPT TP.HCM, học kỳ Fall 2026 (lớp AI2110)
+> **Multi-station Soil Moisture Forecasting for Precision Agriculture and Drought Monitoring from the USDA SCAN Sensor Network**
+> Thien Bao Nguyen, Hai Nam Duong, Tien Dat Huynh, Quoc Di Tran, and Thu Le. FPT University, Vietnam.
+> Accepted at TAIMMA 2027.
 
-| | |
-|---|---|
-| Thành viên | Nguyễn Thiên Bảo (SE203607), Dương Hải Nam (SE200519) |
-| Giảng viên hướng dẫn | ThS. Lê Võ Minh Thư |
-| Bài báo | ICIIT 2027 (ACM sigconf, 6 trang): [`paper/Multi_station_Soil_Moisture_Forecasting_ICIIT2027.pdf`](paper/Multi_station_Soil_Moisture_Forecasting_ICIIT2027.pdf) |
+## Overview
 
-## Bài toán
+Every morning at 06:00 local standard time, the models forecast the change in 20-cm soil moisture over the next **24 h** and **72 h** at **22 stations** of the USDA Soil Climate Analysis Network (SCAN) in the U.S. Great Plains (TX, OK, KS, NE, CO, NM), using hourly data from 2019 to 2025. Forecasts are scored by their skill relative to persistence, i.e. the percentage reduction in mean absolute error compared with assuming no change.
 
-Mỗi sáng lúc 06:00, dự báo độ ẩm đất ở độ sâu 20 cm (vùng rễ) sau **24 giờ** và **72 giờ** cho **22 trạm** SCAN ở Great Plains (TX, OK, KS, NE, CO, NM), dùng số liệu theo giờ 2019–2025. Mục tiêu là mức thay đổi Δ; mô hình được chấm bằng skill so với persistence (đoán "ngày mai giống hôm nay").
+The study asks how much of the skill lost to unknown future rainfall can be recovered, and from which source:
 
-Giai đoạn 1 so sánh các mô hình trên 16 đặc trưng chỉ nhìn quá khứ. Giai đoạn 2 thêm dự báo mưa NOAA GFS, biến wetting front từ cảm biến nông, kiểm tra đặc tính đất SSURGO so với một giả dược, và đánh giá dự báo như một công cụ cảnh báo tưới và cảnh báo hạn.
+- **Rainfall forecasts** from the NOAA Global Forecast System (GFS), compared with an oracle that is given the observed future rainfall.
+- **Wetting-front features** from the shallow sensors at 5 and 10 cm.
+- **Static soil properties** from SSURGO, compared with a placebo of random station constants.
 
-## Kết quả chính (test 2024, trung bình 5 seed)
+The forecasts are also evaluated as irrigation and drought warnings in a proxy decision experiment.
 
-| Skill so với persistence (%) | A · LightGBM gốc | B · + GFS | F · mô hình cuối | C · oracle |
+## Main results
+
+Skill relative to persistence (%), mean of five seeds:
+
+| Evaluation | Base (A) | + GFS (B) | Final (F) | Oracle |
 |---|---:|---:|---:|---:|
-| 24 giờ, test 2024 | 10,9 | 12,0 | **13,2** | 18,1 |
-| 24 giờ, năm 2025 | 12,9 | 13,1 | **14,5** | 17,0 |
-| 72 giờ, test 2024 | 13,9 | 16,9 | **16,9** | 27,7 |
-| 72 giờ, năm 2025 | 14,9 | 16,0 | **15,9** | 25,4 |
+| 24 h, test year 2024 | 10.9 | 12.0 | **13.2** | 18.1 |
+| 24 h, extra year 2025 | 12.9 | 13.1 | **14.5** | 17.0 |
+| 72 h, test year 2024 | 13.9 | 16.9 | **16.9** | 27.7 |
+| 72 h, extra year 2025 | 14.9 | 16.0 | **15.9** | 25.4 |
 
-- Mô hình cuối lấp được 32% (24 giờ) và 22% (72 giờ) khoảng cách từ mô hình gốc tới oracle biết trước mưa.
-- Đặc tính đất SSURGO không hơn hằng số ngẫu nhiên mỗi trạm, nên không đưa vào mô hình cuối.
-- Cảnh báo cần tưới ở 72 giờ: CSI 0,51 so với 0,24 của khí hậu.
+- The final model closes 32% (24 h) and 22% (72 h) of the gap between the base model and the oracle.
+- On the test year, the SSURGO soil properties add no more skill than random station constants, and they reduce skill at held-out stations. They are not used in the final model.
+- For irrigation triggers 72 h ahead, the final model reaches a critical success index (CSI) of 0.51, against 0.24 for climatology and 0.52 for a simple trend rule. For drought onset it reaches 0.36, against 0.20 and 0.28.
 
-## Cấu trúc thư mục
+## Repository structure
 
 ```
-├── src/
-│   ├── Buoc1_chuyen_dinh_dang.ipynb        Bước 1: file 582 cột → bảng dọc
-│   ├── Buoc2_lam_sach.ipynb                Bước 2: làm sạch, chọn 22/35 trạm
-│   ├── Buoc3_SQL_dac_trung.ipynb           Bước 3: 55 truy vấn DuckDB, RQ1, bảng đặc trưng
-│   ├── Buoc4_chia_du_lieu.ipynb            Bước 4: chia theo năm, mục tiêu Δ, tiền xử lý
-│   ├── Buoc5_hinh_RQ1.ipynb                Bước 5: 7 hình RQ1
-│   ├── Buoc6_mo_hinh.ipynb                 Bước 6: mô hình, RQ2, RQ3, SHAP
-│   ├── Buoc7a … Buoc7d_*.ipynb             Bước 7: dự báo mưa GFS, phân tích oracle
-│   ├── Buoc8a … Buoc8c_*.ipynb             Bước 8: đất SSURGO, biến mới từ SCAN
-│   ├── Buoc9_mo_hinh_gop.ipynb             Bước 9: mô hình cuối của giai đoạn 2
-│   ├── Buoc10_danh_gia_nong_nghiep.ipynb   Bước 10: cảnh báo tưới và cảnh báo hạn
-│   └── stage2.py                           hàm dùng chung cho Bước 7–10
-├── sql/queries.sql                         toàn bộ truy vấn SQL đã chạy ở Bước 3
-├── data/processed/                         dữ liệu đã xử lý, đầu vào của Bước 3 trở đi
-├── report/                                 bảng table_*.csv và hình fig_*.png của mọi bước
-├── paper/                                  bài báo ICIIT 2027 bản PDF và mã LaTeX
-└── dashboard/                              dashboard HTML và dashboard Tableau (build.twbx)
+├── src/                  analysis notebooks (Steps 1-10) and shared functions (stage2.py)
+├── sql/queries.sql       DuckDB queries that build the feature table
+├── data/processed/       cleaned data, features and model predictions
+├── data/raw/             raw SSURGO query result
+├── report/               result tables (table_*.csv) and figures (fig_*.png) of every step
+├── paper/                additional experiments reported in the paper
+├── dashboard/            interactive HTML and Tableau dashboards
+└── REPRODUCIBILITY.md    where each artefact behind the paper is kept
 ```
 
-## Cách chạy lại
-
-1. Cài Python 3.11 và các thư viện: `pip install -r requirements.txt`.
-2. Các notebook nằm trong `src/` nhưng dùng đường dẫn tương đối tính từ **thư mục gốc** của repository, ví dụ `data/processed/...`. Khi chạy, đặt thư mục làm việc về thư mục gốc, chẳng hạn thêm `import os; os.chdir("..")` ở ô đầu tiên.
-3. Chạy theo thứ tự Bước 1 → 10. Mỗi notebook kiểm tra mã băm của file nhận từ bước trước và in nhật ký vào `report/table_stepN_log.csv`.
-
-Dữ liệu gốc của SCAN và GFS không nằm trong repository vì quá lớn cho GitHub (file CSV 124 MB, hai file GFS 785 MB); file đất SSURGO nhỏ nên có sẵn. Muốn chạy từ Bước 1 hay Bước 7b, tải lại về `data/raw/`:
-
-| Dữ liệu | Nguồn | Đặt vào |
+| Step | Notebook in `src/` | Content |
 |---|---|---|
-| SCAN theo giờ 2019–2025, 35 trạm | USDA NRCS Soil Climate Analysis Network, Report Generator | `data/raw/SCAN_hourly_2019-2025_wide_filled.csv` |
-| Dự báo mưa GFS 0,25° | NSF NCAR GDEX, mã d084001 (ds084.1), trang Get a Subset; chi tiết hai yêu cầu cắt dữ liệu ở `src/Buoc7a_lay_du_lieu_GFS.ipynb` | `data/raw/*.grib2.nc.tar` |
-| Đất SSURGO (đã có sẵn) | USDA NRCS Soil Data Access, truy vấn tại tọa độ 22 trạm | `data/raw/soil_ssurgo_raw.csv` |
+| 1 | `Buoc1_chuyen_dinh_dang.ipynb` | Convert the raw SCAN download to a long table |
+| 2 | `Buoc2_lam_sach.ipynb` | Quality control and selection of 22 of the 35 stations |
+| 3 | `Buoc3_SQL_dac_trung.ipynb` | Exploratory queries and feature table (DuckDB) |
+| 4 | `Buoc4_chia_du_lieu.ipynb` | Year-based splits and targets |
+| 5 | `Buoc5_hinh_RQ1.ipynb` | Soil moisture by depth, season and rain event |
+| 6 | `Buoc6_mo_hinh.ipynb` | Baseline models, held-out stations, SHAP analysis |
+| 7a-7d | `Buoc7a_...` to `Buoc7d_...` | GFS rainfall forecasts and oracle analysis |
+| 8a-8c | `Buoc8a_...` to `Buoc8c_...` | SSURGO soil properties with placebo; wetting-front features |
+| 9 | `Buoc9_mo_hinh_gop.ipynb` | Final model |
+| 10 | `Buoc10_danh_gia_nong_nghiep.ipynb` | Irrigation and drought warnings |
 
-Từ Bước 3 trở đi có thể chạy ngay bằng `data/processed/`.
+The comments inside the notebooks are in Vietnamese. The scripts of the additional experiments, in `paper/extra_experiments/`, include the causal replay of the inputs, tuning inside each held-out-station fold, forecasts at 10 and 50 cm, uncertainty and interval coverage.
 
-## Câu hỏi nghiên cứu
+## Getting started
 
-| | Câu hỏi | Notebook |
+1. Install Python 3.11 and the dependencies: `pip install -r requirements.txt`.
+2. Run everything from the **repository root**, because paths are relative to it. In a notebook, add `import os; os.chdir("..")` to the first cell.
+3. Run the notebooks in order. Most steps from Step 3 onwards can start directly from `data/processed/`; Steps 1, 2 and 7b need the raw files below.
+
+The raw SCAN file (124 MB) and GFS files (785 MB) are too large for this repository:
+
+| Data | Source | Location |
 |---|---|---|
-| RQ1 | Độ ẩm thay đổi thế nào theo độ sâu, theo mùa và sau mưa; hai vùng có khác nhau không? | Bước 3, 5 |
-| RQ2 | Mô hình nào dự báo tốt nhất ở 24 h và 72 h, và tốt hơn persistence bao nhiêu? | Bước 6 |
-| RQ3 | Mô hình có dùng được ở trạm chưa thấy, nhóm biến nào quan trọng? | Bước 6 |
-| RQ4 | Dự báo mưa GFS và cảm biến nông lấy lại được bao nhiêu phần skill bị mất do chưa biết mưa? | Bước 7, 8c, 9 |
-| RQ5 | Đặc tính đất SSURGO có thêm thông tin thật hay chỉ đóng vai mã trạm? | Bước 8a, 8b |
-| RQ6 | Dự báo có dùng được làm cảnh báo tưới và cảnh báo hạn không? | Bước 10 |
+| Hourly SCAN data, 2019-2025, 35 stations | USDA NRCS SCAN Report Generator | `data/raw/SCAN_hourly_2019-2025_wide_filled.csv` |
+| GFS 0.25° precipitation forecasts | NSF NCAR GDEX, dataset d084001; request details in `src/Buoc7a_lay_du_lieu_GFS.ipynb` | `data/raw/*.grib2.nc.tar` |
+| SSURGO soil properties (included) | USDA NRCS Soil Data Access | `data/raw/soil_ssurgo_raw.csv` |
 
-## Nguồn dữ liệu
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for data versions, cleaning logs, splits, feature-selection logs and predictions.
 
-- Schaefer, G. L., Cosh, M. H., and Jackson, T. J. (2007). The USDA Natural Resources Conservation Service Soil Climate Analysis Network (SCAN). *Journal of Atmospheric and Oceanic Technology*, 24, 2073–2077.
+## Data sources
+
+- Schaefer, G. L., Cosh, M. H., and Jackson, T. J. (2007). The USDA Natural Resources Conservation Service Soil Climate Analysis Network (SCAN). *Journal of Atmospheric and Oceanic Technology*, 24(12), 2073-2077.
 - National Centers for Environmental Prediction. NCEP GFS 0.25 Degree Global Forecast Grids Historical Archive. NSF NCAR Geoscience Data Exchange, d084001.
 - Soil Survey Staff, USDA NRCS. Soil Survey Geographic (SSURGO) Database.
-
-## Dashboard
-
-- `dashboard/Dashboard_Nhom6_SCAN.html`: mở trực tiếp bằng trình duyệt, 12 trang theo 10 bước.
-- `dashboard/build.twbx`: mở bằng Tableau Desktop, 6 dashboard theo RQ1–RQ6. Dữ liệu nguồn ở `dashboard/tableau/`.

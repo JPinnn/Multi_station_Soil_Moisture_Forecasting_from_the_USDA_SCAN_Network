@@ -1,6 +1,6 @@
 # Revision experiments (December 2026)
 
-Extra experiments run for the revision of the ICIIT 2027 paper. Run every script from the repository root, e.g.
+Extra experiments run for the revision of the paper. Run every script from the repository root, e.g.
 `python paper/extra_experiments/revision_2026_12/placebo5.py`. All scripts reuse `src/stage2.py` and the files in `data/processed/`.
 
 | Script | What it does | Output |
