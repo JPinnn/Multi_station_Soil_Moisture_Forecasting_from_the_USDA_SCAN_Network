@@ -12,7 +12,7 @@ mpl.rcParams.update({'font.family': 'Libertinus Sans', 'font.size': 7, 'pdf.font
 E = pd.read_csv(sys.argv[1])
 E = E[E.threshold.isin(['MAD 50%', 'p20'])]
 M = [('Climatology', 'Climatology', '#D9DBDE', None), ('Trend (7 d)', 'Trend rule', '#BCC0C6', None),
-     ('Base (A)', 'A. Base', '#979DA6', None), ('Final (F)', 'F. Final', '#1D4F91', None), ('Oracle (C)', 'Oracle', '#F3F4F6', '////')]
+     ('Base (A)', 'Base (A)', '#979DA6', None), ('Final (F)', 'Final (F)', '#1D4F91', None), ('Oracle (C)', 'Oracle', '#F3F4F6', '////')]
 fig, axes = plt.subplots(1, 2, figsize=(3.33, 1.6), sharey=True)
 for ax, (ev, title) in zip(axes, [('irrigation', 'Irrigation trigger'), ('drought onset', 'Drought onset')]):
     x = np.arange(2); w = 0.16

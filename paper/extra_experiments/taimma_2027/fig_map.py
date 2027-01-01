@@ -44,12 +44,12 @@ core, ext = S[S.region == 'core'], S[S.region == 'extended']
 ax.scatter(core.lon, core.lat, s=16, marker='o', c='#2F6FD0', ec='white', lw=0.6, zorder=4,
            label=f'Core region ({len(core)})')
 # two Colorado stations 3 km apart: draw them apart with leader lines to the true positions
-OFFSET = {2017: (-0.5, -0.35), 2197: (0.5, -0.35)}
+OFFSET = {2017: (-0.6, -0.6), 2197: (0.6, -0.6)}
 xs, ys = [], []
 for _, r in ext.iterrows():
     dx, dy = OFFSET.get(int(r.station), (0, 0))
     if dx or dy:
-        ax.plot([r.lon, r.lon + dx], [r.lat, r.lat + dy], color='#777777', lw=0.5, zorder=3)
+        ax.plot([r.lon, r.lon + dx], [r.lat, r.lat + dy], color='#333333', lw=0.8, zorder=3)
     xs.append(r.lon + dx); ys.append(r.lat + dy)
 ax.scatter(xs, ys, s=20, marker='^', c='#E8692B', ec='white', lw=0.6, zorder=4, label=f'Extended dry region ({len(ext)})')
 
