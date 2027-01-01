@@ -1,5 +1,5 @@
 step,what,why,result,time
-0.0,Khai báo tham số Bước 6,"mọi ngưỡng ở một chỗ, dễ giải thích và dễ đổi","5 mô hình/mốc + persistence; mất mát l1; scikit-learn 1.9.1, LightGBM 4.7.0; chờ cô xác nhận: {'benchmark_model': 'LTSF-Linear (NLinear)'}",2026-10-14 14:40:40
+0.0,Khai báo tham số Bước 6,"mọi ngưỡng ở một chỗ, dễ giải thích và dễ đổi","5 mô hình/mốc + persistence; mất mát l1; scikit-learn 1.9.1, LightGBM 4.7.0; chờ xác nhận: {'benchmark_model': 'LTSF-Linear (NLinear)'}",2026-10-14 14:40:40
 0.1,"Kiểm tra bàn giao từ Bước 3 và Bước 4, dựng lại các tập",chạy mô hình trên đúng dữ liệu đã kiểm tra,"7/7 kiểm tra đạt; train 27,786, val 6,537, test 7,185, extra 7,468; 16 đặc trưng; 47,667 dòng đủ cửa sổ 168 giờ",2026-10-14 14:40:41
 6.0,"Định nghĩa chỉ số: MAE (chính), RMSE, skill so với persistence, bản theo trạm","so với mốc ""không làm gì"" trên cùng các dòng","kiểm tra hàm đạt: persistence skill 0, dự báo đúng MAE 0, khớp scikit-learn; persistence test 24 h: MAE 0.485, MAE theo trạm 0.487",2026-10-14 14:40:41
 6a,"Học và dự báo: 4 mô hình + 2 mốc × 2 tầm × (chọn trên val, chấm test), mất mát l1","mọi mô hình cùng dữ liệu, cùng quy trình; lưu dự báo từng dòng","52 lần học trong 273 s; 384,216 dòng dự báo → data\processed\pred_step6a.parquet",2026-10-14 14:45:14
