@@ -22,7 +22,7 @@ LAB = {'CO': (-105.6, 38.9), 'NM': (-105.9, 32.5), 'TX': (-98.3, 30.9), 'OK': (-
 X0, X1, Y0, Y1 = -113.5, -90.0, 27.4, 44.0
 
 fig, ax = plt.subplots(figsize=(2.787, 2.256))
-fig.subplots_adjust(left=0.13, right=0.985, bottom=0.11, top=0.985)
+fig.subplots_adjust(left=0.13, right=0.95, bottom=0.11, top=0.985)
 ax.set_facecolor('#F7F7F5')
 for f in G['features']:
     ab = ABB.get(f['properties']['name'])
@@ -44,7 +44,7 @@ core, ext = S[S.region == 'core'], S[S.region == 'extended']
 ax.scatter(core.lon, core.lat, s=16, marker='o', c='#2F6FD0', ec='white', lw=0.6, zorder=4,
            label=f'Core region ({len(core)})')
 # two Colorado stations 3 km apart: draw them apart with leader lines to the true positions
-OFFSET = {2017: (-0.45, 0.35), 2197: (0.45, -0.35)}
+OFFSET = {2017: (-0.5, -0.35), 2197: (0.5, -0.35)}
 xs, ys = [], []
 for _, r in ext.iterrows():
     dx, dy = OFFSET.get(int(r.station), (0, 0))
