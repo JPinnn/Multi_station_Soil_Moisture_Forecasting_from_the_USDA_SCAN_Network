@@ -9,8 +9,8 @@ This page lists where each artefact needed to check or reproduce the results is 
 |---|---|
 | 22 selected stations, coordinates, elevation, region | `report/table_stations_selected_meta.csv` |
 | Completeness of all 35 candidate stations, reason for exclusion | `report/table_station_completeness.csv`, `report/table_station_selection_sensitivity.csv` |
-| SCAN hourly data, 2019-01-01 00:00 to 2025-12-31 23:00 (local standard time), 35 stations | USDA NRCS SCAN Report Generator (see `src/Buoc1_chuyen_dinh_dang.ipynb`); station coordinates from the AWDB API, queried 13 October 2026 |
-| SSURGO soil properties at the 22 stations | USDA NRCS Soil Data Access (query in `src/Buoc8a_xu_ly_dat.ipynb`); raw result `data/raw/soil_ssurgo_raw.csv` |
+| SCAN hourly data, 2019-01-01 00:00 to 2025-12-31 23:00 (local standard time), 35 stations | USDA NRCS SCAN Report Generator (see `src/Buoc1_chuyen_dinh_dang.ipynb`); station coordinates from the AWDB API, queried 13 October 2026. The file used, `SCAN_hourly_2019-2025_wide_filled.csv` (61,368 hours x 582 columns), is too large for this repository; SHA-256 `3d76c60c6089161b195b68ff3355ab4815fc4b4c4f4b764810bd29ce0ef78f0a` |
+| SSURGO soil properties at the 22 stations | USDA NRCS Soil Data Access (query in `src/Buoc8a_xu_ly_dat.ipynb`); raw result `data/raw/soil_ssurgo_raw.csv`. The survey-area version was not recorded at download, so the retrieved values themselves are archived here |
 | GFS 0.25° operational forecast grids | NSF NCAR GDEX dataset d084001 (ds084.1), accessed October 2026; request details in `src/Buoc7a_lay_du_lieu_GFS.ipynb` |
 
 ## Cleaning and excluded records
@@ -60,7 +60,10 @@ Scripts in `paper/extra_experiments/taimma_2027/`, run from the repository root 
 
 * `exp_a_analysis.py`: paired MAE, per-station effects, station and calendar-week bootstrap of the skill gain and of the gap ratio, regional and seasonal results, GFS correlation shifted by one day, wetting-front effect by past rain, antecedent moisture and clay content, decision scores (POD, FAR, CSI with 95 % intervals; climatology and trend-rule baselines; alternative thresholds), worked example.
 * `exp_b_intervals.py`: 10-90 % intervals and conformal calibration, coverage and width by station, season and rainfall.
-* `exp_c_replay.py`: causal (past-only) replay of the issue-time inputs (`exact` and `conservative` modes).
+* `exp_c_replay.py`: causal (past-only) replay of the issue-time inputs reconstructed from the cleaned data (`exact` and `conservative` modes).
+* `raw_to_long.py` + `exp_c2_replay_raw.py`: the same replay using the original SCAN download (`data/raw/SCAN_hourly_2019-2025_wide_filled.csv`), which identifies interpolated hours, flagged gauge hours and flat lines exactly (`python -I exp_c2_replay_raw.py . <out> raw <raw22.parquet>`). This is the version reported in the paper.
+* `exp_d_nested_tuning.py`: hyperparameter search repeated inside each leave-one-station-out fold.
+* `exp_e_depths.py`: base, final and oracle models at 10 cm and 50 cm.
 * `fig_map.py`, `fig_decision.py`, `fig4_heldout.py`: Figures 1, 5 and 4 of the revised paper (`fig_map.py` needs the US state boundaries of the npm package `us-atlas`, converted to GeoJSON).
 
 Outputs are in `paper/extra_experiments/taimma_2027/outputs/`.

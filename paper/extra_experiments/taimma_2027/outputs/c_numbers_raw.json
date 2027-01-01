@@ -1,0 +1,26 @@
+{
+ "n_rows": 14653,
+ "changed_any_%": 1.276,
+ "test_changed_any_%": 1.447,
+ "test_changed_interp_n": 42,
+ "test_changed_rain_n": 2,
+ "test_changed_flat_n": 60,
+ "test_changed_n": 104,
+ "extra_changed_any_%": 1.111,
+ "extra_changed_interp_n": 52,
+ "extra_changed_rain_n": 1,
+ "extra_changed_flat_n": 30,
+ "extra_changed_n": 83,
+ "detector_check": {
+  "sm8_flag_detected": 0,
+  "sm8_flag_total": 0,
+  "sm8_detect_false": 0,
+  "sm8_mask_vs_flag_agree": 1350010,
+  "sm8_mask_n": 1350096,
+  "gauge_flagged_hours": 19,
+  "flat_runs_sm2": 3,
+  "flat_runs_sm4": 2,
+  "flat_runs_sm8": 3,
+  "flat_runs_sm20": 3
+ }
+}
