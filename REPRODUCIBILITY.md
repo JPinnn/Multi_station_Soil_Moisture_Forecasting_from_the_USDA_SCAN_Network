@@ -64,6 +64,7 @@ Scripts in `paper/extra_experiments/taimma_2027/`, run from the repository root 
 * `raw_to_long.py` + `exp_c2_replay_raw.py`: the same replay using the original SCAN download (`data/raw/SCAN_hourly_2019-2025_wide_filled.csv`), which identifies interpolated hours, flagged gauge hours and flat lines exactly (`python -I exp_c2_replay_raw.py . <out> raw <raw22.parquet>`). This is the version reported in the paper.
 * `exp_d_nested_tuning.py`: hyperparameter search repeated inside each leave-one-station-out fold.
 * `exp_e_depths.py`: base, final and oracle models at 10 cm and 50 cm.
+* `exp_f_gap_split.py`: remaining gap between the +GFS model and the oracle by rain occurrence, for rain thresholds of 1 to 10 mm.
 * `fig_map.py`, `fig_decision.py`, `fig4_heldout.py`: Figures 1, 5 and 4 of the revised paper (`fig_map.py` needs the US state boundaries of the npm package `us-atlas`, converted to GeoJSON).
 
 Outputs are in `paper/extra_experiments/taimma_2027/outputs/`.

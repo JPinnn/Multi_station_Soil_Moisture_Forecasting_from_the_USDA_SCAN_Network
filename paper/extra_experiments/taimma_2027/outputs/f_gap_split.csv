@@ -1,0 +1,33 @@
+horizon_h,threshold_mm,category,n,share_gap_%
+24,1,hit,699,86.2
+24,1,miss,234,7.0
+24,1,false alarm,682,6.2
+24,1,correct dry,5363,0.6
+24,2,hit,527,82.5
+24,2,miss,223,10.0
+24,2,false alarm,524,6.1
+24,2,correct dry,5704,1.5
+24,5,hit,290,58.4
+24,5,miss,211,31.5
+24,5,false alarm,284,8.0
+24,5,correct dry,6193,2.1
+24,10,hit,152,36.1
+24,10,miss,161,47.7
+24,10,false alarm,168,12.0
+24,10,correct dry,6497,4.2
+72,1,hit,1816,89.5
+72,1,miss,303,5.0
+72,1,false alarm,1116,4.9
+72,1,correct dry,3743,0.6
+72,2,hit,1450,81.9
+72,2,miss,373,10.1
+72,2,false alarm,931,7.5
+72,2,correct dry,4224,0.5
+72,5,hit,972,72.0
+72,5,miss,371,15.6
+72,5,false alarm,646,11.5
+72,5,correct dry,4989,0.9
+72,10,hit,586,51.3
+72,10,miss,362,30.8
+72,10,false alarm,458,14.8
+72,10,correct dry,5572,3.1
